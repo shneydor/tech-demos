@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Papercraft — countryside</title>
+  <link rel="icon" href="data:," />
+  <style>
+    :root {
+      --ink: #3a2412;
+      --cream: #f6edd8;
+      --cream-text: #fff6e4;
+      --roof: #c8513b;
+      --paper: #c9b27e;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: var(--paper); color: var(--ink); }
+    body {
+      font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+    }
+    canvas { display: block; touch-action: none; cursor: grab; }
+    canvas:active { cursor: grabbing; }
+    button, input { font: inherit; color: inherit; }
+    button { touch-action: manipulation; }
+
+    #loading {
+      position: fixed;
+      inset: 0;
+      z-index: 6;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
+      background:
+        radial-gradient(900px 420px at 50% 30%, rgba(255, 246, 228, 0.45), transparent 60%),
+        #cfc4a1;
+      text-align: center;
+    }
+    #loading[hidden] { display: none; }
+    #loading p { margin: 0; font-size: clamp(1.4rem, 3vw, 2rem); }
+    #loading small { display: block; margin-top: 0.7rem; font-size: 0.95rem; opacity: 0.75; }
+    #loading.is-error { background: #e7d3c4; }
+
+    #credit {
+      position: fixed;
+      z-index: 3;
+      top: 12px;
+      left: 14px;
+      right: 14px;
+      margin: 0;
+      max-width: 36rem;
+      color: var(--cream-text);
+      font-size: 0.84rem;
+      line-height: 1.35;
+      text-shadow: 0 1px 2px rgba(58, 36, 18, 0.7);
+    }
+    #credit a { color: inherit; }
+    #stage[hidden] { display: none; }
+
+    #hero {
+      position: fixed;
+      z-index: 4;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 0 1.25rem 22vh;
+      pointer-events: none;
+      text-align: center;
+    }
+    #hero[hidden] { display: none; }
+    #hero .stack { pointer-events: none; }
+    #play-hero {
+      pointer-events: auto;
+      appearance: none;
+      border: 0;
+      cursor: pointer;
+      background: var(--roof);
+      color: var(--cream-text);
+      font-size: clamp(1.6rem, 4vw, 2.15rem);
+      letter-spacing: 0.03em;
+      padding: 0.8rem 2.5rem;
+      border-radius: 999px;
+      box-shadow:
+        0 12px 32px rgba(58, 36, 18, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    }
+    #play-hero:hover { background: #d26550; }
+    #play-hero:focus-visible,
+    #dock button:focus-visible,
+    #clock:focus-visible {
+      outline: 3px solid var(--cream-text);
+      outline-offset: 3px;
+    }
+    #hero .lede {
+      margin: 0.85rem 0 0;
+      color: var(--cream-text);
+      font-size: 1.05rem;
+      text-shadow: 0 1px 2px rgba(58, 36, 18, 0.7);
+    }
+
+    #dock {
+      position: fixed;
+      z-index: 3;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      display: grid;
+      grid-template-columns: auto minmax(12rem, 1fr);
+      gap: 8px 16px;
+      align-items: center;
+      padding: 10px 12px 12px;
+      background: rgba(246, 237, 216, 0.94);
+      border: 1px solid rgba(58, 36, 18, 0.16);
+      border-radius: 18px;
+      box-shadow: 0 12px 32px rgba(58, 36, 18, 0.18);
+    }
+    .cluster { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    #dock button {
+      appearance: none;
+      border: 1px solid rgba(58, 36, 18, 0.2);
+      background: #fffaf0;
+      border-radius: 999px;
+      padding: 0.45rem 0.85rem;
+      cursor: pointer;
+    }
+    #dock button:hover { background: #fff; }
+    #dock #play-dock { background: var(--roof); color: var(--cream-text); border-color: transparent; }
+    #dock #play-dock:hover { background: #d26550; }
+    #dock #sound[aria-pressed="true"] { background: #3f7a70; color: var(--cream-text); border-color: transparent; }
+    .tilt button { min-width: 2.2rem; padding-inline: 0.55rem; }
+
+    .clock { min-width: 0; }
+    .clock-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.92rem;
+    }
+    #clock { width: 100%; margin: 6px 0 2px; accent-color: var(--roof); }
+    .scale {
+      display: flex;
+      justify-content: space-between;
+      gap: 4px;
+      font-size: 0.72rem;
+      letter-spacing: 0.02em;
+      opacity: 0.75;
+    }
+    .note {
+      grid-column: 1 / -1;
+      margin: 0;
+      font-size: 0.78rem;
+      line-height: 1.35;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 760px) {
+      #dock { grid-template-columns: 1fr; }
+      #credit { font-size: 0.75rem; }
+      #hero { padding-bottom: 46vh; }
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js",
+        "papercraft/": "./src/papercraft/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="loading">
+    <div>
+      <p>Printing the cards…</p>
+      <small>The countryside example is laying out its paper.</small>
+    </div>
+  </div>
+
+  <div id="stage" hidden>
+    <p id="credit">
+      <strong>Countryside</strong>, the worked example shipped with
+      <a href="https://github.com/xikhar/papercraft">Papercraft</a>
+      by Shikhar, MIT. three.js r187.
+      This page adds play, tilt, the light scrub, and mute.
+    </p>
+
+    <div id="hero">
+      <div class="stack">
+        <button id="play-hero" type="button">Play</button>
+        <p class="lede">The cards are flat. One press folds them up.</p>
+      </div>
+    </div>
+
+    <div id="dock">
+      <div class="cluster">
+        <button id="play-dock" type="button">Play</button>
+        <button id="sound" type="button" aria-pressed="false">Sound off</button>
+        <div class="cluster tilt" role="group" aria-label="Tilt the lens">
+          <button type="button" data-tilt="-4,0" aria-label="Tilt left">←</button>
+          <button type="button" data-tilt="4,0" aria-label="Tilt right">→</button>
+          <button type="button" data-tilt="0,2" aria-label="Look steeper">↑</button>
+          <button type="button" data-tilt="0,-2" aria-label="Look shallower">↓</button>
+          <button id="tilt-reset" type="button">Reset tilt</button>
+        </div>
+      </div>
+
+      <div class="clock">
+        <div class="clock-head">
+          <label for="clock">Time · <span id="clock-name">Day</span></label>
+        </div>
+        <input id="clock" type="range" min="0" max="1000" value="250" step="1" aria-describedby="clock-note" />
+        <div class="scale" aria-hidden="true">
+          <span>Dawn</span><span>Day</span><span>Golden</span><span>Dusk</span><span>Night</span>
+        </div>
+      </div>
+
+      <p id="clock-note" class="note">
+        Drag the picture to tilt. Arrows or WASD walk the gardener. Sound stays off until you turn it on.
+        The slider blends the kit’s night, day, golden, dusk, and night lights — dawn is night lifted toward day, not a separate preset.
+      </p>
+    </div>
+  </div>
+
+  <script type="module" src="./src/boot.js"></script>
+</body>
+</html>
