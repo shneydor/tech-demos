@@ -1,5 +1,12 @@
 {
-  "proposed": [],
+  "proposed": [
+    {
+      "id": "print3d",
+      "title": "print3d",
+      "url": "https://x.com/mfranz_on/status/2113929499716849696",
+      "date": "2026-10-24"
+    }
+  ],
   "approved": [
     {
       "id": "2115098609356284223",
@@ -14,7 +21,22 @@
       "url": "https://markrussinovich.github.io/venn-vdm/",
       "date": "2026-11-25",
       "slug": "venn-precedent-desk"
+    },
+    {
+      "id": "2126674130615312458",
+      "title": "Anidoodle",
+      "url": "https://x.com/woodxbt/status/2126674130615312458",
+      "date": "2026-11-30",
+      "slug": "anidoodle",
+      "picked": ["anidoodle", "papercraft", "mg-styles-15"]
     }
   ],
-  "skipped": []
+  "skipped": [
+    {
+      "id": "2126340380950229228",
+      "title": "NVIDIA Auto Ontology",
+      "url": "https://x.com/i/status/2126340380950229228",
+      "date": "2026-11-27"
+    }
+  ]
 }
