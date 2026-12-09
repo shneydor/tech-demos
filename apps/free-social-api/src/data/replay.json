@@ -1,0 +1,1290 @@
+{
+  "recordedOn": "2026-12-09",
+  "banner": "Recorded from Free Social API on 2026-12-09",
+  "radars": [
+    {
+      "kind": "radar",
+      "id": "nasa",
+      "topic": "nasa",
+      "reddit": {
+        "endpoint": "/free/reddit/search",
+        "requestInput": {
+          "query": "nasa",
+          "limit": 5,
+          "postedWithin": "this-week"
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "nasa",
+          "posts": [
+            {
+              "id": "1yfe9ok",
+              "url": "https://www.reddit.com/r/space/comments/1yfe9ok/official_nasa_reveals_the_monumental_first_images/",
+              "author": {
+                "handle": "ChiefLeef22"
+              },
+              "title": "OFFICIAL: NASA reveals the monumental first images from the Nancy Grace Roman Space Telescope",
+              "subreddit": "space",
+              "likes": 52904,
+              "comments": 1003,
+              "postedAt": "2026-12-07T20:50:49.285Z",
+              "thumbnailUrl": "https://preview.redd.it/ksnsmoj2876i1.png?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=665bbd03f505fcead8a944cf2c850ae88213bed9"
+            },
+            {
+              "id": "1yfdtk0",
+              "url": "https://www.reddit.com/user/nasa/comments/1yfdtk0/nasas_first_images_from_the_roman_space_telescope/",
+              "author": {
+                "handle": "nasa"
+              },
+              "title": "NASA's first images from the Roman Space Telescope",
+              "subreddit": "u_nasa",
+              "likes": 1041,
+              "comments": 29,
+              "postedAt": "2026-12-07T20:32:07.039Z",
+              "thumbnailUrl": "https://preview.redd.it/to4dypgs376i1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=c48048a9aae04924f88b9e359e87d03640628834"
+            },
+            {
+              "id": "1yfa4xa",
+              "url": "https://www.reddit.com/r/Cinema/comments/1yfa4xa/i_dont_get_letterboxd_reviewers_sometimes_how_is/",
+              "author": {
+                "handle": "KALLA17061999"
+              },
+              "title": "I don't get letterboxd reviewers sometimes. How is Nasa logo in an american space movie a bad thing on its own ? And how does that make the movie itself bad ?",
+              "subreddit": "Cinema",
+              "likes": 36,
+              "comments": 148,
+              "postedAt": "2026-12-07T18:09:10.683Z",
+              "thumbnailUrl": "https://preview.redd.it/ik7k8eg3h66i1.png?width=140&height=107&auto=webp&s=38cacf13e68a2617e4637837389bf87cc10bc6bf"
+            },
+            {
+              "id": "1yfy50z",
+              "url": "https://www.reddit.com/r/interestingasfuck/comments/1yfy50z/nasa_releases_first_7_images_captured_by_nancy/",
+              "author": {
+                "handle": "SimaR008"
+              },
+              "title": "NASA releases first 7 images captured by Nancy Grace Roman Space Telescope",
+              "subreddit": "interestingasfuck",
+              "likes": 493,
+              "comments": 30,
+              "postedAt": "2026-12-08T14:06:57.640Z",
+              "thumbnailUrl": "https://preview.redd.it/qoymcu1bcc6i1.jpeg?width=140&height=98&auto=webp&s=1b1e3b8bfefa4b207f6a36c678ab08a9a795729e"
+            },
+            {
+              "id": "1yf1r1c",
+              "url": "https://www.reddit.com/r/aliens/comments/1yf1r1c/a_mysterious_cube_the_size_of_the_moon_appears_in/",
+              "author": {
+                "handle": "ua-stena"
+              },
+              "title": "A mysterious cube the size of the Moon appears in a new NASA image of the Sun, raising speculation that it could be an enormous alien object hidden in solar plasma",
+              "subreddit": "aliens",
+              "likes": 1006,
+              "comments": 386,
+              "postedAt": "2026-12-07T12:16:37.911Z",
+              "thumbnailUrl": "https://external-preview.redd.it/PG1w-tzysA9waPdtYf80gPBa2ENmt2juKJi_2_0yPUk.jpeg?width=140&height=78&auto=webp&s=0cc1d3229be98ae0f21fd0da9305d0eafee7a4db"
+            }
+          ]
+        },
+        "recordedOn": "2026-12-09"
+      },
+      "tiktok": {
+        "endpoint": "/free/tiktok/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "nasa",
+          "limit": 5,
+          "sortBy": "most-liked",
+          "postedWithin": "this-month"
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "nasa",
+          "videos": [
+            {
+              "id": "7707988445762718990",
+              "url": "https://www.tiktok.com/@space5600/video/7707988445762718990",
+              "author": {
+                "handle": "space5600",
+                "displayName": "space\ud83d\ude80"
+              },
+              "text": "Sometimes, all you need is a view from space to realize how beautiful our little Earth really is. \ud83c\udf0d\ud83d\ude80\u2728\u201d#ISS #NASA #space5600 #fyp #fyp\u30b7",
+              "likes": 1786725,
+              "comments": 22885,
+              "shares": 126651,
+              "views": 16585410,
+              "durationSeconds": 248,
+              "postedAt": "2026-11-14T11:32:33.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o0ZXIsLfGYkBPyIwHEGAQq8tjeVAjCXIOIIies~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=46556b7d&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=cqkWYz1IZT6jwXoAq0%2FXbxBzh3Y%3D"
+            },
+            {
+              "id": "7710192643380088094",
+              "url": "https://www.tiktok.com/@dailymail/video/7710192643380088094",
+              "author": {
+                "handle": "dailymail",
+                "displayName": "Daily Mail"
+              },
+              "text": "NASA has transformed data from distant galaxies into extraordinary cosmic soundtracks, allowing us to hear some of the universe\u2019s most active star-forming regions. One of the galaxies featured is Messier 82, also known as a starburst galaxy, where stars are forming tens or even hundreds of times faster than in our own Milky Way. By combining observations from NASA\u2019s Chandra, Hubble and James Webb space telescopes, scientists have converted different wavelengths of light into musical notes, pitches and sounds. #NASA #stars #Science #viral #interesting",
+              "likes": 1446363,
+              "comments": 13471,
+              "shares": 111365,
+              "views": 7050593,
+              "durationSeconds": 24,
+              "postedAt": "2026-11-20T10:05:30.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oUAEI4BwaATgObuiCGdaPkAnA2hABAi9PAEiE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=53d0372c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=%2F05Hz9z7aExjSMkawSTrN8RMM2U%3D"
+            },
+            {
+              "id": "7712194016846171405",
+              "url": "https://www.tiktok.com/@cosmic.garden02/video/7712194016846171405",
+              "author": {
+                "handle": "cosmic.garden02",
+                "displayName": "Cosmic Garden"
+              },
+              "text": "Debunking the space is fake conspiracy #space #nasa",
+              "likes": 773880,
+              "comments": 6647,
+              "shares": 25300,
+              "views": 2694219,
+              "durationSeconds": 97,
+              "postedAt": "2026-11-25T19:31:48.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/o46Chf5HxAcIBU6ICs0iAMAqNigiIAPq1tvlAo~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=bb74f6ba&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=%2BLuW345Z14MkXqPWReyU%2BiOrYl0%3D"
+            },
+            {
+              "id": "7707355293805546765",
+              "url": "https://www.tiktok.com/@mars.secrets2/video/7707355293805546765",
+              "author": {
+                "handle": "mars.secrets2",
+                "displayName": "Mars Secrets"
+              },
+              "text": "Nasa releases insane new footages from Mars 250 million miles away from us #Mars #NASA #Rover",
+              "likes": 760537,
+              "comments": 5869,
+              "shares": 34208,
+              "views": 5811976,
+              "durationSeconds": 10,
+              "postedAt": "2026-11-12T18:35:10.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okAHAafseVVQ8E3A5HMAeIvvk7DjQ2XAAKzIQn~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=87b557ac&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=xiwT4dOxNOrouQRO2mw47sPO%2Bns%3D"
+            },
+            {
+              "id": "7715364118387068167",
+              "url": "https://www.tiktok.com/@antiapz/video/7715364118387068167",
+              "author": {
+                "handle": "antiapz",
+                "displayName": "AntiAPZ"
+              },
+              "text": "Joe bart the traitor || jupiter 2011 incident || #jupiter2011 #jupiter2011incident #traitorjoe #edit #animation",
+              "likes": 617399,
+              "comments": 4480,
+              "shares": 134827,
+              "views": 2829384,
+              "durationSeconds": 31,
+              "postedAt": "2026-12-04T08:33:21.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8Ij9qQk64C3DhG0CAeOLpA4EUQftLOjDPJWeI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=0a3c8d2f&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=XQVroFtCFCFTa72DD2dcnyAgpZ0%3D"
+            }
+          ]
+        }
+      },
+      "youtube": {
+        "endpoint": "/free/youtube/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "nasa",
+          "limit": 5
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "nasa",
+          "videos": [
+            {
+              "id": "sdqmf-ZuWJ4",
+              "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4",
+              "author": {
+                "handle": "NASA",
+                "displayName": "NASA"
+              },
+              "title": "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
+              "channel": {
+                "id": "UCLA_DiR1FfKNvjuUpBHmylQ",
+                "name": "NASA"
+              },
+              "text": "We're sharing the first images from our newest space telescope. Come watch with us. NASA's Nancy Grace Roman Space\u00a0...",
+              "likes": 21914,
+              "comments": 0,
+              "views": 757647,
+              "durationSeconds": 2902,
+              "postedAt": "2026-12-07T21:20:28.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/sdqmf-ZuWJ4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBCV_C0GqQwuUmbgU9C3YKNTiO3BQ"
+            },
+            {
+              "id": "zY-ep8L9KGQ",
+              "url": "https://www.youtube.com/watch?v=zY-ep8L9KGQ",
+              "author": {
+                "handle": "NASA",
+                "displayName": "NASA"
+              },
+              "title": "Live Video from the International Space Station (Official NASA Stream)",
+              "channel": {
+                "id": "UCLA_DiR1FfKNvjuUpBHmylQ",
+                "name": "NASA"
+              },
+              "text": "Watch live video from the International Space Station, including inside views when the crew aboard the space station is on duty.",
+              "likes": 2061,
+              "comments": 0,
+              "postedAt": "2026-12-07T14:35:04.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/zY-ep8L9KGQ/hq720.jpg?v=6b16c418&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLByV--mjgst3HIjSlHdCZ2aaEvBFA"
+            },
+            {
+              "id": "1NnJYU17ulc",
+              "url": "https://www.youtube.com/watch?v=1NnJYU17ulc",
+              "author": {
+                "handle": "NASA",
+                "displayName": "NASA"
+              },
+              "title": "Live High-Definition Views from the International Space Station (Official NASA Stream)",
+              "channel": {
+                "id": "UCLA_DiR1FfKNvjuUpBHmylQ",
+                "name": "NASA"
+              },
+              "text": "Live views from the International Space Station are streaming from an external camera mounted on the station's Harmony module.",
+              "likes": 963,
+              "comments": 0,
+              "postedAt": "2026-12-07T14:35:57.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/1NnJYU17ulc/hq720.jpg?v=6b16c44d&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC4wvgqhD63e8IVSVLJb45NmpcKxg"
+            },
+            {
+              "id": "Lbnb_HZP9io",
+              "url": "https://www.youtube.com/watch?v=Lbnb_HZP9io",
+              "author": {
+                "handle": "NASA",
+                "displayName": "NASA"
+              },
+              "title": "The Europa Concept (Full Documentary)",
+              "channel": {
+                "id": "UCLA_DiR1FfKNvjuUpBHmylQ",
+                "name": "NASA"
+              },
+              "text": "What mysteries lie within Jupiter's moon, Europa? Our Europa Clipper spacecraft is on its way to find out. Europa Clipper lifted off\u00a0...",
+              "likes": 18192,
+              "comments": 0,
+              "views": 1241876,
+              "durationSeconds": 3767,
+              "postedAt": "2026-12-03T20:59:53.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/Lbnb_HZP9io/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXQEe4eqvfhg2SrC_qwDNyf1ngug"
+            },
+            {
+              "id": "OcSLIfTf4uY",
+              "url": "https://www.youtube.com/watch?v=OcSLIfTf4uY",
+              "author": {
+                "handle": "NASA",
+                "displayName": "NASA"
+              },
+              "title": "NASA\u2019s Northrop Grumman Commercial Resupply Services 25 Rendezvous and Capture",
+              "channel": {
+                "id": "UCLA_DiR1FfKNvjuUpBHmylQ",
+                "name": "NASA"
+              },
+              "text": "After a successful Nov. 29 launch from Cape Canaveral Space Force Station in Florida, the Northrop Grumman Cygnus XL\u00a0...",
+              "likes": 1215,
+              "comments": 0,
+              "views": 82403,
+              "durationSeconds": 6678,
+              "postedAt": "2026-12-01T08:06:31.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/OcSLIfTf4uY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCy5CfRQPbAefasjp_ylTaCMlVbMA"
+            }
+          ]
+        }
+      },
+      "creators": [
+        {
+          "endpoint": "/free/reddit/user",
+          "recordedOn": "2026-12-09",
+          "requestInput": {
+            "handle": "nasa"
+          },
+          "httpStatus": 200,
+          "monidStatus": "COMPLETED",
+          "errorMessage": null,
+          "output": {
+            "handle": "nasa",
+            "displayName": "NASA",
+            "bio": "Explore the universe and discover our home planet with NASA. \n\nVerification: nasa.gov/socialmedia",
+            "followers": 432551,
+            "posts": 925,
+            "verified": true,
+            "url": "https://www.reddit.com/user/nasa/",
+            "postKarma": 262219,
+            "commentKarma": 170332,
+            "joinedAt": "2018-05-15T21:25:14.992Z"
+          }
+        },
+        {
+          "endpoint": "/free/tiktok/profile",
+          "recordedOn": "2026-12-09",
+          "requestInput": {
+            "handle": "space5600"
+          },
+          "httpStatus": 200,
+          "monidStatus": "COMPLETED",
+          "errorMessage": null,
+          "output": {
+            "handle": "space5600",
+            "displayName": "space\ud83d\ude80",
+            "bio": "NASA ISS \ud83d\udef0\ufe0f@space5600",
+            "followers": 2300000,
+            "following": 1,
+            "posts": 43,
+            "verified": false,
+            "private": false,
+            "avatarUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/c8b771a6a48d46e0707dcc5851c239b2~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=ebcb1ee5&x-expires=1796997600&x-signature=LIZJKH9HkODahwdZVFwLRJJUPVI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+            "url": "https://www.tiktok.com/@space5600",
+            "likes": 13000000
+          }
+        },
+        {
+          "endpoint": "/free/youtube/channel",
+          "recordedOn": "2026-12-09",
+          "requestInput": {
+            "channel": "@NASA"
+          },
+          "httpStatus": 200,
+          "monidStatus": "COMPLETED",
+          "errorMessage": null,
+          "output": {
+            "handle": "NASA",
+            "displayName": "NASA",
+            "bio": "NASA's mission is to pioneer the future in space exploration, scientific discovery, and aeronautics research.\r\n\r\nTo do that, we have worked around the world\u2014and off it\u2014for more than 60 years, searching for answers to fundamental questions about our place in the universe. We're exploring space and discovering Earth. Join us on this exciting and important journey.",
+            "followers": 15200000,
+            "posts": 6213,
+            "verified": true,
+            "avatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_mAavC7uPluTw_kro_ji26VOxzjsQ6FFnAdtaFi6mmJu8A=s68-c-k-c0x00ffffff-no-rj",
+            "url": "http://www.youtube.com/@NASA",
+            "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ"
+          }
+        }
+      ],
+      "transcript": {
+        "endpoint": "/free/youtube/transcript",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "video": "sdqmf-ZuWJ4",
+          "language": "en"
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "videoId": "sdqmf-ZuWJ4",
+          "language": "en",
+          "text": ">> Recent observations hint that our standard model of the universe is incorrect. >> And. Welcome to Kennedy Space Center in Florida, where we will soon launch NASA's Nancy Grace Roman Space Telescope. [MUSIC] >> Ignition and liftoff. >> Roman will be able to confirm this and provide the data needed to explore the new phenomenon. >> Roman will travel nearly 1 million miles away from Earth to Lagrange Point L2. The telescope will provide a vast new atlas of the universe. >> Just one day. Roman will downlink 1.4TB of data. >> Roman's vast reach will allow us to find the weird, the rare, and the unusual. >> We're dealing with billions of pixels in the data. >> You know, so it feels like I'm on the edge of a precipice. And we're just about to set a foot off into the unknown. >> Kerrod systems. >> Starting Roman observations. Now. >> Go ahead. >> Get a shot of me today. Well, thank you again. Good afternoon. I want to once again thank AGU president Brandon Jones, president elect Ben Zeitchik, executive director and CEO. Janice. Janice Lachance and the entire AGU team for hosting us today. I also want to recognize Nikki Fox. She's our head of science at NASA, Jamie Dunn, who led Roman through years of development and now leads the Goddard Space Flight Center. Jackie Townsend. She served as Jamie's deputy on. Roman, now leads the mission as project manager. But once the commissioning is complete, Jackie will become the Science Mission Directorate director of flight programs and. [APPLAUSE] [APPLAUSE] And of course, there's many members of the Roman team that are joining us here at AGU and many that have also gathered at Goddard for today's livestream. I just want to let you know your leadership, your dedication, your perseverance has brought us all to this extraordinary day, and I'm grateful. I also want to recognize Senator Chris Van Hollen, Representative Glenn Ivey, and the congressional committee staff that is joining us here, as well as at at Goddard. Now, even even the best managed programs like Roman, they are not inexpensive. So we very much appreciate your support. And I trust you will find these efforts more than worth it. And thank you for being part of this occasion. Among a long list of accomplishments, NASA is known for our great observatories. Now, Hubble revealed the universe far larger, more dynamic, and more beautiful than we ever could have imagined. James Webb allowed us to look deeper into cosmic history than ever before, and today the world is being introduced to the next great observatory, the Nancy Grace Roman Space Telescope. Now, it's appropriate that this observatory carries the name of Nancy Grace Roman. She was NASA's first chief astronomer and a driving force behind the Hubble Space Telescope. Now, Roman itself began as an opportunity. It was a 2.4m mirror made available by our friends at the National Reconnaissance Office, and was placed in the hands of an incredibly talented NASA team. And over 16 years, people across Goddard, JPL, industry, universities and our partners turned that opportunity into what is today a national treasure. Now, Roman is a very impressive machine. So more than 42ft long, a 7.9ft primary mirror, the same size as Hubble, alongside a nearly 300 megapixel wide field instrument, Roman features a JPL built coronagraph designed to block out the overwhelming light of distant stars so we can directly image the worlds around them. Now, with a field of view at least 100 times that of Hubble, and more than 1000 times the scan rate. Roman will provide a vast new atlas of the universe, potentially revealing more than 100,000 new exoplanets while helping us understand dark matter, matter, dark energy mysteries that may change our fundamental understanding of the universe itself. Her surveys will capture enormous regions of the cosmos with extraordinary precision and return images so large and detailed there is no screen on earth capable of displaying them at full resolution. Roman will help us better understand what we know to be out there and discover what we never even knew, to seek. Thousands of engineers, scientists, technicians, managers and partners designed it, built it, tested it, integrated it, and prepared it for flight, ultimately delivering Roman ahead of schedule and under budget. That is an achievement worth celebrating, an example that should be learned from, improved upon, and replicated over and over and over again. Now, just a few months ago, we watched all of that work leave earth from Historic Launch Complex 39 A aboard a Falcon Heavy 27 Merlin engines generated more than 5 million pounds of thrust, accelerated Roman to more than 22,000mph, and sent her on a journey nearly 1 million miles from home. Now, following the successful launch, the global importance of this mission was on full display as president of the United States called in to congratulate the team responsible for sending Roman on her way. Now she continued on to the second Lagrange point, L2, where while completing her journey and commissioning, she finally opened her eyes and in the first light, Roman saw more of the universe than anything we have ever put in space before. And today, for the first time, we get to share what she saw with all of you. Now, Roman's observations will help us tackle some of the biggest unanswered questions in science. What is the nature of dark matter? What is causing the accelerated expansion of the universe? How do galaxies evolve over cosmic time? How many of our planetary systems throughout our galaxy. How common is it? And ultimately, how unique is our own place in the universe? Somewhere in that enormous volume of information, Roman will return may also be answers to the questions this generation has never even thought to ask. Now, the honor and privilege to pursue those answers is part of what sets this agency and this agency, this agency, and this nation apart. There is no business case for a tool of discovery like Roman, no obvious return on investment in unlocking the mysteries of the universe, or seeing what no one has ever seen before. We do it because we choose to. Because great nations don't remain great by living in past glory. Great nations do great things. They push the boundaries of human knowledge and pursue discoveries who value may never fit neatly into a slide deck or a balance sheet, but can fundamentally change what humanity knows about the universe and our place within it. Today, we get to see what that choice has made possible. The first image we have for you spans 19,000 light years and reveals an incredibly dynamic region of our home galaxy known as the Carina Nebula complex, much of which has never been imaged in high resolution. The image contains 1.3 billion pixels, including 2.5 million stars, enormous clouds of gas and obscuring lanes of dust. Those are the numbers that are almost impossible to comprehend until you see them. Now, thankfully, the wait is over, and it is my privilege to share the very first image from NASA's Nancy Grace Roman Space Telescope. You all ready? Let's count down with me. Let's do this. Five, four, three. Two. One. [APPLAUSE] [APPLAUSE] [MUSIC] And with. >> That. >> These are the cosmic cliffs. [MUSIC] We have seen them like this before. But this is Roman's view. [MUSIC] Roman sees past the edges of the cliffs. Past the edges of the huge bubble formed by bright young stars. [MUSIC] Out to a nebula rich with detail. This is Roman's great power, combining exquisite detail and massive scale. These three fields of view join together to form an image with over 1 billion pixels. [MUSIC] They reveal the stellar nurseries of the Carina Nebula complex, with billowing curtains of gas glowing brightly. Thick clouds of dust that tint the stars behind a rich red, like a stellar sunset. Intricate features never glimpsed in this detail and showcasing the complexity of our Milky Way galaxy. And clusters of bright young stars, their brilliant spikes marking Roman's unique fingerprint. This mosaic highlights Roman's capabilities, scope, and detail in one pass, capturing our universe like never before. >> Good afternoon and welcome to the joy of NASA science. Roman's cosmic surveys will reveal billions of galaxies, thousands of supernovae, and tens of billions of stars. Roman's ability to do this lies with its efficiency and speed. With its large field of view, Roman is able to survey the sky a thousand times faster than Hubble can while maintaining similar sensitivity and infrared resolution. But more than that, Roman will be able to make these observations with remarkable precision and stability. These unique capabilities represent a quantum leap for astronomy. We will be able to study the same regions multiple times, recording cosmic movies with unprecedented sensitivity and scale. Exploring the universe in both space and time will reveal a wealth of transient phenomena that are out of reach for any of our existing observatories. Roman's deep sensitivity and high resolution will also allow us to get a new picture of regions much further from home, like this image you're about to see of the bar of the Large Magellanic Cloud. You're going to take a journey into a dense sea of stars that is not part of our galaxy. This is an immense step forward for astronomy. Roman is allowing us to reach beyond our galaxy and take a deep dive into one of our galactic neighbors. Simultaneously measuring hundreds of thousands of stars at once, we'll see how our neighboring galaxies are alive, and watch as the objects within them change as we monitor the sky. We'll be able to see our galactic neighbors blink back at us. We'll uncover stars being consumed by black holes, exploding supernovae, and seismic stellar mergers. We'll discover just how dynamic our universe really is. We'll also unveil troves of uncommon celestial objects and events along that way. It could even help us discover entirely new phenomena that we don't yet know to look for. It'll also help us to dare to answer questions that we haven't even dreamed of yet. So now it's time for us to leave our galaxy. Ladies and gentlemen, the second image from the Roman Space Telescope. >> Welcome to one of our closest galactic neighbors, the Large Magellanic Cloud, or LMC. Its central region, seen by Roman, is awash with bright stars. Visible to the naked eye in the southern skies. The LMC is one of the best measured objects in the universe. [MUSIC] Using that depth of understanding, the Roman team captured the galaxy in a specific way, calibrating Roman's instruments to incredible precision and enabling the mission's core science. Roman's special observations lasted over 27 hours and created a unique image incorporating Roman's full wavelength range and a gargantuan 2.5TB of data. The dense stars of the central region, called a bar for its shape sit off center, hinting at a gravitational tug of war with its neighbors. Blue wisps of nebula stand out against the fractal backdrop of stars. Roman's infrared vision pierces the entire LMC, unveiling distant galaxies behind it. Scattered amongst the field are hundreds of lively variable stars. Their changes become visible in Roman's repeated viewings. Roman will push the envelope in time. Domain astronomy. Seeing the active universe and not just static snapshots, but as a movie with changes occurring every moment. As the Large Magellanic Cloud suggests, the cosmos is a dynamic place, and Roman is ready to capture it. >> Every observatory, every instrument we build brings unique capabilities. The images you've seen so far are from Roman's wide field instrument. That is what has captured these exquisite panoramas of the universe. But that's not Roman's whole story, nor its only instrument. Roman also features an instrument that will focus on single star systems and cancel out the light from the host star. The coronagraph instrument. Why would astronomers want to cancel light from a star? Ultimately, we plan to build a telescope, the Habitable Worlds observatory, that will search for life on planets around other stars. And to do that, we need to capture light from those other worlds right next to those much, much brighter stars. And the host stars will blind our detectors unless we cancel that light with extraordinary precision, ultimately blocking out 10 billion photons of light from the star for every single precious photon we want to capture from a potentially habitable world right next door. That's a challenge. That is a massive generational technological challenge. But with Roman, we're taking a huge important step to meet. And as you've seen today, we've taken that step demonstrating the most advanced technology ever flown in space to address this need. With this technology, Roman will unveil smaller, older and colder worlds than previous direct imaging campaigns ever have. And it'll bring us one monumental step closer to imaging rocky planets like our home world. Previewing the technology breakthrough necessary to advance NASA's search for life on worlds like our own. With missions like the Habitable Worlds Observatory. One day. Now, this image will look different from the others you'll see today. Here, it's what you don't see. That's impressive. Using Roman, astronomers have canceled out the light of a nearby star beta Corona, and it looks different because that is what it was meant to do. And it's doing that better than anything that's ever been done before. The next big step in the search for life, shown in this image was made by Roman's coronagraph instrument. >> Coronagraph is the other side of Roman's personality. It doesn't create expansive vistas like the Wide-field instrument, but its capabilities are no less impressive. [MUSIC] This piano sized camera can remove the light of a host star to reveal the faint light of an orbiting planet. Roman points directly at a bright star like Beta Carina here, and the Coronagraphs elements get to work. Mirrors only two inches across, but backed by 1600 tiny actuators, imperceptibly flex to remove irregularities in the light. Together with these mirrors, special masks create destructive interference to dim the star, similar to how sound canceling headphones quiet noise computer systems on the ground form a feedback loop that help Roman slowly remove more and more of the star's intense light, painstakingly digging the dark hole that will allow planets to appear. Though no known planets exist around Beta Carina, this test shows that Roman will be able to capture light from planets themselves millions of times fainter than the star, paving the way for future missions to observe a planet like our home. >> You've already seen how Roman can take us deep into a neighboring galaxy, dazzling us with a sea of stars and detecting their variability. But this observatory is also able to show us other nearby galaxies in full context. From their dusty hearts to their outer reaches, to their telltale signs of past interactions with Roman's large field of view. We will be able to see the full extent of nearby galaxies that are in different stages of evolution, creating a city map for each with street level detail. This will reveal new laboratories to study the complex interplay of their gas, dust and stars, and give us critical context for how galaxies behave on small and large scales. Nearby galaxies are benchmarks, and Roman's images are windows into their histories, peering billions of years into the past. In this way, Roman acts as a cosmic archeologist, reconstructing the lives of galaxies spread across the universe. And there is more. Roman's panoramic data can be combined with observations from other telescopes that NASA's fleet, like Hubble, Chandra, Fermi, and Webb. To understand these systems in a holistic way. We will then be able to apply what we learn to the myriad of galaxies that lie too far to resolve their details, creating a new Rosetta Stone for understanding the distant cosmos. The image you're about to see unveils two of these nearby galaxies Fornax A, with its celestial companion, NGC 1317. It represents the first of many galactic ensembles Roman will observe. You'll see the history of Fornax A revealed through extended shells, arcs, and streams that at first glance appear to be dust. But Roman's fine resolution reveals this haze to be multitudes of individual stars, with the fourth image from the Roman Space Telescope, we're revealing our universe's galactic blueprints. >> Roman will study galaxies by the millions. Most of them far in the distance. [MUSIC] But some close enough to fill even Roman's expansive view. In doing so, Roman will teach us more about how galaxies and their contents form and evolve over time. This larger galaxy is Fornax A, also known as NGC 1316, a lenticular galaxy about 60 million light years away. Its smaller companion is NGC 1317, a more familiar looking barred spiral galaxy. Roman's capabilities will allow us to seamlessly study the details of the bright galactic hearts all the way out to their wispy fringes. The wide field instrument's infrared sensitivity allows even the faintest features to appear for the first time. Those speckled wisps are the stars of Fornax, a usually two tiny and numerous to resolve. As the dots Roman can see their arcs and shell like layers, hinting at ancient encounters with other galaxies and the invisible dark matter that >> Surrounds them. >> Lurking in the background. As with most Roman images, our galaxies more distant yet Fornax A is slowly joining a dense cluster of these galaxies whose warped light whispers secrets of the cosmos. Galaxies are dynamic engines, and the flow of these clouds of stars tells the story of billions of years of celestial upheaval. [MUSIC] >> One of Roman's core objectives is to peer into the unknown. Roman's expansive surveys will reveal a wealth of information beyond not only what the eye can see, but beyond the reaches of any wavelength of light. The invisible architecture that governs the universe itself. It will do this by rapidly mapping wide swaths of the large scale cosmic structures in greater detail to study the underlying framework of the universe. This cosmic highway connects the things we can see to that which we cannot. Dark energy and dark matter. These two poorly understood aspects of the universe drive its evolution and expansion, with dark matter and its gravity pulling everything together to form galaxies. While a dark energy spreads the universe apart, Roman's bigger picture will yield us captivating vistas of this cosmic web, divulging new clues to the inner workings of our universe that we've not been able to access until now. Roman will see how these invisible governing forces are holding galaxies together and pushing them away from their neighbors, leaving visible traces to how they impact our universe. The image you're about to see is a precursor to a Roman deep field, where we look towards the distant edge of the observable universe. We trained Roman on this patch of sky long enough to delve deep, drawing out a cosmic sea of galaxies. We intentionally aimed at a well-known, dynamic section of the sky centering on the galaxy cluster. Abell 3128, with the simple goal of seeing a lot of things happening at once. The result is an intergalactic light show that reaches beyond light itself. The fifth image from the Roman Space Telescope. >> Welcome to the galaxy cluster Abell 3128. [MUSIC] This is the deepest image Roman has revealed so far, and a mere hint of what is to come. The foreground galaxies are close to us in the scale of the universe, only 800 million light years away. This light began its journey to us before the dawn of complex life on earth. Roman's sensitive gaze reveals their delicate structures. But the true magic of this image is not the cluster in front, but the more distant background. Galaxies. Thousands of them. They are everywhere. The light from these galaxies, warped by hidden forces, will tell us about the structure of the cosmos and reveal the secrets of dark energy. Roman's advanced optics enable it to split the light from each object into a spectrum, allowing scientists to better study the inner workings of each structure. Like all Roman images, Abell 3128 invites exploration. There are surprises and discoveries everywhere. An incredible variety of galactic shapes. Two galaxies locked in a titanic gravitational struggle. Some galaxies are even twisted into arcs by the mass between us and them. This image has vast and rich with detail as it is, represents only one of thousands. Roman will take as part of a survey that will methodically scan 12% of the entire sky. The wealth of the universe is out there, and Roman will bring it to us. >> We're now heading to a unique place, the center of our own galaxy. With Roman's wide field of view, high resolution and efficient survey capability were set to make an extraordinary deep, sharp map of the central region of our own galaxy. This is the only observatory that can provide this combination of precision and scale, and take us on a journey into the core of our own galaxy, bringing us to places we haven't been able to go before, and revealing sights no one has ever before witnessed. And even this mosaic is just a small window into Roman's planned surveys of the Milky Way and its central, luminous hub. We're about to see a preview of Roman's ability to catalog our galaxy in a completely new way, unveiling troves of stars and detecting their unseen planets, many similar to those in our solar system, along with many that are more exotic. Roman owes its planet finding proficiency to being able to distinguish and monitor hundreds of millions of stars packed closely together, tracking their light will reveal planets far across our galaxy. Completing the Milky Way's first planetary census and helping us better understand how our own solar system fits in. Roman does huge, ambitious things. You're about to see an image that contains a mass of 28 Roman fields of view, making it the largest we're revealing today. And even though this image is gigantic compared to what we're used to, it's small for Roman. Our key science will come from the full Roman surveys. And these great images we're seeing today are waypoints along that journey. So as we marvel at the vast expanse of this extraordinary image, we can ponder just how much more is still to come. The sixth image. >> This is the center of our own galaxy, the Milky Way. Roman's infrared gaze pierces the veil of dust, revealing an ocean of stars. [MUSIC] From dim red dwarfs to bright giants shining through from the other side of the galaxy. Many of these stars are visible for the first time ever. Roman resolved 300 million stars in this image, and his images go. [MUSIC] This one is a monster. It's not one, not four, but 28 of Roman's fields of view, a mosaic containing over 10 billion pixels, more than one for every human on earth. Here, at the very core is a ravenous beast. The supermassive black hole called Sagittarius A star. As Roman monitors this region. Many of the closest stars will change position swirling around in the black hole's grasp. Threads of dark dust run throughout, closing doors onto the cosmos by masking distant stars. Colorful nebulas peek out from this inky backdrop. Stars are not the only residents here. Hidden in this field, waiting for Roman to reveal them are tens of thousands of unseen planets. Roman will return to this region again and again, seeking changes in the brightness of individual stars, hinting at planets passing by. More than any other observation so far, this image hints at Roman surveying power and planet finding promise. >> For a final image. We trained Roman on a well known part of the sky, showcasing its high resolution and deep sensitivity on a grander scale than has been possible before. This region has been famously imaged with Hubble and Webb, and now Roman has captured far more area to view it differently than they ever could. In eight pointings and just over ten hours exposure, Roman covered the entirety of the Orion Nebula, adding sharp new contrast to previous observations. It unveils a cradle of stellar and planetary birth, providing stunning new context to the captivating images that came before it. This image, and all of the others represent not only the unique new capabilities Roman brings, but also the sheer potential unlocked by joining forces with the observatories that will run alongside it, both in space and on the ground. This image was a bonus possible only because when Roman's eyes opened for the first time, it was immediately able to create beautiful images even before tuning the guiding. Even before tuning the focus. So even after launch, Roman continues to produce ahead of schedule. The outstanding images we're seeing today are a testament to the teams that designed and built the observatory, to the teams that operated, making sure that no hour is left unused, and the teams that process the data into these beautiful visuals, these images represent the culmination of many years of work by a large group of exceptionally talented people. It's amazing to be, at this point. To all the folks who've supported Roman in any way, we've arrived. [APPLAUSE] Data from this observation and all of Roman's other targets is for everybody. It will go public tomorrow. All of the missions, future observations will be public immediately upon processing, inviting all to explore and do incredible science. We invite you to investigate it and share your images with us. We can't wait to see what we discover together. The universe awaits. >> Orion the Hunter. A nebula in the constellation familiar to many in the winter sky. [MUSIC] One of the brightest nebulas in the Milky Way, Orion is the home to intense starbirth. This image joined the first look observations unexpectedly. From the beginning, Roman was so efficient and so effective that there was room in the schedule to capture the eight fields of view and four different wavelengths that make up this mosaic. [MUSIC] We owe this image to the team that designed and built Roman with such precision. Tucked in this view are powerful stellar jets blasting material outward with incredible speed. [MUSIC] Nascent stars generate intense winds, pushing and sculpting the gas into billowing curtains. [MUSIC] Their energetic output lighting up the heart of the nebula. Scattered across this field are newborn stars still surrounded by the disks of gas and dust that formed them. And which could eventually become orbiting planets. Galaxies reddened as the nebula's dust filters out bluer light peek through, revealing the cosmos beyond our galaxy. Orion has been imaged by many of our great observatories. Roman expands our view outward to show the ripples of bright gas and dust, slowly darkening against a sea of stars. Roman paints the sky as an intricate canvas of light, texture and discovery, rivaling the works of the greatest artists who ever lived. >> That gave me chills. Unbelievable. Unbelievable work. I just want to thank you all for joining us today. And once again, thank you to Nikki, Jamie, Jackie, and the thousands of scientists, engineers, technicians, operators, industry partners and support teams whose talent and persistence and hard work made everything we have all just seen possible. Today belongs to all of you, and I hope you take enormous pride, not only in this moment, but in all that will be revealed on the incredible road ahead. Because what we have seen today hardly registers when compared to the scale of data, the wonder and discoveries that will be unleashed throughout Roman's mission, she will return an extraordinary volume of data that will be available to scientists around the world, helping us understand, again, dark matter, dark energy, trace how galaxies are formed and evolve across cosmic time, and reveal new worlds previously hidden by distant stars, and almost certainly uncover phenomena we did not know existed, and answer questions we have not yet thought to ask. Those discoveries will give us a greater understanding of the universe around us, but they will also help shape what comes next. They will tell scientists where to look, help engineers understand what instruments should follow, influence the missions we choose to undertake, and give the next generation a higher starting point than the one we inherited. Just as Hubble and Webb gave this generation a view of the universe that those who came before us could only have imagined. And somewhere, a kid will see one of those images and feel that fire of exploration. And maybe they will look at a field filled with millions of stars, a galaxy we had never studied in this kind of detail, or a world orbiting a distant sun, and begin asking questions that no one around them can yet answer. Perhaps they will grow up to join this great adventure of discovery. Build the instruments that will follow Roman. Solve a mystery. This generation could not do the job better than we ever did, and carry humanity farther into the universe than any of us can presently imagine. This is an extraordinary privilege of building something like Roman. We may never know all of the discoveries it will make, the questions it will inspire the people whose lives will be changed because they looked at an image like the ones we saw today and decided they wanted to know what was out there. Roman has opened her eyes on the universe, and for years to come, all of us will have the privilege of seeing what she finds. Thank you all.",
+          "segments": [
+            {
+              "startMs": 135768,
+              "durationMs": 3137,
+              "text": ">> Recent observations hint"
+            },
+            {
+              "startMs": 137570,
+              "durationMs": 3537,
+              "text": "that our standard model of the"
+            }
+          ],
+          "segmentsOmitted": 1051
+        },
+        "note": "Transcript segments after the first 2 were omitted from this file (1051 more). text is the transcript the API returned."
+      }
+    },
+    {
+      "kind": "radar",
+      "id": "claude-code",
+      "topic": "claude code",
+      "reddit": {
+        "endpoint": "/free/reddit/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "claude code",
+          "limit": 5,
+          "postedWithin": "this-week"
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "claude code",
+          "posts": [
+            {
+              "id": "1ycupt2",
+              "url": "https://www.reddit.com/r/ClaudeAI/comments/1ycupt2/i_dont_understand_claude_code_whats_the_difference/",
+              "author": {
+                "handle": "justarager1"
+              },
+              "title": "I don't understand Claude Code, what's the difference?",
+              "subreddit": "ClaudeAI",
+              "likes": 410,
+              "comments": 175,
+              "postedAt": "2026-12-04T17:56:08.957Z"
+            },
+            {
+              "id": "1ygg9cq",
+              "url": "https://www.reddit.com/r/ClaudeCode/comments/1ygg9cq/all_three_of_my_paid_claude_accounts_permanently/",
+              "author": {
+                "handle": "DepartureCreepy"
+              },
+              "title": "All three of my paid Claude accounts permanently suspended \u2014 founder and heavy Claude Code user",
+              "subreddit": "ClaudeCode",
+              "likes": 185,
+              "comments": 362,
+              "postedAt": "2026-12-09T03:27:21.746Z"
+            },
+            {
+              "id": "1yf33x5",
+              "url": "https://www.reddit.com/r/ClaudeCode/comments/1yf33x5/what_actually_cut_my_claude_code_usage_after/",
+              "author": {
+                "handle": "Obvious_Gap_5768"
+              },
+              "title": "What actually cut my Claude Code usage, after months of using it all day",
+              "subreddit": "ClaudeCode",
+              "likes": 51,
+              "comments": 31,
+              "postedAt": "2026-12-07T13:24:57.639Z"
+            },
+            {
+              "id": "1yenrrl",
+              "url": "https://www.reddit.com/r/ClaudeAI/comments/1yenrrl/i_made_this_video_with_claude_code_no_video/",
+              "author": {
+                "handle": "evorjh"
+              },
+              "title": "I made this video with Claude Code. No video generator: every frame is drawn by code",
+              "subreddit": "ClaudeAI",
+              "likes": 402,
+              "comments": 87,
+              "postedAt": "2026-12-06T23:21:46.466Z",
+              "thumbnailUrl": "https://external-preview.redd.it/ZXFleGx4cWx2MDZpMaYGbCNCT1QzUQkA8-4a98dycFkOU30ZxVthXL5Wyod_.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=f5789e811c7fe84802baf9c6c359e93e135e7ac1"
+            },
+            {
+              "id": "1yfk5xo",
+              "url": "https://www.reddit.com/r/ClaudeCode/comments/1yfk5xo/i_can_barely_code_anymore/",
+              "author": {
+                "handle": "BeeMovieEnjoyer"
+              },
+              "title": "I can barely code anymore",
+              "subreddit": "ClaudeCode",
+              "likes": 3204,
+              "comments": 78,
+              "postedAt": "2026-12-08T01:11:50.628Z",
+              "thumbnailUrl": "https://external-preview.redd.it/Zml3dDRrb29rODZpMX1pU0e57iZhE8-c1TjMZJOmEVMdMrHgPOGNuwov85WO.png?width=140&height=105&format=jpg&auto=webp&s=a81ec01118166386444e30162036facb280b5709"
+            }
+          ]
+        }
+      },
+      "tiktok": {
+        "endpoint": "/free/tiktok/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "claude code",
+          "limit": 5,
+          "sortBy": "most-liked",
+          "postedWithin": "this-month"
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "claude code",
+          "videos": [
+            {
+              "id": "7710238529749585166",
+              "url": "https://www.tiktok.com/@maxxrosenn/video/7710238529749585166",
+              "author": {
+                "handle": "maxxrosenn",
+                "displayName": "Max Rosen"
+              },
+              "text": "#ecom #shopify #claudeai #claudecode #claudeduet",
+              "likes": 216840,
+              "comments": 1122,
+              "shares": 11302,
+              "views": 1630567,
+              "durationSeconds": 7,
+              "postedAt": "2026-11-20T13:03:34.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okKTQSMIxDASRBlkfEFmDRrFUEbgMB5AQ0fzAE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=5f30f338&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=ynxJy00PqSSdhpXvQgR8DeWZ0uc%3D"
+            },
+            {
+              "id": "7707188314247318798",
+              "url": "https://www.tiktok.com/@themarketinginternss/video/7707188314247318798",
+              "author": {
+                "handle": "themarketinginternss",
+                "displayName": "themarketinginterns"
+              },
+              "text": "Can anyone else relate? #gemini #code #Tech #claude #fable",
+              "likes": 98515,
+              "comments": 298,
+              "shares": 4239,
+              "views": 894169,
+              "durationSeconds": 10,
+              "postedAt": "2026-11-12T07:47:56.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oEEP1PBE4VtIL4JEUgui0iDywCBaIvAWBrvzb~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=bd5c83fd&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=z74Wh6L%2FJU8wGvaxJkQUXRZqg3s%3D"
+            },
+            {
+              "id": "7708646727825362207",
+              "url": "https://www.tiktok.com/@themarketinginternss/video/7708646727825362207",
+              "author": {
+                "handle": "themarketinginternss",
+                "displayName": "themarketinginterns"
+              },
+              "text": "There is nothing we can\u2019t deny #claude #chatgpt #startup #motivation #vibecoding",
+              "likes": 93658,
+              "comments": 368,
+              "shares": 11059,
+              "views": 719471,
+              "durationSeconds": 16,
+              "postedAt": "2026-11-16T06:07:07.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4ChnUynBILYi606AoiDSHRqzBf5qaDIiXgFEf~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=056c6f13&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=JXYu5tkirjsnG%2FLIV6oZY%2FuJUwk%3D"
+            },
+            {
+              "id": "7714018006724087070",
+              "url": "https://www.tiktok.com/@bubblewarpeveryday/video/7714018006724087070",
+              "author": {
+                "handle": "bubblewarpeveryday",
+                "displayName": "Bubblewrapeveryday"
+              },
+              "text": "I\u2019m Mfs #funny #claude #larp #roblox #coding",
+              "likes": 85598,
+              "comments": 943,
+              "shares": 13229,
+              "views": 889391,
+              "durationSeconds": 7,
+              "postedAt": "2026-11-30T17:29:50.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oQ2mBVi5EiRN0AAPj1yioAiIEBasA0vBPtQw1~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=8730002b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=EABKxMoM29prPyIPuF9v8gSAwFg%3D"
+            },
+            {
+              "id": "7707703776387353889",
+              "url": "https://www.tiktok.com/@vimol_tut/video/7707703776387353889",
+              "author": {
+                "handle": "vimol_tut",
+                "displayName": "vimol_tut"
+              },
+              "text": "\u0411\u0430\u0437\u0430 \u043a\u043b\u043e\u0434\u0430 \u0437\u0430 60 \u0441\u0435\u043a\u0443\u043d\u0434  #claude #\u0438\u0438\u0438\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u044b #claudecode #\u043d\u0435\u0439\u0440\u043e\u0441\u0435\u0442\u0438",
+              "likes": 84677,
+              "comments": 349,
+              "shares": 7668,
+              "views": 806452,
+              "durationSeconds": 66,
+              "postedAt": "2026-11-13T17:07:16.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/os8EUf63aQYRBp0IA03iAcBmQDeiI8N3q1HJdT~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=a35cae33&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=bNBuSnNrh2GJVl9n02r5fNT96wY%3D"
+            }
+          ]
+        }
+      },
+      "youtube": {
+        "endpoint": "/free/youtube/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "claude code",
+          "limit": 5
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "claude code",
+          "videos": [
+            {
+              "id": "t7Mn0u8CCnI",
+              "url": "https://www.youtube.com/watch?v=t7Mn0u8CCnI",
+              "author": {
+                "handle": "JulianGoldieSEO",
+                "displayName": "Julian Goldie SEO"
+              },
+              "title": "NEW Claude Code Desktop Update Is Absolutely INSANE!",
+              "channel": {
+                "id": "UCGpsgNbzdF7BECCVbB1COHw",
+                "name": "Julian Goldie SEO"
+              },
+              "text": "Want to make money and save time with AI? Join here: https://www.skool.com/ai-profit-lab-7462/about Video notes + links to the\u00a0...",
+              "likes": 61,
+              "comments": 6,
+              "views": 11123,
+              "durationSeconds": 513,
+              "postedAt": "2026-12-08T17:00:21.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/t7Mn0u8CCnI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBvBwsBe5Mue0pu6ZO1HmaQoW7jbw"
+            },
+            {
+              "id": "M4AEsP5EX4Y",
+              "url": "https://www.youtube.com/watch?v=M4AEsP5EX4Y",
+              "author": {
+                "handle": "LukeBarousse",
+                "displayName": "Luke Barousse"
+              },
+              "title": "Claude Code for Beginners: Full Tutorial",
+              "channel": {
+                "id": "UCLLw7jmFsvfIVaUFsLs8mlQ",
+                "name": "Luke Barousse"
+              },
+              "text": "Claude for Data Analytics course https://lukeb.co/claude-da Dataset (DuckDB file) https://lukeb.co/claude-data-files My\u00a0...",
+              "likes": 45,
+              "comments": 2,
+              "views": 331,
+              "durationSeconds": 2449,
+              "postedAt": "2026-12-09T13:00:08.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDymL08USZjafkgn2Q17aq9PnaReQ"
+            },
+            {
+              "id": "ntDIxaeo3Wg",
+              "url": "https://www.youtube.com/watch?v=ntDIxaeo3Wg",
+              "author": {
+                "handle": "TechWithTim",
+                "displayName": "Tech With Tim"
+              },
+              "title": "Claude Code - Full Tutorial for Beginners",
+              "channel": {
+                "id": "UC4JX40jDee_tINbkjycV4Sg",
+                "name": "Tech With Tim"
+              },
+              "text": "Create your DINQ page for free: https://dinq.me/?from=tim - use code TIM to get a discount if you upgrade. This video will teach\u00a0...",
+              "likes": 31151,
+              "comments": 771,
+              "views": 2128907,
+              "durationSeconds": 2149,
+              "postedAt": "2026-02-27T13:01:25.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDfndoCoISZSrQ0CrKnJxrT4_CvSw"
+            },
+            {
+              "id": "Cm-aOd5qSyY",
+              "url": "https://www.youtube.com/watch?v=Cm-aOd5qSyY",
+              "author": {
+                "handle": "AILABS-393",
+                "displayName": "AI LABS"
+              },
+              "title": "This Is The Only Claude Code Tutorial You Ever Need",
+              "channel": {
+                "id": "UCelfWQr9sXVMTvBzviPGlFw",
+                "name": "AI LABS"
+              },
+              "text": "How to use Claude Code, from install to a live app. This Claude Code tutorial for beginners covers prompting, context, connectors,\u00a0...",
+              "likes": 362,
+              "comments": 10,
+              "views": 32878,
+              "durationSeconds": 1639,
+              "postedAt": "2026-12-04T18:47:44.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/Cm-aOd5qSyY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC6FuY-AmPD9Ihd9jR2ZM7tlYu4Zw"
+            },
+            {
+              "id": "7l6bXLAKyEI",
+              "url": "https://www.youtube.com/watch?v=7l6bXLAKyEI",
+              "author": {
+                "handle": "freecodecamp",
+                "displayName": "freeCodeCamp.org"
+              },
+              "title": "Claude Code Full Course \u2013 Autonomous Goals, MCP, and VS Code Setup",
+              "channel": {
+                "id": "UC8butISFwT-Wl7EV0hUK0BQ",
+                "name": "freeCodeCamp.org"
+              },
+              "text": "Learn Claude Code with this comprehensive crash course taught by a former senior software engineer. You will learn everything\u00a0...",
+              "likes": 6409,
+              "comments": 159,
+              "views": 265402,
+              "durationSeconds": 4897,
+              "postedAt": "2026-08-05T11:00:27.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/7l6bXLAKyEI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDi_9waYUG4pRb-dICmlXd2mub7_Q"
+            }
+          ]
+        }
+      },
+      "creators": [],
+      "transcript": null
+    }
+  ],
+  "mentions": {
+    "kind": "mentions",
+    "id": "notion-obsidian",
+    "left": {
+      "name": "notion",
+      "reddit": {
+        "endpoint": "/free/reddit/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "notion",
+          "limit": 5,
+          "postedWithin": "this-week"
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "notion",
+          "posts": [
+            {
+              "id": "1ye4mu1",
+              "url": "https://www.reddit.com/r/Notion/comments/1ye4mu1/i_used_to_recommend_notion_to_everyone_this_week/",
+              "author": {
+                "handle": "Stv_L"
+              },
+              "title": "I used to recommend Notion to everyone. This week I stopped.",
+              "subreddit": "Notion",
+              "likes": 120,
+              "comments": 37,
+              "postedAt": "2026-12-06T07:56:07.056Z"
+            },
+            {
+              "id": "1yd133z",
+              "url": "https://www.reddit.com/r/ProductivityApps/comments/1yd133z/looking_for_a_notion_alternative_feedback_wanted/",
+              "author": {
+                "handle": "dcop7"
+              },
+              "title": "Looking for a Notion alternative - Feedback wanted",
+              "subreddit": "ProductivityApps",
+              "likes": 4,
+              "comments": 11,
+              "postedAt": "2026-12-04T22:17:34.066Z"
+            },
+            {
+              "id": "1yfw2jp",
+              "url": "https://www.reddit.com/r/Notion/comments/1yfw2jp/another_disappointed_notion_user_after_the_new/",
+              "author": {
+                "handle": "dcop7"
+              },
+              "title": "Another disappointed Notion user after the new Free plan changes",
+              "subreddit": "Notion",
+              "likes": 74,
+              "comments": 37,
+              "postedAt": "2026-12-08T12:23:06.059Z"
+            },
+            {
+              "id": "1ye42vc",
+              "url": "https://www.reddit.com/r/ObsidianMD/comments/1ye42vc/completely_moved_from_notion_to_obsidian/",
+              "author": {
+                "handle": "bit_shifting_is_sexy"
+              },
+              "title": "Completely moved from Notion to Obsidian",
+              "subreddit": "ObsidianMD",
+              "likes": 38,
+              "comments": 20,
+              "postedAt": "2026-12-06T07:21:37.481Z"
+            },
+            {
+              "id": "1ybps65",
+              "url": "https://www.reddit.com/r/Notion/comments/1ybps65/some_alternatives_i_came_across_that_are_worth/",
+              "author": {
+                "handle": "Yash_Vihari"
+              },
+              "title": "some alternatives I came across that are worth looking into.",
+              "subreddit": "Notion",
+              "likes": 65,
+              "comments": 69,
+              "postedAt": "2026-12-03T09:26:24.231Z"
+            }
+          ]
+        }
+      },
+      "tiktok": {
+        "endpoint": "/free/tiktok/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "notion",
+          "limit": 5,
+          "sortBy": "relevance",
+          "postedWithin": "this-month"
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "notion",
+          "videos": [
+            {
+              "id": "7716270276639542542",
+              "url": "https://www.tiktok.com/@bytrisreese/video/7716270276639542542",
+              "author": {
+                "handle": "bytrisreese",
+                "displayName": "tristan"
+              },
+              "text": "this is by form one of my fav features of @Notion  #notionapp #notiontemplate #notiontok #Vlogmas",
+              "likes": 38,
+              "comments": 2,
+              "shares": 1,
+              "views": 482,
+              "durationSeconds": 143,
+              "postedAt": "2026-12-06T19:10:04.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4QDrFH3IrFbEBWHN9KD4npAEsSxVnfQEgfFRs~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=79b34b40&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=GIyFMtgo%2BNaapNbCywnbRLelqTY%3D"
+            },
+            {
+              "id": "7716704786933959966",
+              "url": "https://www.tiktok.com/@beckarae.livelifenow/video/7716704786933959966",
+              "author": {
+                "handle": "beckarae.livelifenow",
+                "displayName": "beckarae.livelifenow"
+              },
+              "text": "Goal Setting + Visual Organization FREE Notion template in bio! - decide on goals based on areas of your life -start goals when it works best for you -track your progress throughout the year #2027goals #goalsetting #notiontemplate #notiontok",
+              "likes": 44,
+              "comments": 1,
+              "shares": 0,
+              "views": 494,
+              "durationSeconds": 11,
+              "postedAt": "2026-12-07T23:15:58.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/osEeIH8MqgO0jXWIDffghLIncCGAkQkHXIy1gA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=9b058290&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=YEs2dw8vYX9ypN0Vp9q3Pieh55Y%3D"
+            },
+            {
+              "id": "7715180178183425293",
+              "url": "https://www.tiktok.com/@heonimoon/video/7715180178183425293",
+              "author": {
+                "handle": "heonimoon",
+                "displayName": "nae \ua564 \uff61\u02da heonimoon : notion"
+              },
+              "text": "my notion scheduling widget, kousched, got an update thanks to a lovely user suggestion! you can now add recurring events that take place daily or weekly, and you can adjust them for your individual weeks to account for changes without breaking the repetition! i love when you guys suggest features so please never hesitate to submit one via the website or over dms!!! thank you for everything \ud83e\udd79\ud83e\udd0d #notion #notionapp #notiontok #dailyroutines #digitalplanner",
+              "likes": 234,
+              "comments": 8,
+              "shares": 11,
+              "views": 2419,
+              "durationSeconds": 20,
+              "postedAt": "2026-12-03T20:39:43.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o8El0IB1giR0niM39LAB4wACJkBfAGwAcIAriO~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=c46a26d4&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=48a9DRXQKpTd5iTk1iYSNx7U918%3D"
+            },
+            {
+              "id": "7716604174548405526",
+              "url": "https://www.tiktok.com/@shecreatesmgmt/video/7716604174548405526",
+              "author": {
+                "handle": "shecreatesmgmt",
+                "displayName": "ANIA | She Creates"
+              },
+              "text": "Notion girlies, but make it GOOGLE CALENDAR girlies too. \ud83d\udc40\ud83c\udf80 Because why are we choosing between our Notion life and our actual schedule when we can have BOTH?! I'm building a Google Calendar + Notion synced widget with daily, weekly AND monthly views so you can see your entire life in one place. Work tasks, personal plans, deadlines, appointments... the whole organised-girl operation. And yes, it's going to be pretty because we don't do ugly productivity systems around here. x Launching soon!! \ud83e\udef6\ud83c\udffb Comment PLANNER and I'll send you the waitlist link! #NotionTemplates #NotionWidgets #GoogleCalendar #NotionPlanner #ProductivityTok",
+              "likes": 99,
+              "comments": 15,
+              "shares": 5,
+              "views": 1012,
+              "durationSeconds": 11,
+              "postedAt": "2026-12-07T16:45:26.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAFEwDEE46FuF7sfEgmWfkrq4kR8FA1hEITBBa~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=cf186414&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=W398NBR3QPGA8b1dlr6gmVQiaCc%3D"
+            },
+            {
+              "id": "7715282586041322759",
+              "url": "https://www.tiktok.com/@notionsofja0/video/7715282586041322759",
+              "author": {
+                "handle": "notionsofja0",
+                "displayName": "notionsofja | notion template"
+              },
+              "text": "This is your sign to create a 2027 plan! Not too late and not too early to do that!  #2027  #lifeplanner #visionboard #notiontemplate #thatgirl",
+              "likes": 334,
+              "comments": 2,
+              "shares": 13,
+              "views": 4498,
+              "durationSeconds": 14,
+              "postedAt": "2026-12-04T03:17:02.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEDMsaLIPIHxiAvi2BBwuAYt7CVNSgMpECYlI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=d22bbaa2&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=1%2FarfDGy%2FlZcA%2Fk006hXvtTcsLg%3D"
+            }
+          ]
+        }
+      },
+      "youtube": {
+        "endpoint": "/free/youtube/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "notion",
+          "limit": 5
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "notion",
+          "videos": [
+            {
+              "id": "Co7t6NxsW-4",
+              "url": "https://www.youtube.com/watch?v=Co7t6NxsW-4",
+              "author": {
+                "handle": "doldrums7493",
+                "displayName": "Dol drums"
+              },
+              "title": "The Rare Occasions - Notion",
+              "channel": {
+                "id": "UCMJXlVdvKe4qsvDGGq9yrAA",
+                "name": "Dol drums"
+              },
+              "text": "https://therareoccasions.bandcamp.com/track/notion.",
+              "likes": 971724,
+              "comments": 26997,
+              "views": 46295127,
+              "durationSeconds": 195,
+              "postedAt": "2018-05-19T05:01:42.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/Co7t6NxsW-4/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARh_IDwoLjAP&rs=AOn4CLDj--3ar2-hvrGexUC38J6w6YQPgQ"
+            },
+            {
+              "id": "GGulE2TpwcM",
+              "url": "https://www.youtube.com/watch?v=GGulE2TpwcM",
+              "author": {
+                "handle": "VietsubM%E1%BB%97iNg%C3%A0y",
+                "displayName": "Vietsub M\u1ed7i Ng\u00e0y"
+              },
+              "title": "Vietsub | Notion - The Rare Occasions | Nh\u1ea1c Hot TikTok | Lyrics Video",
+              "channel": {
+                "id": "UCLI4nX30-XAqSE3pF5vFb_Q",
+                "name": "Vietsub M\u1ed7i Ng\u00e0y"
+              },
+              "text": "Vietsub | Notion - The Rare Occasions | Nh\u1ea1c Hot TikTok | Lyrics: Sure it's a calming notion, perpetual in motion But I don't need\u00a0...",
+              "likes": 129674,
+              "comments": 9065,
+              "views": 16839105,
+              "durationSeconds": 196,
+              "postedAt": "2021-12-19T13:00:08.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/GGulE2TpwcM/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhDIFkocjAP&rs=AOn4CLC7BlR_PfBEg1RPSis1vvdCrULFAA"
+            },
+            {
+              "id": "PD1EXJScA6k",
+              "url": "https://www.youtube.com/watch?v=PD1EXJScA6k",
+              "author": {
+                "displayName": "The Rare Occasions"
+              },
+              "title": "The Rare Occasions | \"Notion\" Official Music Video",
+              "channel": {
+                "id": "UC2xuGUK1txzfM_MgbGNmhwQ",
+                "name": "The Rare Occasions"
+              },
+              "text": "ON TOUR NOW: https://fanlink.tv/TROshows Official music video for The Rare Occasions 'Notion' from the EP Futureproof. Stream\u00a0...",
+              "likes": 1355999,
+              "comments": 37118,
+              "views": 75548725,
+              "durationSeconds": 196,
+              "postedAt": "2017-07-12T08:11:57.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/PD1EXJScA6k/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIEQoVjAP&rs=AOn4CLCwaAbU3QlWvREZ8RBodSrohmnADw"
+            },
+            {
+              "id": "oWDtFiBpfJs",
+              "url": "https://www.youtube.com/watch?v=oWDtFiBpfJs",
+              "author": {
+                "displayName": "NOTION"
+              },
+              "title": "NOTION - TEMPORARY FRIENDS (feat. Charlotte Plank) (Official Music Video)",
+              "channel": {
+                "id": "UCCUppTBdYnq9hi3AfLJWB6w",
+                "name": "NOTION"
+              },
+              "text": "NOTION - 'Temporary Friends\" Out Now: https://notion-uk.lnk.to/TEMPORARYFRIENDSID FOLLOW NOTION Instagram:\u00a0...",
+              "likes": 60060,
+              "comments": 437,
+              "views": 7694135,
+              "durationSeconds": 189,
+              "postedAt": "2024-05-31T08:00:43.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/oWDtFiBpfJs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBV6Jx2Bp2A7NTtoAtjO8fPvBYWDg"
+            },
+            {
+              "id": "udE4hBAyz2U",
+              "url": "https://www.youtube.com/watch?v=udE4hBAyz2U",
+              "author": {
+                "handle": "DJMag",
+                "displayName": "DJ Mag"
+              },
+              "title": "Notion UKG And Bassline Set Live From DJ Mag HQ",
+              "channel": {
+                "id": "UCJEKlziKdxoos1qbptjGgLg",
+                "name": "DJ Mag"
+              },
+              "text": "Notion delivers an energetic hour of UKG, bassline and D&B from DJ Mag HQ. Fresh off the back of his sold out North American\u00a0...",
+              "likes": 11985,
+              "comments": 587,
+              "views": 579360,
+              "durationSeconds": 3615,
+              "postedAt": "2025-03-07T17:30:07.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/udE4hBAyz2U/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC7Kk-CevgskyJ5AsioZ1cUgvd0zg"
+            }
+          ]
+        }
+      }
+    },
+    "right": {
+      "name": "obsidian",
+      "reddit": {
+        "endpoint": "/free/reddit/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "obsidian",
+          "limit": 5,
+          "postedWithin": "this-week"
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "obsidian",
+          "posts": [
+            {
+              "id": "1yfe3c1",
+              "url": "https://www.reddit.com/r/ProductivityApps/comments/1yfe3c1/alternative_to_obsidian_been_on_it_for_a_year/",
+              "author": {
+                "handle": "Feeling-Plane3434"
+              },
+              "title": "Alternative to Obsidian? Been on it for a year",
+              "subreddit": "ProductivityApps",
+              "likes": 18,
+              "comments": 38,
+              "postedAt": "2026-12-07T20:43:25.028Z"
+            },
+            {
+              "id": "1yee3tq",
+              "url": "https://www.reddit.com/r/redrising/comments/1yee3tq/who_would_win_a_space_marine_or_an_obsidian/",
+              "author": {
+                "handle": "Wrong-Bandicoot-3633"
+              },
+              "title": "Who would win a Space Marine or an Obsidian?",
+              "subreddit": "redrising",
+              "likes": 618,
+              "comments": 309,
+              "postedAt": "2026-12-06T16:29:37.462Z",
+              "thumbnailUrl": "https://preview.redd.it/nzrnau5cuy5i1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=666300199fece619acbf6eda3bd43fd705bb9daf"
+            },
+            {
+              "id": "1yb70ln",
+              "url": "https://www.reddit.com/r/ObsidianMD/comments/1yb70ln/obsidian_1160_early_access_with_native_ios_and/",
+              "author": {
+                "handle": "kepano"
+              },
+              "title": "Obsidian 1.16.0 (early access) with Native iOS and Android interface, Markdown Gamepad, Scanning, Drawing, iPhone Duo, Date formatting, and more...",
+              "subreddit": "ObsidianMD",
+              "likes": 1465,
+              "comments": 153,
+              "postedAt": "2026-12-02T18:48:29.180Z",
+              "thumbnailUrl": "https://external-preview.redd.it/emF0a3hoM3h5NjVpMcIcSDhvo7r6UQQolaTJu_ZV14igd0yjLGU0I-9aNcEB.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=f5c82181058a40e434869d1328ef4e06eec249a0"
+            },
+            {
+              "id": "1yf45ud",
+              "url": "https://www.reddit.com/r/selfhosted/comments/1yf45ud/alternative_to_obsidian_been_on_it_for_a_year/",
+              "author": {
+                "handle": "Feeling-Plane3434"
+              },
+              "title": "Alternative to Obsidian? Been on it for a year",
+              "subreddit": "selfhosted",
+              "likes": 0,
+              "comments": 37,
+              "postedAt": "2026-12-07T14:12:26.896Z"
+            },
+            {
+              "id": "1ye42vc",
+              "url": "https://www.reddit.com/r/ObsidianMD/comments/1ye42vc/completely_moved_from_notion_to_obsidian/",
+              "author": {
+                "handle": "bit_shifting_is_sexy"
+              },
+              "title": "Completely moved from Notion to Obsidian",
+              "subreddit": "ObsidianMD",
+              "likes": 38,
+              "comments": 20,
+              "postedAt": "2026-12-06T07:21:37.481Z"
+            }
+          ]
+        }
+      },
+      "tiktok": {
+        "endpoint": "/free/tiktok/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "obsidian",
+          "limit": 5,
+          "sortBy": "relevance",
+          "postedWithin": "this-month"
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "obsidian",
+          "videos": [
+            {
+              "id": "7709495264939183382",
+              "url": "https://www.tiktok.com/@nicksaraev.daily/video/7709495264939183382",
+              "author": {
+                "handle": "nicksaraev.daily",
+                "displayName": "nicksaraev.daily"
+              },
+              "text": "The CEO of Obsidian, Steph Ango (kepano), put his own vault template on GitHub, and it's completely free. Here are the 5 repos you actually need: kepano-obsidian (his personal vault template), obsidian-skills (teaches Claude Code to work inside your vault: notes, Bases and canvases), obsidian-wiki (your AI agent turns what you read into linked notes and keeps them updated), Obsidian-Templates (ready-made Zettelkasten templates) and obsidian-releases (the official list of every community plugin and theme). Follow for more AI news like this. #obsidian #secondbrain #claudecode #notetaking #github",
+              "likes": 7429,
+              "comments": 21,
+              "shares": 1622,
+              "views": 105736,
+              "durationSeconds": 47,
+              "postedAt": "2026-11-18T12:59:14.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMoI7ECDAaAFDEfFfAVjLAA1Ea9mSfIwahGDiI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=489c8bd5&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=hi4laCflX540Tg7Khj%2BRw6IIsOI%3D"
+            },
+            {
+              "id": "7708017949612838176",
+              "url": "https://www.tiktok.com/@eight.aesthetics/video/7708017949612838176",
+              "author": {
+                "handle": "eight.aesthetics",
+                "displayName": "EIGHT"
+              },
+              "text": "Link in Bio #obsidian #notes #secondbrain #productivity #studying",
+              "likes": 29044,
+              "comments": 175,
+              "shares": 1736,
+              "views": 326996,
+              "durationSeconds": 9,
+              "postedAt": "2026-11-14T13:26:27.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/osTGLDeeMIFXc7E4EBxYIeCpMY8dVIAGgG9jgb~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=bab10e7c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=9nZd%2F1cC2NG6O2FlPIfkF9fQ710%3D"
+            },
+            {
+              "id": "7707114923012279565",
+              "url": "https://www.tiktok.com/@techwithtam/video/7707114923012279565",
+              "author": {
+                "handle": "techwithtam",
+                "displayName": "Tam | AI + Ops"
+              },
+              "text": "Do you actually need Obsidian? If you want your research and notes private, and easy for your AI to read and update, yes. Obsidian is folders of plain text files on your computer, so AI agents can work with them directly. If you manage tasks or share work with clients, keep that in Notion. That's where I moved mine back. If you're setting up your own AI workflow, follow along. #obsidian #notion #aiagents #secondbrain",
+              "likes": 141,
+              "comments": 16,
+              "shares": 14,
+              "views": 4126,
+              "durationSeconds": 120,
+              "postedAt": "2026-11-12T03:02:10.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-v-85c255-tx/ogfphjA8IIWEgYAHlWVgqGGE6Q4UkeAeAJsLHD~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=182cd6c3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=9oikLWuQ9EsoJ%2BtGHl4gWvbufkc%3D"
+            },
+            {
+              "id": "7713510666262351118",
+              "url": "https://www.tiktok.com/@pro.glitch/video/7713510666262351118",
+              "author": {
+                "handle": "pro.glitch",
+                "displayName": "Professor Glitch"
+              },
+              "text": "How to build an AI second brain in Obsidian for your business, step by step, with Claude or ChatGPT doing the typing. Get Obsidian. It's a free notes app, and every note is a plain file in a folder on your computer (your vault). Connect your AI to that folder. In the Claude desktop app: Code \u2192 Local \u2192 open your vault folder (paid Claude plan). In ChatGPT's desktop app: add the folder to a project and run it on your computer.Pro move: turn on Obsidian's command line and \"Automatically update internal links\", and add the official Obsidian plugin, so links don't break when the AI moves notes. Add the rulebook, AGENTS.md: where everything goes, label every fact extracted (from your source) or inferred (the AI's guess), and never touch your originals. Drop in your raw stuff: meeting transcripts, emails, voice memos. One prompt builds the folders for clients, people, projects and meetings. One more prompt writes linked notes for every person, project and meeting. Throw in anything messy, sa\u2026",
+              "likes": 702,
+              "comments": 5,
+              "shares": 251,
+              "views": 13861,
+              "durationSeconds": 135,
+              "postedAt": "2026-11-29T13:00:00.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQAjKHxfVritASDRC0BL7KifAQcCgAwEv85AIC~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=0c05a659&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=Qw%2BD0dBMdTANoM9GBvicMRhDpeg%3D"
+            },
+            {
+              "id": "7715020357081648417",
+              "url": "https://www.tiktok.com/@eight.aesthetics/video/7715020357081648417",
+              "author": {
+                "handle": "eight.aesthetics",
+                "displayName": "EIGHT"
+              },
+              "text": "Link in Bio for astrocortex #obsidian #claude #secondbrain #larp #notes",
+              "likes": 14435,
+              "comments": 65,
+              "shares": 1065,
+              "views": 136888,
+              "durationSeconds": 7,
+              "postedAt": "2026-12-03T10:19:22.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oArESEFEeEDRJlBAGSWQfOExrRIrRy4DmbiUQB~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=678fae27&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796846400&x-signature=r4x75a1yXsWcqFxRAScWSpnoL0o%3D"
+            }
+          ]
+        }
+      },
+      "youtube": {
+        "endpoint": "/free/youtube/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "obsidian",
+          "limit": 5
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "obsidian",
+          "videos": [
+            {
+              "id": "z4AbijUCoKU",
+              "url": "https://www.youtube.com/watch?v=z4AbijUCoKU",
+              "author": {
+                "handle": "linkingyourthinking",
+                "displayName": "Linking Your Thinking with Nick Milo"
+              },
+              "title": "Give Me 15 Minutes. I'll Teach You  80% of Obsidian",
+              "channel": {
+                "id": "UC85D7ERwhke7wVqskV_DZUA",
+                "name": "Linking Your Thinking with Nick Milo"
+              },
+              "text": "Get a step-by-step course to build your own thinking partner with superpowers - Linking Your AI:\u00a0...",
+              "likes": 58937,
+              "comments": 882,
+              "views": 2779565,
+              "durationSeconds": 884,
+              "postedAt": "2025-09-26T13:02:14.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/z4AbijUCoKU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLByRsUpeK_LJns6n99q4yxtdmRLMw"
+            },
+            {
+              "id": "y27oP8A8S9s",
+              "url": "https://www.youtube.com/watch?v=y27oP8A8S9s",
+              "author": {
+                "handle": "parkerprompts",
+                "displayName": "Parker Prompts"
+              },
+              "title": "Give Me 14 Minutes, I'll Teach You 97% of Obsidian",
+              "channel": {
+                "id": "UCaNk22cLid93kifuVbVapcQ",
+                "name": "Parker Prompts"
+              },
+              "text": "Go from ABSOLUTE ZERO to using AI like the people who do this for a living   https://www.skool.com/ai-fluency In this video,\u00a0...",
+              "likes": 0,
+              "comments": 14,
+              "views": 45690,
+              "durationSeconds": 890,
+              "postedAt": "2026-10-16T14:00:10.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/y27oP8A8S9s/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXus6JR8_ridV62Bx80vMf72nfyg"
+            },
+            {
+              "id": "G21qugN93hM",
+              "url": "https://www.youtube.com/watch?v=G21qugN93hM",
+              "author": {
+                "handle": "TheCloudXBerry",
+                "displayName": "Cloud X Berry"
+              },
+              "title": "Obsidian Explained in 6 Minutes",
+              "channel": {
+                "id": "UCa4bTXWVuhtMJh6bQXAK38A",
+                "name": "Cloud X Berry"
+              },
+              "likes": 476,
+              "comments": 32,
+              "views": 45517,
+              "durationSeconds": 379,
+              "postedAt": "2026-10-25T12:26:10.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/G21qugN93hM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxTV4kgzoVce6nmBY8ouFOE8Dstw"
+            },
+            {
+              "id": "lsytBlAdJK4",
+              "url": "https://www.youtube.com/watch?v=lsytBlAdJK4",
+              "author": {
+                "handle": "KevinStratvert",
+                "displayName": "Kevin Stratvert"
+              },
+              "title": "Obsidian Tutorial for Beginners",
+              "channel": {
+                "id": "UCfJT_eYDTmDE-ovKaxVE1ig",
+                "name": "Kevin Stratvert"
+              },
+              "likes": 3324,
+              "comments": 100,
+              "views": 232503,
+              "durationSeconds": 837,
+              "postedAt": "2026-07-29T07:00:09.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/lsytBlAdJK4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB-MCsDHZZIxf95Mp-5FcfHrSW23Q"
+            },
+            {
+              "id": "4Hvkv_I8QDE",
+              "url": "https://www.youtube.com/watch?v=4Hvkv_I8QDE",
+              "author": {
+                "handle": "TinaHuang1",
+                "displayName": "Tina Huang"
+              },
+              "title": "Obsidian in 24 Minutes",
+              "channel": {
+                "id": "UC2UXDak6o7rBm23k3Vv5dww",
+                "name": "Tina Huang"
+              },
+              "likes": 18719,
+              "comments": 511,
+              "views": 1313807,
+              "durationSeconds": 1477,
+              "postedAt": "2026-09-17T12:26:56.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/4Hvkv_I8QDE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBI1zl4PT6SFTACVocK0WMgGEQIHg"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
