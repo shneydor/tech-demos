@@ -1,0 +1,6 @@
+{
+  "title": "Decisions clip tagger",
+  "description": "Tick yes/no checks and rank ten openly licensed stills with Gemini Decision 1. Paste your own API key; the page keeps it in the browser and draws a probability bar per check.",
+  "date": "2026-12-09",
+  "sourceUrl": "https://x.com/timourxyz/status/2130049568788427189"
+}
