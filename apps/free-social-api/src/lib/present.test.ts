@@ -123,6 +123,24 @@ describe('replay file', () => {
     expect(creators?.[2]?.stats[0]?.label).toBe('Subscribers')
   })
 
+  test('automat-it keeps the company videos and the unfiltered other pages', () => {
+    const radar = replay.radars.find((item) => item.id === 'automat-it')
+    expect(radar?.topic).toBe('automat-it')
+    expect(radar?.reddit.requestInput).toEqual({
+      query: 'automat-it',
+      limit: 5,
+      postedWithin: 'all-time',
+    })
+    const youtube = postsFromOutput('youtube', radar?.youtube.output)
+    expect(youtube.length).toBe(5)
+    expect(youtube.every((post) => /automat-it/i.test(`${post.title} ${post.author}`))).toBe(true)
+    expect(postsFromOutput('tiktok', radar?.tiktok.output)).toHaveLength(5)
+    expect(postsFromOutput('reddit', radar?.reddit.output).every((post) => !/automat-it/i.test(post.title))).toBe(true)
+    expect(transcriptHook(radar!).text).toBe("I'm Josh Hill.")
+    expect(JSON.stringify(radar?.transcript?.output).toLowerCase()).toContain('pelago')
+    expect(radar?.note).toContain('unfiltered')
+  })
+
   test('every successful run has an output field', () => {
     const runs = []
     for (const radar of replay.radars) {
