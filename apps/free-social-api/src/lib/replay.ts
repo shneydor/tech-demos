@@ -15,6 +15,7 @@ export interface RadarRecording {
   kind: 'radar'
   id: string
   topic: string
+  note?: string
   reddit: RecordedRun
   tiktok: RecordedRun
   youtube: RecordedRun

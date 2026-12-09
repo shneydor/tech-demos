@@ -198,6 +198,7 @@ function RadarResults({ recording, submitted, query }: { recording: RadarRecordi
   return (
     <section aria-label="Recorded results">
       <p className="banner">{replayBanner()}</p>
+      {recording.note ? <p className="column-note">{recording.note}</p> : null}
       <ul className="call-list">
         {calls.map((run) => (
           <li key={`${run.endpoint}-${JSON.stringify(run.requestInput)}`}>

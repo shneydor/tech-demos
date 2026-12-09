@@ -696,6 +696,358 @@
       },
       "creators": [],
       "transcript": null
+    },
+    {
+      "kind": "radar",
+      "id": "automat-it",
+      "topic": "automat-it",
+      "note": "Query kept: automat-it. Also tried “automat it” and “automatit”. YouTube results name the AWS partner. Reddit this-week timed out (provider HTTP 504, then a gateway 504), so this column is the all-time search. Those Reddit posts, and the TikTok posts, are about automation or the word automatic, not the company. They are the API page, unfiltered.",
+      "reddit": {
+        "endpoint": "/free/reddit/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "automat-it",
+          "limit": 5,
+          "postedWithin": "all-time"
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "automat-it",
+          "posts": [
+            {
+              "id": "1yg2cki",
+              "url": "https://www.reddit.com/r/automation/comments/1yg2cki/whats_the_most_boring_thing_youve_automated_that/",
+              "author": {
+                "handle": "LeberkasInvestor",
+                "displayName": null
+              },
+              "title": "What's the most boring thing you've automated that ended up saving you a ton of time?",
+              "subreddit": "automation",
+              "text": null,
+              "likes": 15,
+              "comments": 43,
+              "postedAt": "2026-12-08T17:02:18.951Z",
+              "thumbnailUrl": null
+            },
+            {
+              "id": "1yfdiw9",
+              "url": "https://www.reddit.com/r/automation/comments/1yfdiw9/how_far_will_automation_go_in_2027/",
+              "author": {
+                "handle": "Emmyy_Beans",
+                "displayName": null
+              },
+              "title": "How far will automation go in 2027?",
+              "subreddit": "automation",
+              "text": null,
+              "likes": 15,
+              "comments": 21,
+              "postedAt": "2026-12-07T20:19:38.221Z",
+              "thumbnailUrl": null
+            },
+            {
+              "id": "1yexj6b",
+              "url": "https://www.reddit.com/r/automation/comments/1yexj6b/whats_one_repetitive_task_you_absolutely_hate/",
+              "author": {
+                "handle": "Flaky_Alternative_82",
+                "displayName": null
+              },
+              "title": "What's one repetitive task you absolutely hate doing but still haven't found a good way to automate?",
+              "subreddit": "automation",
+              "text": null,
+              "likes": 5,
+              "comments": 30,
+              "postedAt": "2026-12-07T07:54:59.763Z",
+              "thumbnailUrl": null
+            },
+            {
+              "id": "1vozzvp",
+              "url": "https://www.reddit.com/r/automation/comments/1vozzvp/how_automated_my_it_job_has_gotten_kinda_freaks/",
+              "author": {
+                "handle": "Healthy_Outcome7897",
+                "displayName": null
+              },
+              "title": "How automated my IT job has gotten (kinda freaks me out sometimes)",
+              "subreddit": "automation",
+              "text": null,
+              "likes": 74,
+              "comments": 47,
+              "postedAt": "2026-08-15T11:05:12.462Z",
+              "thumbnailUrl": null
+            }
+          ]
+        }
+      },
+      "tiktok": {
+        "endpoint": "/free/tiktok/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "automat-it",
+          "limit": 5,
+          "sortBy": "most-liked",
+          "postedWithin": "this-month"
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "automat-it",
+          "videos": [
+            {
+              "id": "7714810128653880607",
+              "url": "https://www.tiktok.com/@thekidsarehealed/video/7714810128653880607",
+              "author": {
+                "handle": "thekidsarehealed",
+                "displayName": "Nyia | The Kids Are Reading 🌱"
+              },
+              "text": "Phonics drill! It’s only day 2 of this phonics pattern and kids are reading with more automaticity! #phonics #teachertok",
+              "likes": 125219,
+              "comments": 310,
+              "shares": 5158,
+              "views": 1483771,
+              "durationSeconds": 37,
+              "postedAt": "2026-12-02T20:43:42.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/o0ibYEVvwRCiQBABRgkIAFFdXajIDCxiIH4yC~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=64208229&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796860800&x-signature=mg16XN7aUJdwrdZ7fA7jrFSecZM%3D"
+            },
+            {
+              "id": "7715379630974307605",
+              "url": "https://www.tiktok.com/@user6294148455922/video/7715379630974307605",
+              "author": {
+                "handle": "user6294148455922",
+                "displayName": "sunny"
+              },
+              "text": "#hypic #hypiccreator 🎉🎉🎉 🎬🎬 CAR TREND❤️‍🩹🥱 ✨✨ ✨ اس ٹرینڈ کا حصہ بنیں! یہ وائرل ویڈیو تیزی سے بنانے کا طریقہ یہ ہے—بس چند تصاویر یا ویڈیوز اپ لوڈ کریں۔ یہ بہت آسان ہے: 1. نیچے بائیں کونے میں موجود \"Template\" پر ٹیپ کریں۔ ‎2. اگر یہ نہیں مل رہا؟ تو میری پروفائل پکچر پر ٹیپ کریں۔ ‎3. اس ویڈیو کو کھولیں۔ ‎4. نیچے بائیں کونے میں ٹیمپلیٹ کا لنک تلاش کریں۔ 5. \"Use Template\" پر ٹیپ کریں۔ ‎6. اپنی پسندیدہ تصاویر اپ لوڈ کریں۔ ‎7. اسے خود بخود تیار ہونے کے لیے چند سیکنڈ انتظار کریں۔ 8. \"Export\" پر ٹیپ کریں اور بس، آپ کا کام ہو گیا! 🎉 ✨✨ ✨Is trend ko pakar ke, is viral cheez ko jaldi kaise banayein? Bas kuch tasveeren ya video upload karein, bohat aasan steps yeh hain: 1. Left neeche wale “Template” par click karein 2. Nahin mil raha? Mere profile picture par click karein 3. Yeh video open karein 4. Left neeche template link dhoondhein 5. “Use Template” par click karein 6. Apni pasand ki tasveeren upload karein 7. Kuch second intezaar karein, khud ba khud ban jayega 8. “Export” par click …",
+              "likes": 89193,
+              "comments": 2098,
+              "shares": 14697,
+              "views": 1218358,
+              "durationSeconds": 16,
+              "postedAt": "2026-12-04T09:33:31.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIviaEAYB5imBKoSXMEIId3ZAixhi2I9O7xVj~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=552a81de&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796860800&x-signature=ny0Id%2BwQDXScv41XJJLtv9hY0hw%3D"
+            },
+            {
+              "id": "7716667339500014879",
+              "url": "https://www.tiktok.com/@adivunsolicited/video/7716667339500014879",
+              "author": {
+                "handle": "adivunsolicited",
+                "displayName": "Adivunsolicited"
+              },
+              "text": "Replying to @tonywingz When over 75% of anti-Asian hate crimes are committed by white perpetrators, where is the mass outrage? Where are the national marches calling whiteness an inherent threat? The moment an act of youth violence on the NYC subway involves Black teenagers, the entire system automatically transforms it into an indictment of an entire race. But when white violence occurs, it’s framed as a “lone wolf” having a “bad day.” This selective outrage isn’t an accident it’s social psychology in action. Social psychologist Thomas Pettigrew called it the Ultimate Attribution Error: whiteness gets the privilege of individuality, while Black people are forced to answer for the actions of a few. We can demand safety for Asians and justice for victims without surrendering to anti-Black propaganda. We refuse to let individual tragedies be weaponized into collective punishment.  Recommended Reading List: The Racial Triangulation of Asian Americans – Claire Jean Kim Racism without Raci…",
+              "likes": 84215,
+              "comments": 2074,
+              "shares": 4786,
+              "views": 320625,
+              "durationSeconds": 491,
+              "postedAt": "2026-12-07T20:50:45.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/owEAXrfEoCxA3ARIilIAAFEEwHDZVFAPyfDjCV~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=a89583ba&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796860800&x-signature=ZZR2kFjoEtjgYtCNfBvKfONcANc%3D"
+            },
+            {
+              "id": "7707135325793144085",
+              "url": "https://www.tiktok.com/@restructureai/video/7707135325793144085",
+              "author": {
+                "handle": "restructureai",
+                "displayName": "ReStructure AI"
+              },
+              "text": "I Built an Entire AI Marketing Team With 0 Employees #techtok #claude #automatedsystem #automation #claudeautomation #systemdesign #system #designsystem #restructureai",
+              "likes": 57876,
+              "comments": 389,
+              "shares": 16978,
+              "views": 1204320,
+              "durationSeconds": 92,
+              "postedAt": "2026-11-12T04:21:29.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ow3L1OGdQLAtgDE64AI4AeEADznfer3UVz1PAm~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=5ff50a5e&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796860800&x-signature=jaxyGnFKsVR%2FmxuqBaVun5fYbx4%3D"
+            },
+            {
+              "id": "7716657121663749398",
+              "url": "https://www.tiktok.com/@autohackzone2/video/7716657121663749398",
+              "author": {
+                "handle": "autohackzone2",
+                "displayName": "Autohack Zone"
+              },
+              "text": "99% of drivers in the USA shift straight from Drive to Park without knowing it’s hurting their transmission 🚗❤️ #automatictransmission #parkingpawl #cartips #drivingtips #carhacks",
+              "likes": 42180,
+              "comments": 240,
+              "shares": 7669,
+              "views": 1415085,
+              "durationSeconds": 64,
+              "postedAt": "2026-12-07T20:10:52.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oA4XRx7SrEkFEVF5EBFiQ0HiIFBBbvAAfgfJsG~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=40c3c54b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796860800&x-signature=yZ7MqtAWMSgKPF24BdMXkiEE6Lw%3D"
+            }
+          ]
+        }
+      },
+      "youtube": {
+        "endpoint": "/free/youtube/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "automat-it",
+          "limit": 5
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "automat-it",
+          "videos": [
+            {
+              "id": "8AVSKSwM9WY",
+              "url": "https://www.youtube.com/watch?v=8AVSKSwM9WY",
+              "author": {
+                "handle": "AWSPartnerNetwork",
+                "displayName": "AWS Partner Network"
+              },
+              "title": "Pelago Health and Automat-it Build an Always-On AI Healthcare Solution on AWS",
+              "channel": {
+                "id": "UC5jiGyfEcnFJNjtyS40c3Zg",
+                "name": "AWS Partner Network"
+              },
+              "text": "Working with Automat-it, Pelago Health built a generative AI healthcare solution designed to be secure, using AWS services ...",
+              "likes": null,
+              "comments": null,
+              "views": 178,
+              "durationSeconds": 118,
+              "postedAt": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/8AVSKSwM9WY/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLApFPaUqD_cYExduG9WsWd7GAUwLQ"
+            },
+            {
+              "id": "IsiT-bPezxY",
+              "url": "https://www.youtube.com/watch?v=IsiT-bPezxY",
+              "author": {
+                "handle": "Automat-it",
+                "displayName": "Automat-it"
+              },
+              "title": "Automat-it Car Draw - Enter for a Chance to Win a New Electric Car",
+              "channel": {
+                "id": "UC4uvPaoMnUrWflBPRRNGB8w",
+                "name": "Automat-it"
+              },
+              "text": "Startup CTOs: Optimizing your DevOps strategy just got more ...",
+              "likes": 0,
+              "comments": 0,
+              "views": 8,
+              "durationSeconds": 27,
+              "postedAt": "2025-04-16T07:07:19.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/IsiT-bPezxY/hq720.jpg?sqp=-oaymwFACNAFEJQDSFXyq4qpAzIIARUAAIhCGAFwAcABBu0BZmZmQvABAfgB_gmAAtAFigIMCAAQARhbIFsoWzAPuALzGA==&rs=AOn4CLD5aJ8Re41asZPn5mO3iqUZNKzwDw"
+            },
+            {
+              "id": "ZzrMTlpdGvo",
+              "url": "https://www.youtube.com/watch?v=ZzrMTlpdGvo",
+              "author": {
+                "handle": "Automat-it",
+                "displayName": "Automat-it"
+              },
+              "title": "Anodot (now Umbrella) | Automat-it Customer Case Study",
+              "channel": {
+                "id": "UC4uvPaoMnUrWflBPRRNGB8w",
+                "name": "Automat-it"
+              },
+              "text": "Anodot, now Umbrella, a leading AI-based cloud cost management platform, collaborated with Automat-it to enhance its cloud ...",
+              "likes": 4,
+              "comments": 0,
+              "views": 1817,
+              "durationSeconds": 110,
+              "postedAt": "2024-08-11T12:26:46.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/ZzrMTlpdGvo/hq720.jpg?sqp=-oaymwE6CNAFEJQDSFXyq4qpAywIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhyIFUoMTAPuALzGA==&rs=AOn4CLB9Hc18sF8GC0K9_C6SuVhwmd_rQQ"
+            },
+            {
+              "id": "_M69zRP1guw",
+              "url": "https://www.youtube.com/watch?v=_M69zRP1guw",
+              "author": {
+                "handle": "LilaMaxMedia",
+                "displayName": "LilaMax Media"
+              },
+              "title": "How Automat-it Turns Startups Into Scalable AI Businesses | CEO Ziv Kashtan",
+              "channel": {
+                "id": "UCuTbqAZYJoFHGGdWiD0ZimA",
+                "name": "LilaMax Media"
+              },
+              "text": "https://automat-it.com From the New York Stock Exchange, Jane King speaks with Ziv Kashtan, CEO of Automat-it, an AWS ...",
+              "likes": null,
+              "comments": null,
+              "views": 388,
+              "durationSeconds": 532,
+              "postedAt": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/_M69zRP1guw/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLBkE2DAU9plfg-1EOXkgaqMh0q_Tg"
+            },
+            {
+              "id": "F-UHYvr_oAM",
+              "url": "https://www.youtube.com/watch?v=F-UHYvr_oAM",
+              "author": {
+                "handle": "Automat-it",
+                "displayName": "Automat-it"
+              },
+              "title": "How to Cut AWS Costs 30% and Scale Securely | AlgoSec Case Study",
+              "channel": {
+                "id": "UC4uvPaoMnUrWflBPRRNGB8w",
+                "name": "Automat-it"
+              },
+              "text": "How does a global cybersecurity company build AWS infrastructure that's secure, compliant AND cost-efficient? Shlomi Zalma ...",
+              "likes": null,
+              "comments": null,
+              "views": 143,
+              "durationSeconds": 81,
+              "postedAt": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/F-UHYvr_oAM/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLDIV6ekWDHpNOPKWJVP2EkHxao20g"
+            }
+          ]
+        }
+      },
+      "creators": [
+        {
+          "endpoint": "/free/youtube/channel",
+          "recordedOn": "2026-12-09",
+          "requestInput": {
+            "channel": "@Automat-it"
+          },
+          "httpStatus": 200,
+          "monidStatus": "COMPLETED",
+          "errorMessage": null,
+          "output": {
+            "handle": "Automat-it",
+            "displayName": "Automat-it",
+            "bio": "AWS Premier Partner & Managed Services Provider helping 1000+ startups grow with AI, DevOps, and data on AWS. Subscribe for startup-native AWS, DevOps and FinOps insights to cut get AI into production without slowing your business down, cut cloud costs, and achieve compliances that clinches deals.",
+            "followers": 198,
+            "following": null,
+            "posts": 34,
+            "verified": false,
+            "private": null,
+            "avatarUrl": "https://yt3.googleusercontent.com/MSY-zCYh9Nv4X0k1osueECop3id8RGlky-iITDOvwrN16X_8d2vdY8d_Lyb5nk5HBNrjKOju7A=s68-c-k-c0x00ffffff-no-rj",
+            "url": "http://www.youtube.com/@Automat-it",
+            "channelId": "UC4uvPaoMnUrWflBPRRNGB8w"
+          }
+        }
+      ],
+      "transcript": {
+        "endpoint": "/free/youtube/transcript",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "video": "8AVSKSwM9WY",
+          "language": "en"
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "videoId": "8AVSKSwM9WY",
+          "language": "en",
+          "text": "I'm Josh Hill. I'm a senior director of engineering at Pelago Health. Pelago Health is the world's leading digital clinic for substance use disorder. So the challenge that we faced was to try and build an always on AI behavioral health platform. We really had to ensure that all of the regulations that we had to attest to and all the compliance lenses were going to be covered. AWS has the platforms for that. They have HIPAA compliance services. Automat-it had the in-house services that we could lean into in order to marry those two worlds together alongside our engineering team. What we built was a secure, scalable, generative AI healthcare product that was built with the help of Automat-it on AWS using services like Amazon Bedrock. They can have real time personalized conversations with Pelago members whenever they need to. In order to deliver this product in that manner, in the generative AI vein that it goes into, we need to talk into services like Amazon Bedrock, Amazon Nova, and some off the shelf services like Eventbridge. With generative AI, it brings the opportunity to make the healthcare model not a one size fits all, but a hyper personalized solution that we can offer a very tailored 24/7, always on service to the people that need it the most. Being able to provide hyper personalized care in an always on capacity and have the impact on millions and maybe one day billions of lives just wasn't possible at the scale that it is today. After the success that we've had partnering with Automat-it and building this product, we've already started to conceptualize the next engagement. And for us, that's going to be bringing to life an internal Agentic AI platform that's built in AWS using Amazon Bedrock with the help of Automat-it that will unlock every Pelogonian to have their own AI personal assistant, their own AI coworker always there when they need it.",
+          "segments": [
+            {
+              "startMs": 83,
+              "durationMs": 959,
+              "text": "I'm Josh Hill."
+            },
+            {
+              "startMs": 1042,
+              "durationMs": 2920,
+              "text": "I'm a senior director of engineering at Pelago Health."
+            }
+          ],
+          "segmentsOmitted": 41
+        },
+        "note": "Transcript segments after the first 2 were omitted from this file (41 more). text is the transcript the API returned."
+      }
     }
   ],
   "mentions": {
