@@ -1050,7 +1050,8 @@
       }
     }
   ],
-  "mentions": {
+  "mentions": [
+  {
     "kind": "mentions",
     "id": "notion-obsidian",
     "left": {
@@ -1638,5 +1639,471 @@
         }
       }
     }
+  },
+  {
+    "kind": "mentions",
+    "id": "automat-it-doit",
+    "note": "Queries kept: automat-it and doit international. Also tried doit cloud and DoiT. doit international is the cloud consultancy: its YouTube page names DoiT. doit cloud on YouTube was also the company. DoiT on YouTube was songs named Do It, and Reddit for DoiT mixed two hiring posts with French uses of the verb. TikTok for both kept names is about automation or “do it”, not the companies, and is unfiltered. Reddit this week is HTTP 404 for both names: no post contained every keyword. Each count is how many posts were in that page, at most 5, not every mention.",
+    "left": {
+      "name": "automat-it",
+      "reddit": {
+        "endpoint": "/free/reddit/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "automat-it",
+          "limit": 5,
+          "postedWithin": "this-week"
+        },
+        "httpStatus": 404,
+        "monidStatus": "COMPLETED",
+        "errorMessage": "Nothing was found for this query in this time window. A post must contain every keyword, so retry with fewer keywords, or with a wider postedWithin (this-year or all-time; omitted means the past month).",
+        "output": null
+      },
+      "tiktok": {
+        "endpoint": "/free/tiktok/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "automat-it",
+          "limit": 5,
+          "sortBy": "relevance",
+          "postedWithin": "this-month"
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "automat-it",
+          "videos": [
+            {
+              "id": "7707135325793144085",
+              "url": "https://www.tiktok.com/@restructureai/video/7707135325793144085",
+              "author": {
+                "handle": "restructureai",
+                "displayName": "ReStructure AI"
+              },
+              "text": "I Built an Entire AI Marketing Team With 0 Employees #techtok #claude #automatedsystem #automation #claudeautomation #systemdesign #system #designsystem #restructureai",
+              "likes": 57896,
+              "comments": 390,
+              "shares": 16986,
+              "views": 1204698,
+              "durationSeconds": 92,
+              "postedAt": "2026-11-12T04:21:29.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ow3L1OGdQLAtgDE64AI4AeEADznfer3UVz1PAm~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=1872ce2f&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796864400&x-signature=kNxzzBSeE5X7AvJhfrA0IiZP54Q%3D"
+            },
+            {
+              "id": "7715533647117372703",
+              "url": "https://www.tiktok.com/@lateese.miller/video/7715533647117372703",
+              "author": {
+                "handle": "lateese.miller",
+                "displayName": "LaTeese M."
+              },
+              "text": "AI YouTube automation is the side hustle to try if you aren’t in the financial situation that you want to be in. It’s easy to do because AI does almost all of the work for you. #aitools #sidehustle",
+              "likes": 600,
+              "comments": 155,
+              "shares": 123,
+              "views": 9890,
+              "durationSeconds": 49,
+              "postedAt": "2026-12-04T19:31:16.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/ooqFQBv8r0EUihcTB6FEAQD0EEARmRlIEefmVx~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=3a34862b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796864400&x-signature=2jsWh15HYcAGx0t7Y7kMqe02Osg%3D"
+            },
+            {
+              "id": "7714306658809269526",
+              "url": "https://www.tiktok.com/@nicksrv.clips/video/7714306658809269526",
+              "author": {
+                "handle": "nicksrv.clips",
+                "displayName": "nicksrv.clips"
+              },
+              "text": "This free Claude course shows you how to build and automate everything with Claude, in one video. It runs about an hour, so you can get through the whole thing in one sitting. It covers both sides of Claude: building things with it and automating your work with it. It is a full course from start to finish, not a short clip, and the whole hour is there to watch right now with no paywall. Source: @0xtobiet_ on X. Follow for more AI news like this. #claude #ai #automation #aicourse #learnai",
+              "likes": 4190,
+              "comments": 51,
+              "shares": 1153,
+              "views": 71861,
+              "durationSeconds": 20,
+              "postedAt": "2026-12-01T12:09:54.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0BlEOaBi6huhEA4AAqA6EBECh5PAwiBpYIRT~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=8281954c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796864400&x-signature=T94U6Uob6IZoQLfUg1s6FMHq3m0%3D"
+            },
+            {
+              "id": "7716927236166716685",
+              "url": "https://www.tiktok.com/@waleedkhan.ai/video/7716927236166716685",
+              "author": {
+                "handle": "waleedkhan.ai",
+                "displayName": "waleedkhan.ai"
+              },
+              "text": "Facebook Automation Best Tool #youtubeautomation #waleedkhanai #facebookautomation",
+              "likes": 359,
+              "comments": 32,
+              "shares": 15,
+              "views": 4181,
+              "durationSeconds": 130,
+              "postedAt": "2026-12-08T13:39:44.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o8ZJYAOLAJAFQiI1AjifBBwMwCLARuEzIABxCI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=9ee7d2ed&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796864400&x-signature=R193b27gLxmxRZkGnEIBfCXOGC4%3D"
+            },
+            {
+              "id": "7713091332650175774",
+              "url": "https://www.tiktok.com/@dovanehq/video/7713091332650175774",
+              "author": {
+                "handle": "dovanehq",
+                "displayName": "AI Stick"
+              },
+              "text": "3 AI tools that actually save time #AI #AITools #Productivity #Automation",
+              "likes": 1,
+              "comments": 0,
+              "shares": 0,
+              "views": 148,
+              "durationSeconds": 12,
+              "postedAt": "2026-11-28T05:33:57.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/o4EdIUfDqQ8fjBWINz3UAFZMUC5AWEe3FCbrQA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=67ee2194&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796864400&x-signature=dFzWTVMoM7IslEEwkmkYSAIkiP0%3D"
+            }
+          ]
+        }
+      },
+      "youtube": {
+        "endpoint": "/free/youtube/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "automat-it",
+          "limit": 5
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "automat-it",
+          "videos": [
+            {
+              "id": "8AVSKSwM9WY",
+              "url": "https://www.youtube.com/watch?v=8AVSKSwM9WY",
+              "author": {
+                "handle": "AWSPartnerNetwork",
+                "displayName": "AWS Partner Network"
+              },
+              "title": "Pelago Health and Automat-it Build an Always-On AI Healthcare Solution on AWS",
+              "channel": {
+                "id": "UC5jiGyfEcnFJNjtyS40c3Zg",
+                "name": "AWS Partner Network"
+              },
+              "text": "Working with Automat-it, Pelago Health built a generative AI healthcare solution designed to be secure, using AWS services ...",
+              "likes": 2,
+              "comments": 0,
+              "views": 178,
+              "durationSeconds": 118,
+              "postedAt": "2026-09-23T16:00:46.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/8AVSKSwM9WY/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLApFPaUqD_cYExduG9WsWd7GAUwLQ"
+            },
+            {
+              "id": "IsiT-bPezxY",
+              "url": "https://www.youtube.com/watch?v=IsiT-bPezxY",
+              "author": {
+                "handle": "Automat-it",
+                "displayName": "Automat-it"
+              },
+              "title": "Automat-it Car Draw - Enter for a Chance to Win a New Electric Car",
+              "channel": {
+                "id": "UC4uvPaoMnUrWflBPRRNGB8w",
+                "name": "Automat-it"
+              },
+              "text": "Startup CTOs: Optimizing your DevOps strategy just got more ...",
+              "likes": null,
+              "comments": null,
+              "views": 8,
+              "durationSeconds": 27,
+              "postedAt": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/IsiT-bPezxY/hq720.jpg?sqp=-oaymwFACNAFEJQDSFXyq4qpAzIIARUAAIhCGAFwAcABBu0BZmZmQvABAfgB_gmAAtAFigIMCAAQARhbIFsoWzAPuALzGA==&rs=AOn4CLD5aJ8Re41asZPn5mO3iqUZNKzwDw"
+            },
+            {
+              "id": "ZzrMTlpdGvo",
+              "url": "https://www.youtube.com/watch?v=ZzrMTlpdGvo",
+              "author": {
+                "handle": "Automat-it",
+                "displayName": "Automat-it"
+              },
+              "title": "Anodot (now Umbrella) | Automat-it Customer Case Study",
+              "channel": {
+                "id": "UC4uvPaoMnUrWflBPRRNGB8w",
+                "name": "Automat-it"
+              },
+              "text": "Anodot, now Umbrella, a leading AI-based cloud cost management platform, collaborated with Automat-it to enhance its cloud ...",
+              "likes": 4,
+              "comments": 0,
+              "views": 1817,
+              "durationSeconds": 110,
+              "postedAt": "2024-08-11T12:26:46.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/ZzrMTlpdGvo/hq720.jpg?sqp=-oaymwE6CNAFEJQDSFXyq4qpAywIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhyIFUoMTAPuALzGA==&rs=AOn4CLB9Hc18sF8GC0K9_C6SuVhwmd_rQQ"
+            },
+            {
+              "id": "F-UHYvr_oAM",
+              "url": "https://www.youtube.com/watch?v=F-UHYvr_oAM",
+              "author": {
+                "handle": "Automat-it",
+                "displayName": "Automat-it"
+              },
+              "title": "How to Cut AWS Costs 30% and Scale Securely | AlgoSec Case Study",
+              "channel": {
+                "id": "UC4uvPaoMnUrWflBPRRNGB8w",
+                "name": "Automat-it"
+              },
+              "text": "How does a global cybersecurity company build AWS infrastructure that's secure, compliant AND cost-efficient? Shlomi Zalma ...",
+              "likes": null,
+              "comments": null,
+              "views": 143,
+              "durationSeconds": 81,
+              "postedAt": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/F-UHYvr_oAM/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLDIV6ekWDHpNOPKWJVP2EkHxao20g"
+            },
+            {
+              "id": "3YKGoCxXtW4",
+              "url": "https://www.youtube.com/watch?v=3YKGoCxXtW4",
+              "author": {
+                "handle": "ooona5281",
+                "displayName": "OOONA"
+              },
+              "title": "Automat-It with Adam Tal",
+              "channel": {
+                "id": "UCG5V9fOWinIgEH5g3E7h96w",
+                "name": "OOONA"
+              },
+              "text": null,
+              "likes": 4,
+              "comments": 0,
+              "views": 396,
+              "durationSeconds": 80,
+              "postedAt": "2021-07-27T04:22:45.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/3YKGoCxXtW4/hq720.jpg?sqp=-oaymwE6CNAFEJQDSFXyq4qpAywIARUAAIhCGAFwAcABBvABAfgB1AaAAuADigIMCAAQARhlIF0oVTAPuALzGA==&rs=AOn4CLBCrAbrmUJQfOcIEqjw6iOZcQbCDw"
+            }
+          ]
+        }
+      }
+    },
+    "right": {
+      "name": "doit international",
+      "reddit": {
+        "endpoint": "/free/reddit/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "doit international",
+          "limit": 5,
+          "postedWithin": "this-week"
+        },
+        "httpStatus": 404,
+        "monidStatus": "COMPLETED",
+        "errorMessage": "Nothing was found for this query in this time window. A post must contain every keyword, so retry with fewer keywords, or with a wider postedWithin (this-year or all-time; omitted means the past month).",
+        "output": null
+      },
+      "tiktok": {
+        "endpoint": "/free/tiktok/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "doit international",
+          "limit": 5,
+          "sortBy": "relevance",
+          "postedWithin": "this-month"
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "doit international",
+          "videos": [
+            {
+              "id": "7706632085473135903",
+              "url": "https://www.tiktok.com/@moviesclips8900/video/7706632085473135903",
+              "author": {
+                "handle": "moviesclips8900",
+                "displayName": "comedy883300"
+              },
+              "text": "The homeless man who save nasa part 6 🎬 follow please 🙏#BalliBotMogis\n #TrendingReels\n #Foryoupage\n - #FYP\n - #ViralTikTok\n - #MillionViews\n - #TechMagic\n - #SmartBot\n - #AITrend\n - #RobotVibes\n - #Innovation",
+              "likes": 43816,
+              "comments": 303,
+              "shares": 473,
+              "views": 413502,
+              "durationSeconds": 420,
+              "postedAt": "2026-11-10T19:48:54.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oYElWqbB1vpiEdiRczIABVAVjdAfJU6zVjeESB~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=f1370724&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796864400&x-signature=KsIEjpMEACNYi2Qo03rXilgv03I%3D"
+            },
+            {
+              "id": "7714727155367824654",
+              "url": "https://www.tiktok.com/@investmentdojo/video/7714727155367824654",
+              "author": {
+                "handle": "investmentdojo",
+                "displayName": "ASKIDOJO.AI"
+              },
+              "text": "INTL : DO THE DAMN RESEARCH #INTC #CHIPINCOMPLETE #TURNOVER #ADKIDOJORESEARCHENGINE",
+              "likes": 4,
+              "comments": 0,
+              "shares": 2,
+              "views": 271,
+              "durationSeconds": 322,
+              "postedAt": "2026-12-02T15:22:30.000Z",
+              "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAig5RNlAlYEDySrRMeBDQjh7EICIEFQ2YFEfD~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=1e38ee9c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796864400&x-signature=%2B1PLfyAP%2FdorHVGl2tIn2JlBwMM%3D"
+            },
+            {
+              "id": "7716903122903371029",
+              "url": "https://www.tiktok.com/@saitore_v/video/7716903122903371029",
+              "author": {
+                "handle": "saitore_v",
+                "displayName": "Virtually Saitore🍂"
+              },
+              "text": "I know our entire curriculum by heart. Every day. Every tool. Because I have taught it myself since June last year 📚 People always ask me what actually happens inside our classes. So here it is, straight from me. Launch and Land, 10 days: Day 1. Niching down, for your services AND the clients you want to serve. Day 2. Branding, positioning and LinkedIn optimisation. Day 3. Portfolios with Canva, AI tools like Gamma and Lovable, and site builders. Day 4. Your first automations with Zapier. Day 6. Cold pitching, client mining and outreach. Day 7. Contracts and working with international clients. Day 8. Interview prep and ATS-friendly resumes. Day 9. Live client simulation. We do real VA tasks together on call. Day 10. Keeping clients past three months, collecting testimonials and beating imposter syndrome. Because it shows up for everyone. Then there's Automate and Elevate. More than 37 AI tools you can use every day. Make, Zapier and n8n, practised almost every single day. And you bui…",
+              "likes": 49,
+              "comments": 5,
+              "shares": 2,
+              "views": 795,
+              "durationSeconds": 181,
+              "postedAt": "2026-12-08T12:04:53.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-4863-sg/oMKUBVfBUE5w9Srv58BjMFLfXBnE5ikKiBhyIg~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=1773644c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796864400&x-signature=d8rawhxDuiGzOuO85xWj5%2Fy7XE0%3D"
+            },
+            {
+              "id": "7711394133922811169",
+              "url": "https://www.tiktok.com/@germinal_media/video/7711394133922811169",
+              "author": {
+                "handle": "germinal_media",
+                "displayName": "germinal_media"
+              },
+              "text": "🩸 Dans l'État indien du Maharashtra, des milliers de femmes se font retirer l'utérus pour pouvoir continuer à couper de la canne à sucre. Une sur cinq dans le district de Beed. L'Inde produit près d'un sixième du sucre de la planète, et un tiers de ce sucre sort du seul Maharashtra. Chaque automne, un million de personnes y descendent couper la canne pendant six mois. 🚫 Dans ces champs, une femme qui a ses règles coûte de l'argent. Un jour d'arrêt, et le contremaître retient 500 à 1 000 roupies sur la paye. Alors les contremaîtres préfèrent embaucher des femmes qui n'ont plus leurs règles. Et les femmes, pour garder le travail, se font opérer. 💰 On n'y recrute pas des ouvriers, on recrute des couples : l'homme coupe, la femme ramasse, et les deux touchent une seule paye. Ça s'appelle le koyta, du nom de la serpe. Comme il faut être mariée pour partir, on marie les filles avant quinze ans. Avant la saison, le recruteur verse une avance de 1 100 euros pour six mois. À la fin de la ré…",
+              "likes": 346598,
+              "comments": 3246,
+              "shares": 57184,
+              "views": 2076903,
+              "durationSeconds": 171,
+              "postedAt": "2026-11-23T15:47:46.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oADEIDfAAVnGrFAEf9vCAdmQEBQDwI4QRtAAvX~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=c1468cd8&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796864400&x-signature=hErx5UnKfPOCw6%2FAi0chhjHurRo%3D"
+            },
+            {
+              "id": "7717127682273660182",
+              "url": "https://www.tiktok.com/@au_centre_tv/video/7717127682273660182",
+              "author": {
+                "handle": "au_centre_tv",
+                "displayName": "AU CENTRE TV"
+              },
+              "text": "🚨🔥 DÉBAT CHOC | Maître Henoc Manoka vs Joseph Mbenza 🎙️🇨🇩 🗣️ Face à Joseph Mbenza, Maître Henoc Manoka s'est exprimé sur le rôle des États-Unis dans la résolution des crises congolaises : 👇 « Si on doit compter sur l'implication des USA pour régler nos problèmes à nous ici à l'interne, je crois que nous risquerons de nous perdre. » Il a ensuite défendu le dialogue comme la voie possible pour trouver une solution aux problèmes internes du pays. 📺 Suivez l'intégralité de l'émission : https://www.youtube.com/live/3rM55lp6q40?si=qGWHItmEnvoflTdA ❓ Qui peut régler nos problèmes internes ? 💬 Donnez votre avis en commentaire ! 🔁 Partagez pour lancer le débat ! #RDC #HenocManoka #JosephMbenza #Dialogue #usa",
+              "likes": 120,
+              "comments": 6,
+              "shares": 9,
+              "views": 2666,
+              "durationSeconds": 671,
+              "postedAt": "2026-12-09T05:15:00.000Z",
+              "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0ukBfQjDFkrFWSEXYEvLCEsGBkIJwngeqRPrA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=bb9228e3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796864400&x-signature=%2FUC%2Bm9O6ZmAQoORNMIxlhmQwtJc%3D"
+            }
+          ]
+        }
+      },
+      "youtube": {
+        "endpoint": "/free/youtube/search",
+        "recordedOn": "2026-12-09",
+        "requestInput": {
+          "query": "doit international",
+          "limit": 5
+        },
+        "httpStatus": 200,
+        "monidStatus": "COMPLETED",
+        "errorMessage": null,
+        "output": {
+          "query": "doit international",
+          "videos": [
+            {
+              "id": "Y8TOQO8EqkA",
+              "url": "https://www.youtube.com/watch?v=Y8TOQO8EqkA",
+              "author": {
+                "handle": "doitcloudintelligence",
+                "displayName": "DoiT"
+              },
+              "title": "DoiT Cloud Intelligence: The Future of Context-Aware Multi-Cloud Optimization",
+              "channel": {
+                "id": "UCK6-Ti9ZjGsDwEwTFcL8zUA",
+                "name": "DoiT"
+              },
+              "text": "Your cloud should be an enabler, not an obstacle. Visit our website to get a tour of our solutions and learn more: https://tinyurl.com/DoiT-Cloud-Intelligence-DCI\n\nUnderstanding intent is critical to optimizing cloud environments. Your cloud strategy should align with business goals—driving growth, innovation, and efficiency, not hindering them.\n\n🚀 Introducing DoiT Cloud Intelligence – The only context-aware multi-cloud intelligence platform that helps organizations optimize, scale, and innovate with precision.\n🔍 How it works: Aligned with six key domains of cloud health—Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, and Sustainability.\n⚡ Actionable Insights: DoiT Cloud Intelligence doesn’t just highlight inefficiencies—it enables real performance, reliability, and security improvements with expert guidance.\n🌍 Proven Expertise: After helping 4,000+ businesses navigate cloud transformation, DoiT Cloud Intelligence is redefining what’s possi…",
+              "likes": 9,
+              "comments": 0,
+              "views": 522474,
+              "durationSeconds": 99,
+              "postedAt": "2025-02-26T14:02:51.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/Y8TOQO8EqkA/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDpfKPlyFO0xsfJT2TWhOPjYFsU3A"
+            },
+            {
+              "id": "b3h3fuBA6Ww",
+              "url": "https://www.youtube.com/watch?v=b3h3fuBA6Ww",
+              "author": {
+                "handle": "doitcloudintelligence",
+                "displayName": "DoiT"
+              },
+              "title": "Accelerating Success: Unveiling the Dynamic Collaboration Between CAST AI and DoiT International",
+              "channel": {
+                "id": "UCK6-Ti9ZjGsDwEwTFcL8zUA",
+                "name": "DoiT"
+              },
+              "text": "Uncover the synergy between CAST AI and DoiT International. This video reveals how their unique partnership aids in cloud cost reduction, particularly for containerized applications running on Google Kubernetes Engine (GKE). Founder and Chief Product Officer Laurent Gil explains how this partnership accelerated their go-to-market strategies and enhances customer acquisition.  A real-life testament to a partnership that goes beyond a vendor relationship, fostering mutual growth and success.\n\nVisit doit.com to learn more. \n\n@doitcloudintelligence \n\n\n#cloudcomputing #kubernetes #docker \n\nCloud cost optimization, CAST AI, DoiT International, collaboration, Google Kubernetes Engine (GKE), container-based applications, marketplace fast-tracking, mutual customer base, operational efficiency, zero disruptions, substantial savings, symbiotic business model, long-term partnerships, Kubernetes, continuous cost reduction, Google Cloud services, seamless integration, customer acquisition strategie…",
+              "likes": 4,
+              "comments": 0,
+              "views": 176,
+              "durationSeconds": 156,
+              "postedAt": "2023-06-21T13:00:23.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/b3h3fuBA6Ww/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLCAhg0FDLqATXI7gLLMYgvVg9ct9A"
+            },
+            {
+              "id": "6eXIGRCdGEE",
+              "url": "https://www.youtube.com/watch?v=6eXIGRCdGEE",
+              "author": {
+                "handle": "doitcloudintelligence",
+                "displayName": "DoiT"
+              },
+              "title": "Introducing Kubernetes Intelligence: Deeper Visibility into Kubernetes Costs and Utilization",
+              "channel": {
+                "id": "UCK6-Ti9ZjGsDwEwTFcL8zUA",
+                "name": "DoiT"
+              },
+              "text": "Gain a unified, data-driven view of how your Kubernetes workloads impact both cost and performance with Kubernetes Intelligence, a new feature in DoiT Cloud Intelligence™.\n\nKubernetes Intelligence combines cloud billing data with real-time utilization metrics collected by PerfectScale by DoiT, giving you a clear understanding of how your clusters are running — and where optimization opportunities lie.\nWith Kubernetes Intelligence, you can:\n\n • Visualize performance and efficiency across clusters with a pre-configured dashboard\n • Drill down into CPU, memory, and GPU utilization to uncover underused or overcommitted resources\n • Track waste and efficiency trends across teams, regions, and workloads\n • Integrate utilization data into Cloud Analytics for fully customizable FinOps reporting\n • Deploy in minutes using the PerfectScale agent directly from the DoiT Cloud Intelligence console\n\nOnce deployed, utilization data automatically flows into your dashboard, surfacing optimization insi…",
+              "likes": 2,
+              "comments": 0,
+              "views": 146,
+              "durationSeconds": 139,
+              "postedAt": "2025-10-24T19:03:57.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/6eXIGRCdGEE/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLBt5LnLFYFJJ_6RETF6UgpfYbimIA"
+            },
+            {
+              "id": "kXh0j1z8JE0",
+              "url": "https://www.youtube.com/watch?v=kXh0j1z8JE0",
+              "author": {
+                "handle": "DevOpsDaysTelAviv",
+                "displayName": "DevOpsDays Tel Aviv"
+              },
+              "title": "A Perfect Cluster, A Kubernetes Optimization Framework w/ PerfectScale by DoiT A. Weiss & A. Berezin",
+              "channel": {
+                "id": "UC4W9LXVBiGmo-W-xHXgj_Mw",
+                "name": "DevOpsDays Tel Aviv"
+              },
+              "text": "Once your Kubernetes environment is live, the real work begins. This is Day-2 Operations—where stability, performance, and cost efficiency must be maintained continuously. Optimization at this stage isn’t about one-off fixes. It’s about creating a repeatable and proactive process.\n\nIn this short, practical demo session we’ll present a 6-step framework we’ve developed to help our customers cut waste, improve reliability, and keep their Kubernetes clusters lean and responsive.",
+              "likes": 1,
+              "comments": 0,
+              "views": 23,
+              "durationSeconds": 934,
+              "postedAt": "2025-12-29T17:30:33.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/kXh0j1z8JE0/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDeOe_0O3MvLIqhqcsynfGau6uRKw"
+            },
+            {
+              "id": "5Y9AyU_em7c",
+              "url": "https://www.youtube.com/watch?v=5Y9AyU_em7c",
+              "author": {
+                "handle": "doitcloudintelligence",
+                "displayName": "DoiT"
+              },
+              "title": "Women of DoiT",
+              "channel": {
+                "id": "UCK6-Ti9ZjGsDwEwTFcL8zUA",
+                "name": "DoiT"
+              },
+              "text": "At DoiT International, we know #WomenCanDoiT, and we’re deeply committed to fostering and celebrating a diverse workplace across our global team. \n\nTo celebrate the women of DoiT International, we asked them to tell us about their career journeys, their experience at DoiT, and being a woman in tech. Visit careers.doit-intl.com to join our growing team!\n\n#DoiTInternational #WomeninTech",
+              "likes": 11,
+              "comments": 1,
+              "views": 440,
+              "durationSeconds": 143,
+              "postedAt": "2021-06-10T12:19:02.000Z",
+              "thumbnailUrl": "https://i.ytimg.com/vi/5Y9AyU_em7c/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDN2Mxa6PRqsl9UfhcuwfA2QJqWJw"
+            }
+          ]
+        }
+      }
+    }
   }
+  ]
 }
