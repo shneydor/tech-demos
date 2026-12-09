@@ -141,14 +141,31 @@ describe('replay file', () => {
     expect(radar?.note).toContain('unfiltered')
   })
 
+  test('automat-it vs doit international keeps company videos and unfiltered other pages', () => {
+    const pair = replay.mentions.find((item) => item.id === 'automat-it-doit')
+    expect(pair?.left.name).toBe('automat-it')
+    expect(pair?.right.name).toBe('doit international')
+    expect(pair?.left.reddit.httpStatus).toBe(404)
+    expect(pair?.right.reddit.httpStatus).toBe(404)
+    expect(mentionCount(pair?.left.reddit.output, 404)).toBe(0)
+    const automat = postsFromOutput('youtube', pair?.left.youtube.output)
+    const doit = postsFromOutput('youtube', pair?.right.youtube.output)
+    expect(automat.every((post) => /automat-it/i.test(`${post.title} ${post.author}`))).toBe(true)
+    expect(doit.filter((post) => /doit/i.test(`${post.title} ${post.author}`)).length).toBeGreaterThanOrEqual(4)
+    expect(postsFromOutput('tiktok', pair?.left.tiktok.output)).toHaveLength(5)
+    expect(postsFromOutput('tiktok', pair?.right.tiktok.output)).toHaveLength(5)
+    expect(pair?.note).toContain('unfiltered')
+    expect(pair?.note).toContain('at most 5')
+  })
+
   test('every successful run has an output field', () => {
     const runs = []
     for (const radar of replay.radars) {
       runs.push(radar.reddit, radar.tiktok, radar.youtube, ...radar.creators)
       if (radar.transcript) runs.push(radar.transcript)
     }
-    if (replay.mentions) {
-      for (const side of [replay.mentions.left, replay.mentions.right]) {
+    for (const pair of replay.mentions) {
+      for (const side of [pair.left, pair.right]) {
         runs.push(side.reddit, side.tiktok, side.youtube)
       }
     }

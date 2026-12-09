@@ -1,9 +1,10 @@
 import { useMemo, useState } from 'react'
 import { formatCount, formatWhen, mentionCount, postsFromOutput } from './lib/present.ts'
 import {
+  findMentionPair,
   findRadar,
   hasRecordings,
-  mentionsRecording,
+  mentionPairs,
   radarColumns,
   radarCreators,
   radarTopics,
@@ -29,13 +30,20 @@ const PLATFORM_COLOR: Record<PlatformColumn['platform'], string> = {
 
 export default function App() {
   const topics = radarTopics()
-  const mentions = mentionsRecording()
+  const pairs = mentionPairs()
   const [view, setView] = useState<View>('radar')
   const [topic, setTopic] = useState(topics[0]?.topic ?? '')
   const [activeTopic, setActiveTopic] = useState<string | null>(null)
-  const [leftName, setLeftName] = useState(mentions?.left.name ?? '')
-  const [rightName, setRightName] = useState(mentions?.right.name ?? '')
+  const [leftName, setLeftName] = useState(pairs[0]?.left.name ?? '')
+  const [rightName, setRightName] = useState(pairs[0]?.right.name ?? '')
   const [mentionsOn, setMentionsOn] = useState(false)
+
+  function loadPair(left: string, right: string) {
+    setLeftName(left)
+    setRightName(right)
+    setMentionsOn(true)
+    setView('mentions')
+  }
 
   const radar = useMemo(() => (activeTopic ? findRadar(activeTopic) : null), [activeTopic])
 
@@ -151,6 +159,24 @@ export default function App() {
               post when it contains every word. The count is how many posts were in that recorded
               page, not every mention on the platform.
             </p>
+            {pairs.length > 0 ? (
+              <div className="chips">
+                {pairs.map((pair) => {
+                  const active = findMentionPair(leftName, rightName)?.pair.id === pair.id && mentionsOn
+                  return (
+                    <button
+                      key={pair.id}
+                      type="button"
+                      className="chip"
+                      aria-pressed={active}
+                      onClick={() => loadPair(pair.left.name, pair.right.name)}
+                    >
+                      {pair.left.name} vs {pair.right.name}
+                    </button>
+                  )
+                })}
+              </div>
+            ) : null}
           </form>
         )}
       </section>
@@ -276,31 +302,29 @@ function RadarResults({ recording, submitted, query }: { recording: RadarRecordi
 }
 
 function MentionsResults({ submitted, left, right }: { submitted: boolean; left: string; right: string }) {
-  const recording = mentionsRecording()
+  const pairs = mentionPairs()
   if (!submitted) {
-    return <p className="empty">Enter two names. Results appear only when both match the recorded pair.</p>
+    return <p className="empty">Enter two names, or pick a recorded pair. Results appear only when both names match a recording.</p>
   }
-  if (!recording) {
+  if (pairs.length === 0) {
     return <p className="empty">No mentions recording was bundled.</p>
   }
-  const leftKey = left.trim().toLowerCase()
-  const rightKey = right.trim().toLowerCase()
-  const recordedLeft = recording.left.name.trim().toLowerCase()
-  const recordedRight = recording.right.name.trim().toLowerCase()
-  const swapped = leftKey === recordedRight && rightKey === recordedLeft
-  const direct = leftKey === recordedLeft && rightKey === recordedRight
-  if (!direct && !swapped) {
+  const match = findMentionPair(left, right)
+  if (!match) {
+    const known = pairs.map((pair) => `${pair.left.name} vs ${pair.right.name}`)
     return (
       <p className="empty">
-        The recorded pair is {recording.left.name} and {recording.right.name}. Other names are not filled in.
+        No recording for “{left}” vs “{right}”. Recorded pairs: {known.join('; ')}.
       </p>
     )
   }
-  const you = swapped ? recording.right : recording.left
-  const them = swapped ? recording.left : recording.right
+  const { pair, swapped } = match
+  const you = swapped ? pair.right : pair.left
+  const them = swapped ? pair.left : pair.right
   return (
     <section aria-label="Mention comparison">
       <p className="banner">{replayBanner()}</p>
+      {pair.note ? <p className="column-note">{pair.note}</p> : null}
       <div className="pair">
         {[you, them].map((side) => (
           <article className="side" key={side.name}>
@@ -315,6 +339,7 @@ function MentionsResults({ submitted, left, right }: { submitted: boolean; left:
                     <dt>{PLATFORM_LABEL[platform]}</dt>
                     <dd>{count === null ? '—' : count}</dd>
                     {top ? <p className="hint">{top.title}</p> : null}
+                    {run.httpStatus === 404 ? <p className="hint">HTTP 404. No match in this window.</p> : null}
                   </div>
                 )
               })}

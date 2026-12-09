@@ -33,6 +33,7 @@ export interface MentionSide {
 export interface MentionsRecording {
   kind: 'mentions'
   id: string
+  note?: string
   left: MentionSide
   right: MentionSide
 }
@@ -41,7 +42,7 @@ export interface ReplayFile {
   recordedOn: string
   banner: string
   radars: RadarRecording[]
-  mentions: MentionsRecording | null
+  mentions: MentionsRecording[]
 }
 
 const replay = replayFile as ReplayFile
@@ -58,8 +59,21 @@ export function radarTopics(): RadarRecording[] {
   return replay.radars
 }
 
-export function mentionsRecording(): MentionsRecording | null {
+export function mentionPairs(): MentionsRecording[] {
   return replay.mentions
+}
+
+export function findMentionPair(left: string, right: string): { pair: MentionsRecording; swapped: boolean } | null {
+  const a = normalizeQuery(left)
+  const b = normalizeQuery(right)
+  if (!a || !b) return null
+  for (const pair of replay.mentions) {
+    const leftName = normalizeQuery(pair.left.name)
+    const rightName = normalizeQuery(pair.right.name)
+    if (a === leftName && b === rightName) return { pair, swapped: false }
+    if (a === rightName && b === leftName) return { pair, swapped: true }
+  }
+  return null
 }
 
 export function normalizeQuery(value: string): string {
