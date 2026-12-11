@@ -1,6 +1,6 @@
 {
-  "title": "Office Hours Whiteboard",
-  "description": "A scripted gstack office-hours interview about automating clinical study approvals. One question at a time, pushback included, and each answer sticks to a whiteboard that closes into a one-page design.",
-  "date": "2026-12-09",
+  "title": "Office Hours Workshop",
+  "description": "A two-person gstack office hours. The collaborator pushes one question at a time; the whiteboard stays clear for the room, and both tabs stay in sync.",
+  "date": "2026-12-11",
   "sourceUrl": "https://github.com/garrytan/gstack/blob/main/office-hours/SKILL.md"
 }
