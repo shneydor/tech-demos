@@ -79,11 +79,17 @@ export function DeskPane({
   const current: DeskStep | undefined = DESK_STEPS[stepIndex]
   const judgment = phase === 'judgment' && current?.type === 'judgment' ? current : null
   const judgmentRef = useRef<HTMLElement>(null)
+  const doneRef = useRef<HTMLParagraphElement>(null)
 
   useEffect(() => {
-    if (phase !== 'judgment') return
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    judgmentRef.current?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' })
+    const behavior = reduce ? 'auto' : 'smooth'
+    if (phase === 'judgment') {
+      judgmentRef.current?.scrollIntoView({ behavior, block: 'start' })
+    }
+    if (phase === 'done') {
+      doneRef.current?.scrollIntoView({ behavior, block: 'end' })
+    }
   }, [phase, stepIndex])
 
   return (
@@ -232,7 +238,11 @@ export function DeskPane({
                 )}
               </article>
             ) : null}
-            {phase === 'done' ? <p className="done">{closing}</p> : null}
+            {phase === 'done' ? (
+              <p className="done" ref={doneRef}>
+                {closing}
+              </p>
+            ) : null}
           </div>
         )}
       </div>

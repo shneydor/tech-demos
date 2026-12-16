@@ -596,7 +596,7 @@ blockquote footer {
   color: var(--judge-ink);
   border-radius: 14px;
   padding: 16px;
-  scroll-margin-top: 220px;
+  scroll-margin-top: 260px;
   scroll-margin-bottom: 24px;
 }
 
@@ -647,6 +647,8 @@ blockquote footer {
   background: var(--brass-soft);
   color: var(--ink);
   font-weight: 600;
+  scroll-margin-top: 260px;
+  scroll-margin-bottom: 24px;
 }
 
 .colophon {
