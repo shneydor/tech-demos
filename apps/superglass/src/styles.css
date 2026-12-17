@@ -1,0 +1,253 @@
+.shell {
+  height: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  background:
+    radial-gradient(1200px 420px at 10% -10%, rgba(224, 160, 69, 0.16), transparent 55%),
+    #0c1118;
+  color: #e7edf6;
+  font-family: var(--font-ui, "Barlow", system-ui, sans-serif);
+}
+
+.top {
+  display: grid;
+  grid-template-columns: minmax(12rem, 18rem) minmax(0, 1fr) auto;
+  gap: 1rem 1.5rem;
+  align-items: end;
+  padding: 0.85rem 1.1rem 0.75rem;
+  border-bottom: 1px solid rgba(224, 160, 69, 0.35);
+}
+
+.eyebrow {
+  margin: 0 0 0.15rem;
+  color: #e0a045;
+  font-family: var(--font-label, "Barlow Semi Condensed", "Barlow", sans-serif);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.lede {
+  margin: 0;
+  max-width: 46rem;
+  color: #b7c3d4;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.credits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.75rem;
+  justify-content: flex-end;
+}
+
+.credits a {
+  color: #f3d7a1;
+  font-size: 0.92rem;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.credits a:hover {
+  color: #fff;
+}
+
+.shell {
+  overflow: hidden;
+}
+
+.workspace {
+  min-height: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);
+}
+
+.stage-column {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.replay-flag {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0.45rem 0.9rem;
+  background: #e0a045;
+  color: #1c1408;
+  font-family: var(--font-label, "Barlow Semi Condensed", sans-serif);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.stage-host {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  position: relative;
+}
+
+.stage-host .app {
+  height: 100%;
+}
+
+.json {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.75rem 0.8rem 0.9rem;
+  background: #10161f;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+  overflow: auto;
+}
+
+.json-head h2 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.json-head p {
+  margin: 0.2rem 0 0;
+  color: #93a0b4;
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
+.json pre {
+  margin: 0;
+  padding: 0.75rem;
+  overflow: auto;
+  background: #0b1016;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  color: #d5e2c8;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 0.75rem;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.json .warn,
+.json .error {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.json .warn {
+  color: #f0d48a;
+}
+
+.json .error {
+  color: #ffb4ae;
+}
+
+.bar {
+  display: grid;
+  gap: 0.45rem;
+  padding: 0.55rem 0.85rem 0.7rem;
+  background: #10161f;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.status {
+  margin: 0;
+  color: #d5deea;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.controls button {
+  min-height: 2.5rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  background: #1a2330;
+  color: #e7edf6;
+  cursor: pointer;
+}
+
+.controls button:hover:not(:disabled) {
+  border-color: #e0a045;
+}
+
+.controls button[aria-pressed="true"] {
+  background: #e0a045;
+  border-color: #e0a045;
+  color: #1c1408;
+  font-weight: 600;
+}
+
+.controls button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.controls button:focus-visible,
+.credits a:focus-visible {
+  outline: 2px solid #e0a045;
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .top {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 0.35rem;
+    padding: 0.55rem 0.75rem 0.45rem;
+  }
+
+  .lede {
+    display: none;
+  }
+
+  h1 {
+    font-size: 1.2rem;
+  }
+
+  .credits {
+    justify-content: flex-start;
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(0, 1fr) minmax(6.25rem, 22vh);
+  }
+
+  .lede {
+    font-size: 0.88rem;
+  }
+
+  .json {
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  h1 {
+    font-size: 1.25rem;
+  }
+}
