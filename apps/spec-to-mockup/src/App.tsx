@@ -3,8 +3,10 @@ import { Drift } from './components/Drift.tsx'
 import { Interview } from './components/Interview.tsx'
 import { MockupCanvas } from './components/MockupCanvas.tsx'
 import { OneShot } from './components/OneShot.tsx'
+import { Qualification } from './components/Qualification.tsx'
+import { ReadOut } from './components/ReadOut.tsx'
 import { Slices } from './components/Slices.tsx'
-import type { MockDraft, MockScene } from './components/TriageMock.tsx'
+import type { MockDraft, MockScene } from './components/SupportMock.tsx'
 import {
   EMPTY_ANSWERS,
   RECOMMENDED,
@@ -19,6 +21,7 @@ import {
   initialDrift,
   initialSliceStatus,
   keepPatching,
+  latestEvalScore,
   markBuilding,
   markVerified,
   offerDrift,
@@ -28,16 +31,17 @@ import {
 } from './lib/workflow.ts'
 
 const SOURCE_URL = 'https://x.com/trq212/status/2132202069406994826'
-const DEFAULT_PROMPT = 'Build an incident triage dashboard for field ops.'
+const DEFAULT_PROMPT = 'Build a support agent for Tidewell.'
 
 type Mode = 'oneshot' | 'workflow'
-type Stage = 1 | 2 | 3 | 5
+type Stage = 1 | 2 | 3 | 5 | 6
 
 const STAGES: { id: Stage; label: string }[] = [
-  { id: 1, label: '1 Spec' },
+  { id: 1, label: '1 Charter' },
   { id: 2, label: '2 Mockups' },
-  { id: 3, label: '3–4 Slices' },
+  { id: 3, label: '3–4 Build' },
   { id: 5, label: '5 Restart' },
+  { id: 6, label: 'Read-out' },
 ]
 
 export default function App() {
@@ -56,7 +60,10 @@ export default function App() {
   const [specVersion, setSpecVersion] = useState<1 | 2>(1)
 
   const spec = useMemo(() => renderSpec(answers, specVersion), [answers, specVersion])
-  const specV2 = useMemo(() => renderSpec(interviewComplete(answers) ? answers : RECOMMENDED, 2), [answers])
+  const specV2 = useMemo(
+    () => renderSpec(interviewComplete(answers) ? answers : RECOMMENDED, 2),
+    [answers],
+  )
 
   useEffect(() => {
     if (!generating) return
@@ -118,26 +125,29 @@ export default function App() {
   return (
     <div className="page">
       <header className="hero">
-        <p className="kicker">Scripted replay · Thariq Shihipar</p>
+        <p className="kicker">Scripted replay · ACP FDE · Thariq Shihipar</p>
         <h1>Spec to Mockup</h1>
         <p className="lede">
-          Write a detailed spec and let the model interview you. Make interactive HTML mockups.
-          Build piece by piece. If the branch diverges, throw it out and restart with what you
-          learned. One-shotting from a spec — or a prompt — is still a bad bet.
+          A fictional Forward Deployed Engineer engagement: write a detailed charter and let the
+          model interview the sponsor. Make interactive HTML mockups. Build piece by piece. If the
+          branch diverges, throw it out and restart with what you learned.
         </p>
         <p className="source">
           Inspired by{' '}
           <a href={SOURCE_URL} target="_blank" rel="noreferrer">
             @trq212 on X
           </a>
-          . Fictional product: Northline field desk.
+          . Fictional customer: Tidewell Logistics. Day 1 use case: support-triage agent for
+          dispatch teams.
         </p>
       </header>
 
       <p className="banner">
-        Example data, not a live agent. Incidents, files, checks, and drift scores are scripted. No
-        model is called.
+        Example data, not a live agent. Tidewell Logistics is fictional. Tickets, hours, evals, and
+        ROI figures are scripted. No model is called.
       </p>
+
+      <Qualification />
 
       <div className="mode-row">
         <div className="switch-row" role="tablist" aria-label="Build path">
@@ -203,7 +213,7 @@ export default function App() {
               Continue to mockups
             </button>
             {!interviewComplete(answers) ? (
-              <span className="hint">Answer all four questions to lock the spec.</span>
+              <span className="hint">Answer all five questions to sign the charter.</span>
             ) : null}
           </div>
         </>
@@ -214,7 +224,7 @@ export default function App() {
           <MockupCanvas draft={draft} scene={scene} onDraft={setDraft} onScene={setScene} />
           <div className="row next-row">
             <button type="button" className="primary" onClick={() => setStage(3)}>
-              Continue to slices
+              Continue to joint build days
             </button>
           </div>
         </>
@@ -236,7 +246,7 @@ export default function App() {
               disabled={!allVerified(slices)}
               onClick={() => setStage(5)}
             >
-              Continue to drift
+              Continue to protect the charter
             </button>
             {!allVerified(slices) ? (
               <span className="hint">Verify all four slices before the drift scenario.</span>
@@ -246,28 +256,41 @@ export default function App() {
       ) : null}
 
       {mode === 'workflow' && stage === 5 ? (
-        <Drift
-          drift={drift}
-          specV2={specV2}
-          onOffer={() => setDrift((current) => offerDrift(current))}
-          onAccept={() => setDrift((current) => acceptSideRequest(current))}
-          onPatch={() => setDrift((current) => keepPatching(current))}
-          onThrow={() => {
-            setDrift((current) => throwOut(current))
-            setSpecVersion(2)
-            setDraft('v2')
-            setScene('active')
-          }}
-        />
+        <>
+          <Drift
+            drift={drift}
+            specV2={specV2}
+            onOffer={() => setDrift((current) => offerDrift(current))}
+            onAccept={() => setDrift((current) => acceptSideRequest(current))}
+            onPatch={() => setDrift((current) => keepPatching(current))}
+            onThrow={() => {
+              setDrift((current) => throwOut(current))
+              setSpecVersion(2)
+              setDraft('v2')
+              setScene('active')
+            }}
+          />
+          {drift.phase === 'restarted' ? (
+            <div className="row next-row">
+              <button type="button" className="primary" onClick={() => setStage(6)}>
+                Open executive read-out
+              </button>
+            </div>
+          ) : null}
+        </>
+      ) : null}
+
+      {mode === 'workflow' && stage === 6 ? (
+        <ReadOut evalScore={latestEvalScore(slices)} roadmap={drift.roadmap} />
       ) : null}
 
       <aside className="why">
         <p className="kicker">Why one-shotting fails</p>
         <ul>
-          <li>A short prompt leaves the first screen, empty state, and edge case unspecified, so the model invents them.</li>
+          <li>A short prompt leaves users, first screen, handoff, and evals unspecified, so the model invents them.</li>
           <li>Corrections after a wrong guess leave fallbacks and dead code for a path that should never have shipped.</li>
-          <li>You cannot feel a flow from prose. A clickable mockup is the spec you can reject in seconds.</li>
-          <li>High-entropy work needs a longer prompt, then slices, then a willingness to restart.</li>
+          <li>You cannot feel a flow from prose. A clickable mockup is the spec a sponsor can reject in seconds.</li>
+          <li>High-entropy work needs a signed charter, then slices, then a willingness to restart.</li>
         </ul>
       </aside>
     </div>

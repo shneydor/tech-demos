@@ -4,9 +4,11 @@ import {
   allVerified,
   canBuild,
   driftLabel,
+  evalPasses,
   initialDrift,
   initialSliceStatus,
   keepPatching,
+  latestEvalScore,
   markBuilding,
   markVerified,
   offerDrift,
@@ -18,35 +20,42 @@ import {
 describe('slices', () => {
   test('only the first slice starts ready', () => {
     const status = initialSliceStatus()
-    expect(canBuild(status, 'queue')).toBe(true)
-    expect(canBuild(status, 'detail')).toBe(false)
-    expect(status.detail).toBe('locked')
+    expect(canBuild(status, 'harness')).toBe(true)
+    expect(canBuild(status, 'core')).toBe(false)
+    expect(status.core).toBe('locked')
   })
 
-  test('verifying a slice unlocks the next one', () => {
+  test('verifying a slice unlocks the next one and records an eval score', () => {
     let status = initialSliceStatus()
-    status = markBuilding(status, 'queue')
-    expect(status.queue).toBe('building')
-    status = markVerified(status, 'queue')
-    expect(status.queue).toBe('verified')
-    expect(status.detail).toBe('ready')
+    status = markBuilding(status, 'harness')
+    expect(status.harness).toBe('building')
+    status = markVerified(status, 'harness')
+    expect(status.harness).toBe('verified')
+    expect(status.core).toBe('ready')
     expect(verifiedCount(status)).toBe(1)
+    expect(latestEvalScore(status)).toBe(41)
+    expect(evalPasses(41)).toBe(false)
     expect(allVerified(status)).toBe(false)
   })
 
   test('a locked slice cannot start building', () => {
-    const status = markBuilding(initialSliceStatus(), 'p1')
-    expect(status.p1).toBe('locked')
+    const status = markBuilding(initialSliceStatus(), 'eval')
+    expect(status.eval).toBe('locked')
   })
 
   test('reopening a slice locks later work', () => {
     let status = initialSliceStatus()
-    status = markVerified(markBuilding(status, 'queue'), 'queue')
-    status = markVerified(markBuilding(status, 'detail'), 'detail')
-    status = reopenSlice(status, 'queue')
-    expect(status.queue).toBe('ready')
-    expect(status.detail).toBe('locked')
-    expect(status.p1).toBe('locked')
+    status = markVerified(markBuilding(status, 'harness'), 'harness')
+    status = markVerified(markBuilding(status, 'core'), 'core')
+    status = reopenSlice(status, 'harness')
+    expect(status.harness).toBe('ready')
+    expect(status.core).toBe('locked')
+    expect(status.escalate).toBe('locked')
+  })
+
+  test('the full eval slice clears the 85 percent threshold', () => {
+    expect(evalPasses(91)).toBe(true)
+    expect(evalPasses(83)).toBe(false)
   })
 })
 
@@ -67,12 +76,13 @@ describe('drift', () => {
     expect(driftLabel(worse.score)).toBe('Tangled — restart')
   })
 
-  test('throw out carries constraints and drops the score', () => {
+  test('throw out carries constraints, parks billing on the roadmap, and drops the score', () => {
     const restarted = throwOut(keepPatching(acceptSideRequest(offerDrift(initialDrift()))))
     expect(restarted.phase).toBe('restarted')
     expect(restarted.score).toBe(8)
     expect(restarted.carried.length).toBe(4)
-    expect(restarted.carried[1]).toContain('AI copilot')
+    expect(restarted.carried[1]).toContain('billing automation')
+    expect(restarted.roadmap[0]).toContain('Production Roadmap')
     expect(driftLabel(restarted.score)).toBe('Clean')
   })
 })

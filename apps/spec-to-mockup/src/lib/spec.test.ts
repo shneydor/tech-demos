@@ -5,39 +5,42 @@ import {
   answeredCount,
   interviewComplete,
   renderSpec,
+  thresholdPercent,
 } from './spec.ts'
 
-describe('spec interview', () => {
-  test('an unanswered interview leaves four open questions', () => {
+describe('agentic charter interview', () => {
+  test('an unanswered interview leaves five open questions', () => {
     const spec = renderSpec(EMPTY_ANSWERS)
     expect(answeredCount(EMPTY_ANSWERS)).toBe(0)
     expect(interviewComplete(EMPTY_ANSWERS)).toBe(false)
-    expect(spec).toContain('interview in progress — 4 open')
-    expect(spec.match(/OPEN —/g)?.length).toBe(4)
-    expect(spec).toContain('Build an incident triage dashboard for field ops.')
+    expect(spec).toContain('interview in progress — 5 open')
+    expect(spec.match(/OPEN —/g)?.length).toBe(5)
+    expect(spec).toContain('Build a support agent for Tidewell.')
+    expect(spec).toContain('Tidewell Agentic Charter')
   })
 
   test('each answer replaces its open line', () => {
     const spec = renderSpec({ ...EMPTY_ANSWERS, firstScreen: 'queue' })
-    expect(spec).toContain('The first screen is the live incident queue.')
+    expect(spec).toContain('The first screen is the live ticket queue.')
     expect(spec).not.toContain('OPEN — What is the first screen')
-    expect(spec).toContain('OPEN — Who may acknowledge a P1?')
+    expect(spec).toContain('OPEN — Who are the primary users')
     expect(answeredCount({ ...EMPTY_ANSWERS, firstScreen: 'queue' })).toBe(1)
   })
 
-  test('recommended answers complete the interview', () => {
+  test('recommended answers sign the charter', () => {
     const spec = renderSpec(RECOMMENDED)
     expect(interviewComplete(RECOMMENDED)).toBe(true)
-    expect(spec).toContain('interview complete')
+    expect(spec).toContain('signed — Mara Chen, CTO, Day 1')
     expect(spec).not.toContain('OPEN —')
-    expect(spec).toContain('Only the on-call lead may acknowledge a P1.')
-    expect(spec).toContain('Radio-down freezes new assignments')
+    expect(spec).toContain('Primary users are Tidewell customers’ dispatch teams')
+    expect(spec).toContain('Kickoff eval pass threshold: 85%')
+    expect(thresholdPercent(RECOMMENDED)).toBe(85)
   })
 
-  test('v2 spec carries restart constraints', () => {
+  test('v2 charter carries restart constraints and parks billing on the roadmap', () => {
     const spec = renderSpec(RECOMMENDED, 2)
     expect(spec).toContain('v2 — restarted after drift')
-    expect(spec).toContain('Do not add an AI copilot')
-    expect(spec).toContain('Queue-first, lead-ack P1, quiet empty, freeze on radio-down.')
+    expect(spec).toContain('Do not add billing automation to the Day 1 demo.')
+    expect(spec).toContain('Billing automation is parked here')
   })
 })

@@ -13,12 +13,12 @@ export function Drift({ drift, specV2, onOffer, onAccept, onPatch, onThrow }: Pr
   return (
     <section className="panel">
       <div className="panel-head">
-        <p className="kicker">Stage 5 · Diverge and clean restart</p>
-        <h2>When the branch no longer matches the mockup, throw it out</h2>
+        <p className="kicker">Stage 5 · Protect the Charter</p>
+        <h2>When the branch leaves the charter, throw it out</h2>
         <p>
-          A side request lands after the slices: add an AI copilot and keep the old analytics board
-          for compatibility. Patching leaves fallbacks. Restarting carries the constraints you
-          learned.
+          Mid-sprint scope creep lands: add billing automation and keep the old dashboard. Patching
+          leaves fallbacks. Restarting carries the lessons into a v2 charter and parks billing on
+          the Production Roadmap.
         </p>
       </div>
       <div className="drift-meter">
@@ -33,13 +33,13 @@ export function Drift({ drift, specV2, onOffer, onAccept, onPatch, onThrow }: Pr
       </div>
       {drift.phase === 'idle' ? (
         <button type="button" className="primary" onClick={onOffer}>
-          Play the side request
+          Play the scope-creep request
         </button>
       ) : null}
       {drift.phase === 'offered' ? (
         <div className="side-request">
           <p>
-            “Also add an AI copilot, and keep the analytics dashboard so we don’t break anyone who
+            “Also add billing automation, and keep the old dashboard so we don’t break anyone who
             already saw the one-shot.”
           </p>
           <div className="row">
@@ -57,8 +57,8 @@ export function Drift({ drift, specV2, onOffer, onAccept, onPatch, onThrow }: Pr
           <p className="kicker">Tangled branch · example files</p>
           <pre>{`src/App.tsx                      dual queues
 src/legacy/AnalyticsBoard.tsx    restored "for compatibility"
-src/copilot/Panel.tsx            unused after the first reply
-src/flags.ts                     COPILOT_FALLBACK=true, USE_OLD_QUEUE=true
+src/billing/Copilot.tsx          billing automation mid-sprint
+src/flags.ts                     BILLING_FALLBACK=true, USE_OLD_QUEUE=true
 mockup v2                        no longer matches the running UI
 patches kept                     ${drift.patches}`}</pre>
           <div className="row">
@@ -73,10 +73,16 @@ patches kept                     ${drift.patches}`}</pre>
       ) : null}
       {drift.phase === 'restarted' ? (
         <div className="restart">
-          <p className="kicker">Clean restart</p>
-          <p>The tangled branch is gone. These constraints move into the v2 spec and mockup:</p>
+          <p className="kicker">Clean restart · v2 charter</p>
+          <p>The tangled branch is gone. These constraints move into the v2 charter:</p>
           <ul>
             {drift.carried.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+          <p className="kicker">Production Roadmap</p>
+          <ul>
+            {drift.roadmap.map((item) => (
               <li key={item}>{item}</li>
             ))}
           </ul>

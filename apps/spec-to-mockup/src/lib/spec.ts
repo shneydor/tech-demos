@@ -1,13 +1,15 @@
-export type FirstScreen = 'queue' | 'analytics' | 'map'
-export type P1Ack = 'lead' | 'any' | 'auto'
-export type EmptyQueue = 'quiet' | 'celebrate' | 'keep-last'
-export type RadioDown = 'freeze' | 'paper' | 'hide'
+export type PrimaryUsers = 'dispatch' | 'end-customer' | 'tidewell-support'
+export type FirstScreen = 'queue' | 'analytics' | 'chat'
+export type Boundary = 'escalate-low' | 'always-human' | 'fully-auto'
+export type SuccessMetric = 'handle-time' | 'csat' | 'deflection'
+export type EvalThreshold = 't85' | 't70' | 'none'
 
 export type Answers = {
+  primaryUsers: PrimaryUsers | null
   firstScreen: FirstScreen | null
-  p1Ack: P1Ack | null
-  emptyQueue: EmptyQueue | null
-  radioDown: RadioDown | null
+  boundary: Boundary | null
+  successMetric: SuccessMetric | null
+  evalThreshold: EvalThreshold | null
 }
 
 export type QuestionId = keyof Answers
@@ -26,113 +28,139 @@ export type Question<T extends string> = {
 }
 
 export const EMPTY_ANSWERS: Answers = {
+  primaryUsers: null,
   firstScreen: null,
-  p1Ack: null,
-  emptyQueue: null,
-  radioDown: null,
+  boundary: null,
+  successMetric: null,
+  evalThreshold: null,
 }
 
 export const QUESTIONS: [
+  Question<PrimaryUsers>,
   Question<FirstScreen>,
-  Question<P1Ack>,
-  Question<EmptyQueue>,
-  Question<RadioDown>,
+  Question<Boundary>,
+  Question<SuccessMetric>,
+  Question<EvalThreshold>,
 ] = [
   {
+    id: 'primaryUsers',
+    prompt: 'Who are the primary users of the Day 1 agent?',
+    why: 'The board named several AI ideas. Day 1 needs one user, or the one-shot builds a platform.',
+    choices: [
+      {
+        id: 'dispatch',
+        label: 'Customer dispatch teams',
+        specLine: 'Primary users are Tidewell customers’ dispatch teams, not end consumers.',
+      },
+      {
+        id: 'end-customer',
+        label: 'Shipper end customers',
+        specLine: 'Primary users are shipper end customers asking where a load is.',
+      },
+      {
+        id: 'tidewell-support',
+        label: 'Tidewell internal support',
+        specLine: 'Primary users are Tidewell’s own support desk.',
+      },
+    ],
+  },
+  {
     id: 'firstScreen',
-    prompt: 'What is the first screen an on-call lead sees?',
-    why: 'A thin prompt lets the model open on whatever looks impressive. The first screen is the product.',
+    prompt: 'What is the first screen a dispatcher sees?',
+    why: 'A thin prompt opens on whatever looks like a demo. The first screen is the product.',
     choices: [
       {
         id: 'queue',
-        label: 'Live incident queue',
-        specLine: 'The first screen is the live incident queue. Analytics stay off the home board.',
+        label: 'Live ticket queue',
+        specLine: 'The first screen is the live ticket queue. Analytics stay off the home board.',
       },
       {
         id: 'analytics',
-        label: 'Shift analytics wall',
-        specLine: 'The first screen is a shift analytics wall. The queue is a secondary tab.',
+        label: 'Support analytics wall',
+        specLine: 'The first screen is a support analytics wall. The queue is a secondary tab.',
       },
       {
-        id: 'map',
-        label: 'Yard map',
-        specLine: 'The first screen is a yard map. Incidents appear as pins, not a ranked queue.',
-      },
-    ],
-  },
-  {
-    id: 'p1Ack',
-    prompt: 'Who may acknowledge a P1?',
-    why: 'If this stays vague, the one-shot invents auto-assign and a copilot that “handles it”.',
-    choices: [
-      {
-        id: 'lead',
-        label: 'On-call lead only',
-        specLine: 'Only the on-call lead may acknowledge a P1. Field techs can comment, not close.',
-      },
-      {
-        id: 'any',
-        label: 'Any field tech',
-        specLine: 'Any field tech on shift may acknowledge a P1.',
-      },
-      {
-        id: 'auto',
-        label: 'Auto-assign the nearest crew',
-        specLine: 'A P1 auto-assigns the nearest crew. No human acknowledge step.',
+        id: 'chat',
+        label: 'Open chat composer',
+        specLine: 'The first screen is an open chat composer with no queue.',
       },
     ],
   },
   {
-    id: 'emptyQueue',
-    prompt: 'What does an empty queue look like?',
-    why: 'One-shots skip empty states. The quiet board is a designed screen, not a missing list.',
+    id: 'boundary',
+    prompt: 'When must the agent stop and escalate to a human?',
+    why: 'Without a boundary the one-shot invents full autonomy and skips handoff.',
     choices: [
       {
-        id: 'quiet',
-        label: 'Quiet board, next radio check',
-        specLine: 'An empty queue shows a quiet board and the next radio check. No celebration.',
+        id: 'escalate-low',
+        label: 'Escalate below the confidence line',
+        specLine:
+          'The agent may propose a reply above the confidence line. Below it, escalate to a human dispatcher.',
       },
       {
-        id: 'celebrate',
-        label: 'All-clear celebration',
-        specLine: 'An empty queue shows an all-clear celebration and a shift score.',
+        id: 'always-human',
+        label: 'Human approves every reply',
+        specLine: 'A human dispatcher approves every reply. The agent never sends alone.',
       },
       {
-        id: 'keep-last',
-        label: 'Keep last shift’s cards',
-        specLine: 'An empty queue keeps the last shift’s cards on screen, greyed out.',
+        id: 'fully-auto',
+        label: 'Fully autonomous, no escalate',
+        specLine: 'The agent replies on every ticket. No human-escalate state.',
       },
     ],
   },
   {
-    id: 'radioDown',
-    prompt: 'A crew goes radio-silent. What must the desk do?',
-    why: 'This is the edge the mockup has to click through before any slice is built.',
+    id: 'successMetric',
+    prompt: 'What success metric does the sponsor sign?',
+    why: 'Kickoff needs one metric. Extra scores become dashboard chrome.',
     choices: [
       {
-        id: 'freeze',
-        label: 'Freeze assignments, raise P1',
-        specLine: 'Radio-down freezes new assignments and raises a P1 until the crew answers.',
+        id: 'handle-time',
+        label: 'Median handle time on L1 tickets',
+        specLine: 'Success metric: median handle time on L1 dispatch tickets.',
       },
       {
-        id: 'paper',
-        label: 'Paper fallback checklist',
-        specLine: 'Radio-down opens a paper fallback checklist and keeps the queue live.',
+        id: 'csat',
+        label: 'Dispatcher CSAT',
+        specLine: 'Success metric: dispatcher CSAT after a handled ticket.',
       },
       {
-        id: 'hide',
-        label: 'Hide until radio returns',
-        specLine: 'Radio-down hides the incident until the channel returns.',
+        id: 'deflection',
+        label: 'Ticket deflection rate',
+        specLine: 'Success metric: share of L1 tickets closed without a human.',
+      },
+    ],
+  },
+  {
+    id: 'evalThreshold',
+    prompt: 'What kickoff eval pass threshold goes in the charter?',
+    why: 'No threshold means no evals. The joint build days need a number the sponsor signed.',
+    choices: [
+      {
+        id: 't85',
+        label: '85% on the kickoff eval set',
+        specLine: 'Kickoff eval pass threshold: 85% on the agreed support-triage set.',
+      },
+      {
+        id: 't70',
+        label: '70% on the kickoff eval set',
+        specLine: 'Kickoff eval pass threshold: 70% on the agreed support-triage set.',
+      },
+      {
+        id: 'none',
+        label: 'No numeric threshold yet',
+        specLine: 'No numeric eval threshold. Demo success is a walkthrough only.',
       },
     ],
   },
 ]
 
 export const RECOMMENDED: Answers = {
+  primaryUsers: 'dispatch',
   firstScreen: 'queue',
-  p1Ack: 'lead',
-  emptyQueue: 'quiet',
-  radioDown: 'freeze',
+  boundary: 'escalate-low',
+  successMetric: 'handle-time',
+  evalThreshold: 't85',
 }
 
 export function answeredCount(answers: Answers): number {
@@ -143,6 +171,12 @@ export function interviewComplete(answers: Answers): boolean {
   return answeredCount(answers) === QUESTIONS.length
 }
 
+export function thresholdPercent(answers: Answers): number {
+  if (answers.evalThreshold === 't70') return 70
+  if (answers.evalThreshold === 'none') return 0
+  return 85
+}
+
 function lineFor<T extends string>(question: Question<T>, value: T | null): string {
   if (value === null) return `OPEN — ${question.prompt}`
   const choice = question.choices.find((item) => item.id === value)
@@ -151,11 +185,12 @@ function lineFor<T extends string>(question: Question<T>, value: T | null): stri
 
 export function renderSpec(answers: Answers, version: 1 | 2 = 1): string {
   const open = QUESTIONS.length - answeredCount(answers)
+  const signed = interviewComplete(answers)
   const status =
     version === 2
       ? 'v2 — restarted after drift. Constraints carried from the tangled branch.'
-      : open === 0
-        ? 'interview complete'
+      : signed
+        ? 'signed — Mara Chen, CTO, Day 1'
         : `interview in progress — ${open} open`
 
   const carried =
@@ -163,37 +198,46 @@ export function renderSpec(answers: Answers, version: 1 | 2 = 1): string {
       ? [
           '',
           '## Carried constraints',
-          '- Do not keep the analytics-first board “for compatibility”.',
-          '- Do not add an AI copilot. It was never in the interview.',
-          '- Do not leave dual queues or unused fallback flags.',
-          '- Queue-first, lead-ack P1, quiet empty, freeze on radio-down.',
+          '- Do not keep the analytics dashboard “for compatibility”.',
+          '- Do not add billing automation to the Day 1 demo.',
+          '- Keep the human-escalate and tool-unavailable states.',
+          '- Queue-first, dispatch users, 85% eval threshold.',
+          '',
+          '## Production Roadmap',
+          '- Billing automation is parked here. Owner: Mara Chen, CTO. Not in the Day 1 demo.',
         ]
       : []
 
   return [
-    '# Northline incident desk',
+    '# Tidewell Agentic Charter',
     `Status: ${status}`,
-    'Example project. Not a live ops tool.',
+    'Fictional ACP FDE engagement. Example data only.',
     '',
-    '## Prompt',
-    'Build an incident triage dashboard for field ops.',
+    '## Day 1 use case',
+    'Support-triage agent for Tidewell customers’ dispatch teams.',
+    '',
+    '## Prompt that is not enough',
+    'Build a support agent for Tidewell.',
+    '',
+    '## Primary users',
+    lineFor(QUESTIONS[0], answers.primaryUsers),
     '',
     '## First screen',
-    lineFor(QUESTIONS[0], answers.firstScreen),
+    lineFor(QUESTIONS[1], answers.firstScreen),
     '',
-    '## P1 acknowledge',
-    lineFor(QUESTIONS[1], answers.p1Ack),
+    '## Autonomous vs human-escalate',
+    lineFor(QUESTIONS[2], answers.boundary),
     '',
-    '## Empty queue',
-    lineFor(QUESTIONS[2], answers.emptyQueue),
+    '## Success metric',
+    lineFor(QUESTIONS[3], answers.successMetric),
     '',
-    '## Radio-down',
-    lineFor(QUESTIONS[3], answers.radioDown),
+    '## Kickoff eval pass threshold',
+    lineFor(QUESTIONS[4], answers.evalThreshold),
     ...carried,
     '',
-    '## Out of scope',
-    '- Billing, team chat, and a shift score.',
-    '- Auto-closing incidents.',
+    '## Out of scope for Day 1',
+    '- Billing automation, a billing copilot, and a support analytics wall.',
+    '- Fully autonomous replies with no handoff.',
     '',
   ].join('\n')
 }

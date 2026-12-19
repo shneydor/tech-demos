@@ -2,108 +2,84 @@
 
 ## Goal
 
-A gallery visitor opens one card and, in a few minutes, plays Thariq Shihipar’s agent-build workflow on a fictional field-ops incident desk called Northline. They can run a one-shot from a short prompt and watch realistic UX and architecture failures, or walk the five stages: a spec interview that writes `SPEC.md`, clickable HTML mockups they iterate from a cluttered draft to a refined one, vertical slices with checks, and a drift detector that throws out a tangled branch and restarts with the constraints learned. Done means the page is obviously example data, no model is called, and the demo is static under `/tech-demos/spec-to-mockup/`.
+A gallery visitor opens one card and plays a fictional ACP FDE engagement for Tidewell Logistics, a made-up software ISV whose board wants an AI plan and has several competing ideas. The Day 1 use case is a support-triage agent for Tidewell’s customers’ dispatch teams. The visitor can one-shot “Build a support agent for Tidewell” and watch a bloated dashboard appear, or walk Day 1 executive alignment, a clickable mockup review, joint build slices with evals, a charter-protecting restart, and an executive read-out. Done means every name, hour, eval, and ROI figure is labeled example data, no model is called, and the page is static under `/tech-demos/spec-to-mockup/`.
 
 ## In scope
 
-- One static page with a persistent label that every incident, file, and check is example data for a scripted replay. No model, no API key, no server.
-- A mode switch: **One-shot from prompt** versus **Spec → Mockup workflow**.
-- One-shot: a short prompt (“Build an incident triage dashboard”), a generate action, then a cluttered Northline board plus named failure modes (wrong first screen, invented copilot and billing, missing empty and radio-down states, one giant module, dead fallbacks).
-- Stage 1, Spec interview: four concrete design questions. Each answer rewrites a live `SPEC.md` preview. Unanswered questions stay marked open.
-- Stage 2, Interactive HTML mockups: a clickable canvas. Draft v1 is analytics-first and cluttered. Draft v2 is queue-first. The visitor can switch drafts and click Empty, Active, and Radio-down states. Buttons inside the mockup change the mockup’s own state.
-- Stages 3–4, Piece-by-piece slices: four vertical slices. Building a slice runs a short progress beat, then shows a diff/check breakdown and verification badges. Later slices stay locked until the previous slice is verified. An iterate control lets the visitor re-run a slice after a mockup tweak.
-- Stage 5, Diverge and clean restart: a drift detector. Accepting a side request (“add an AI copilot and keep the old analytics board”) tangles the branch. Keep patching raises drift. Throw out carries learned constraints into a v2 spec and mockup note and restarts cleanly from the refined mockup.
-- Why one-shotting fails: a short panel, visible in both modes, quoting the failure the original post names (invented work, leftover fallbacks, no chance to feel the flow).
+- One static page. Persistent banner: Tidewell Logistics is fictional example data; no live model; no real customer.
+- Compact Qualification strip at the top, labeled example data: named executive sponsor, executive and technical hours booked, 12-month production intent, agreed eval pass threshold.
+- Mode switch: **One-shot from prompt** versus **Spec → Mockup workflow**.
+- One-shot: prompt “Build a support agent for Tidewell” produces a bloated analytics dashboard with an invented billing copilot, no evals, and no human handoff state.
+- Stage 1, Day 1 Executive Alignment: interview with the CTO sponsor. Five questions write a live signed Agentic Charter (`SPEC.md`): primary users, first screen, autonomous vs human-escalate boundary, success metric, kickoff eval pass threshold.
+- Stage 2, Clickable HTML mockup review: Draft v1 cluttered versus Draft v2 queue-first with explicit Approve and Escalate. Four clickable states: Empty, Active, Low-confidence Human Handoff, Tool/Data Unavailable.
+- Stages 3–4, Joint Build Days: four vertical slices — starter repo + eval harness, core agent flow, escalation and edge states, full eval run against threshold. Each slice shows a PR + AI-review badge and a pass/fail eval meter.
+- Stage 5, Protect the Charter: mid-sprint scope creep (“add billing automation and keep the old dashboard”) tangles the branch. Throw-out carries lessons into a v2 charter and logs billing automation on the Production Roadmap instead of bloating the demo.
+- Executive Read-Out card: demo summary, eval score vs threshold, labeled example ROI preview (tasks handled autonomously × unit cost vs model cost), 12-month production roadmap with named owner, and handoff pack. Shown after a clean restart, and reachable from the workflow.
+- Why one-shotting fails: short panel in both modes.
 - Reset for the whole replay.
-- `bun test` covers spec rendering from answers, slice unlock order, and drift score after patch versus restart.
-- `tracking/seen-bookmarks.json` gains one approved entry for this bookmark.
+- `bun test` covers charter rendering, slice unlock and eval meters, drift restart with roadmap logging, and the example ROI math.
 
 ## Out of scope
 
 - A live model, an API key, a backend, or persistence beyond the page session.
-- Real incident data, radio hardware, or a claim that this is Northline’s production tool.
-- Other apps, gallery generator, CI, or root config besides the approved bookmark row.
-- More than one fictional product.
+- Real customers, real sponsors, internal funding figures, partner-internal names, staffing, or CRM steps.
+- Other apps, gallery generator, CI, or root config. The approved bookmark row already exists.
+- More than one fictional engagement.
 
 ## Stack
 
-- Bun. `apps/spec-to-mockup/bunfig.toml` sets `minimumReleaseAge = 259200`, matching the repo root.
-- Vite + React + TypeScript. No UI kit. One CSS file so the studio chrome and the Northline mockup can look like two different products.
-- `bun run build` is `tsc -b && vite build`. Vite `base` is `'./'`. Output is static files in `apps/spec-to-mockup/dist` for `https://shneydor.github.io/tech-demos/spec-to-mockup/`.
+- Bun. `apps/spec-to-mockup/bunfig.toml` sets `minimumReleaseAge = 259200`.
+- Vite + React + TypeScript. No UI kit. One CSS file.
+- `bun run build` is `tsc -b && vite build`. Vite `base` is `'./'`. Output is `apps/spec-to-mockup/dist` for `https://shneydor.github.io/tech-demos/spec-to-mockup/`.
 
 ## UX
 
-- First screen: title, the source quote, the example-data banner, the mode switch, and the one-shot prompt already filled. The workflow stepper is visible when that mode is on, starting at Stage 1.
-- Main interaction: answer interview questions and watch `SPEC.md` change; click through mockup drafts and states; build slices; trigger drift and choose throw-out versus keep-patching.
-- Empty: interview answers start unset; `SPEC.md` shows open questions. The mockup Empty state is a designed quiet board, not a blank canvas. One-shot generate stays available; the broken board appears only after generate.
-- Waiting: generate and slice-build show a short scripted beat. Controls for that beat stay disabled until it finishes.
-- Errors: there is no network. Drift is the designed failure. A locked slice explains which earlier slice must be verified first.
-- Narrow screens: the mode switch wraps, the interview and `SPEC.md` stack, the mockup canvas stays full width, type stays at least 16px.
-- Motion: progress bars and card reveals. `prefers-reduced-motion` drops the easing; scripted beats still complete.
+- First screen: title, ACP FDE framing, example-data banner, Qualification strip, mode switch, one-shot prompt already filled.
+- Main interaction: answer the CTO interview and watch the charter change; click mockup drafts and all four states; build slices and read eval meters; trigger drift; read the executive read-out.
+- Empty: unanswered charter lines stay OPEN. Mockup Empty is a designed quiet queue. One-shot board appears only after generate.
+- Waiting: generate and slice-build use a short scripted beat. Controls stay disabled until it finishes.
+- Errors: no network. Tool/Data Unavailable is a designed mockup state. Drift is the designed branch failure.
+- Narrow screens: qualification cells wrap, interview and charter stack, mockup stays full width, type stays at least 16px.
+- Motion: progress and eval meters. `prefers-reduced-motion` drops easing; scripted beats still complete.
 
 ## File structure
 
-- `apps/spec-to-mockup/PLAN.md`
-- `apps/spec-to-mockup/demo.json`
-- `apps/spec-to-mockup/package.json`
-- `apps/spec-to-mockup/bunfig.toml`
-- `apps/spec-to-mockup/bun.lock`
-- `apps/spec-to-mockup/.gitignore`
-- `apps/spec-to-mockup/index.html`
-- `apps/spec-to-mockup/vite.config.ts`
-- `apps/spec-to-mockup/tsconfig.json`
-- `apps/spec-to-mockup/tsconfig.app.json`
-- `apps/spec-to-mockup/tsconfig.node.json`
-- `apps/spec-to-mockup/public/favicon.svg`
-- `apps/spec-to-mockup/src/main.tsx`
-- `apps/spec-to-mockup/src/App.tsx`
-- `apps/spec-to-mockup/src/index.css`
-- `apps/spec-to-mockup/src/vite-env.d.ts`
-- `apps/spec-to-mockup/src/data/incidents.ts`
-- `apps/spec-to-mockup/src/lib/spec.ts`
-- `apps/spec-to-mockup/src/lib/spec.test.ts`
-- `apps/spec-to-mockup/src/lib/workflow.ts`
-- `apps/spec-to-mockup/src/lib/workflow.test.ts`
-- `apps/spec-to-mockup/src/components/OneShot.tsx`
-- `apps/spec-to-mockup/src/components/Interview.tsx`
-- `apps/spec-to-mockup/src/components/MockupCanvas.tsx`
-- `apps/spec-to-mockup/src/components/TriageMock.tsx`
-- `apps/spec-to-mockup/src/components/Slices.tsx`
-- `apps/spec-to-mockup/src/components/Drift.tsx`
-- `tracking/seen-bookmarks.json` — the approved bookmark entry only
+- `PLAN.md`, `demo.json`, `package.json`, `bun.lock`, `bunfig.toml`, `.gitignore`, `index.html`, `vite.config.ts`, `tsconfig.json`, `tsconfig.app.json`, `tsconfig.node.json`, `public/favicon.svg`
+- `src/main.tsx`, `src/App.tsx`, `src/index.css`, `src/vite-env.d.ts`
+- `src/data/engagement.ts` — fictional Tidewell qualification, tickets, ROI constants, roadmap
+- `src/lib/spec.ts`, `src/lib/spec.test.ts` — charter interview
+- `src/lib/workflow.ts`, `src/lib/workflow.test.ts` — slices, eval meters, drift, roadmap
+- `src/lib/readout.ts`, `src/lib/readout.test.ts` — example ROI math
+- `src/components/Qualification.tsx`, `OneShot.tsx`, `Interview.tsx`, `MockupCanvas.tsx`, `SupportMock.tsx`, `Slices.tsx`, `Drift.tsx`, `ReadOut.tsx`
 
 ## Tasks
 
-1. Write this plan, scaffold the Vite app, `demo.json`, and the relative `base` build.
-   - Acceptance: `bun run build` writes `dist/index.html` whose script and stylesheet URLs are relative.
+1. Rewrite this plan and `demo.json` for the Tidewell ACP FDE engagement.
+   - Acceptance: plan and metadata name Tidewell Logistics, the support-triage agent, and example-data labeling. No real customer names.
    - Depends on: none.
 
-2. Encode incidents, spec rendering, slice gates, and drift math, with tests.
-   - Acceptance: `bun test` passes. An unanswered interview leaves open questions in `SPEC.md`. Slice 2 stays locked until slice 1 is verified. Keep-patching raises drift; throw-out resets the branch and records carried constraints.
+2. Encode engagement data, charter rendering, slices with eval meters, drift plus roadmap logging, and ROI math, with tests.
+   - Acceptance: `bun test` passes. Unanswered interview leaves five OPEN lines. Slice 2 stays locked until slice 1 is verified. Throw-out logs billing automation on the roadmap. ROI preview equals autonomous tasks × unit cost minus model cost, and the helper labels the figures as example data.
    - Depends on: 1.
 
-3. Build the mode switch, one-shot failure board, and the five workflow stages.
-   - Acceptance: generate shows the cluttered board and named failure modes. Four interview answers update `SPEC.md`. Draft v1 and v2 switch, and Empty / Active / Radio-down are clickable. Each slice shows progress, checks, and a badge. Drift can tangle the branch; throw-out restarts with a v2 spec note.
+3. Build qualification strip, one-shot failure, five stages, and executive read-out.
+   - Acceptance: generate shows the bloated dashboard, billing copilot, no evals, and no handoff. Five answers sign the charter. Draft v2 exposes Approve and Escalate across Empty, Active, Low-confidence Human Handoff, and Tool/Data Unavailable. Each slice shows PR + AI-review badge and eval meter. Drift throw-out writes a v2 charter and a Production Roadmap item. Read-out shows eval vs threshold, example ROI, roadmap owner, and handoff pack.
    - Depends on: 2.
 
-4. Style for desktop and a narrow viewport, including the example-data banner.
-   - Acceptance: at a wide width the interview sits beside `SPEC.md`; at 390px they stack, text does not overflow, and the banner is still visible.
+4. Restyle for desktop and a narrow viewport.
+   - Acceptance: qualification strip is readable at 1280px and wraps at 390px; interview and charter stack on a narrow screen; banner stays visible.
    - Depends on: 3.
-
-5. Record the bookmark as approved.
-   - Acceptance: `tracking/seen-bookmarks.json` lists id `2132202069406994826` with slug `spec-to-mockup` under `approved`.
-   - Depends on: none.
 
 ## Risks
 
-- Absolute asset paths would break GitHub Pages under `/tech-demos/spec-to-mockup/`. Mitigation: Vite `base: './'` and a production build check that `dist/index.html` has no root-absolute script or stylesheet URLs.
-- A visitor could read the Northline board as a real ops tool. Mitigation: the banner, the mockup chrome, and `demo.json` say the incidents are example data and no model is called.
-- A fast double-click could skip a slice beat or double-count drift. Mitigation: generate, slice build, and drift actions ignore input unless that phase is current.
-- `minimumReleaseAge` could refuse a brand-new package. Mitigation: depend only on versions already used elsewhere in this repo.
+- Absolute asset paths would break GitHub Pages. Mitigation: Vite `base: './'` and a build check for relative URLs.
+- A visitor could read Tidewell as a real customer. Mitigation: banner, qualification label, mockup chrome, and `demo.json` say fictional example data.
+- Confidential delivery details could leak into copy. Mitigation: generic ACP FDE language only; fictional names; no funding, staffing, or CRM steps.
+- Double-clicks could skip a beat. Mitigation: generate, slice build, and drift ignore input unless that phase is current.
 
 ## demo.json (draft)
 
 - title: Spec to Mockup
-- description: Play Thariq’s agent-build workflow on a fictional incident desk: one-shot a prompt and watch it fail, or interview a spec, click HTML mockups, ship vertical slices, and throw out a drifted branch. Example data only; no model is called.
+- description: Play a fictional ACP FDE engagement for Tidewell Logistics: one-shot a support agent and watch it fail, or sign an Agentic Charter, click mockups, ship eval-backed slices, protect the charter, and read out example ROI. Example data only; no model is called.
 - date: 2026-12-19
 - sourceUrl: https://x.com/trq212/status/2132202069406994826

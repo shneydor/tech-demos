@@ -1,9 +1,4 @@
-import {
-  QUESTIONS,
-  answeredCount,
-  type Answers,
-  type QuestionId,
-} from '../lib/spec.ts'
+import { QUESTIONS, answeredCount, type Answers, type QuestionId } from '../lib/spec.ts'
 
 type Props = {
   answers: Answers
@@ -15,11 +10,11 @@ export function Interview({ answers, spec, onAnswer }: Props) {
   return (
     <section className="panel">
       <div className="panel-head">
-        <p className="kicker">Stage 1 · Spec interview</p>
-        <h2>Ask the questions a short prompt skips</h2>
+        <p className="kicker">Stage 1 · Day 1 Executive Alignment</p>
+        <h2>Interview the CTO sponsor, then sign the Agentic Charter</h2>
         <p>
-          Four concrete choices. Each answer rewrites the live <code>SPEC.md</code>. Open questions
-          stay marked until you decide.
+          Five concrete choices. Each answer rewrites the live <code>SPEC.md</code>. Open questions
+          stay marked until Mara Chen’s stand-in decides.
         </p>
       </div>
       <p className="progress-line">
@@ -50,7 +45,7 @@ export function Interview({ answers, spec, onAnswer }: Props) {
           ))}
         </div>
         <aside className="spec-preview">
-          <p className="kicker">Live SPEC.md</p>
+          <p className="kicker">Live Agentic Charter · SPEC.md</p>
           <pre>{spec}</pre>
         </aside>
       </div>

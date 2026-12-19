@@ -1,4 +1,4 @@
-import { TriageMock, type MockDraft, type MockScene } from './TriageMock.tsx'
+import { SupportMock, type MockDraft, type MockScene } from './SupportMock.tsx'
 
 type Props = {
   draft: MockDraft
@@ -7,42 +7,35 @@ type Props = {
   onScene: (scene: MockScene) => void
 }
 
+const SCENES: [MockScene, string][] = [
+  ['empty', 'Empty'],
+  ['active', 'Active'],
+  ['handoff', 'Low-confidence Human Handoff'],
+  ['tool', 'Tool/Data Unavailable'],
+]
+
 export function MockupCanvas({ draft, scene, onDraft, onScene }: Props) {
   return (
     <section className="panel">
       <div className="panel-head">
-        <p className="kicker">Stage 2 · Interactive HTML mockups</p>
-        <h2>Click the flow before any slice is built</h2>
+        <p className="kicker">Stage 2 · Clickable HTML mockup review</p>
+        <h2>Sponsors and customer engineers click the flow before any slice is built</h2>
         <p>
-          Draft v1 follows the thin prompt: analytics first, invented chrome, missing states. Draft
-          v2 is the refined queue. Switch drafts, then click Empty, Active, and Radio-down. Buttons
-          inside the mockup change that mockup.
+          Draft v1 follows the thin prompt: analytics first, billing copilot, no evals, no handoff.
+          Draft v2 is queue-first with explicit Approve and Escalate. Switch drafts, then click all
+          four states.
         </p>
       </div>
       <div className="switch-row" role="tablist" aria-label="Mockup draft">
-        <button
-          type="button"
-          className={draft === 'v1' ? 'is-on' : ''}
-          onClick={() => onDraft('v1')}
-        >
+        <button type="button" className={draft === 'v1' ? 'is-on' : ''} onClick={() => onDraft('v1')}>
           Draft v1 · cluttered
         </button>
-        <button
-          type="button"
-          className={draft === 'v2' ? 'is-on' : ''}
-          onClick={() => onDraft('v2')}
-        >
+        <button type="button" className={draft === 'v2' ? 'is-on' : ''} onClick={() => onDraft('v2')}>
           Draft v2 · refined
         </button>
       </div>
       <div className="switch-row" role="tablist" aria-label="Mockup state">
-        {(
-          [
-            ['empty', 'Empty'],
-            ['active', 'Active'],
-            ['edge', 'Radio-down'],
-          ] as const
-        ).map(([id, label]) => (
+        {SCENES.map(([id, label]) => (
           <button
             key={id}
             type="button"
@@ -55,11 +48,11 @@ export function MockupCanvas({ draft, scene, onDraft, onScene }: Props) {
       </div>
       <p className="hint">
         {draft === 'v1'
-          ? 'v1: first tab is Analytics. Empty is undesigned. Radio-down is a 500. Acknowledge does nothing.'
-          : 'v2: queue first. Empty is a quiet board. Radio-down freezes assign and shows the paper path. Acknowledge works for the lead.'}
+          ? 'v1: first tab is Analytics. Empty is undesigned. Handoff and tool-down still auto-reply.'
+          : 'v2: queue first. Empty is a quiet board. Low confidence forces Escalate. Tool-down holds the ticket.'}
       </p>
       <div className="canvas-frame" key={`${draft}-${scene}`}>
-        <TriageMock draft={draft} scene={scene} />
+        <SupportMock draft={draft} scene={scene} />
       </div>
     </section>
   )

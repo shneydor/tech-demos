@@ -1,4 +1,4 @@
-export type SliceId = 'queue' | 'detail' | 'p1' | 'radio'
+export type SliceId = 'harness' | 'core' | 'escalate' | 'eval'
 
 export type SliceStatus = 'locked' | 'ready' | 'building' | 'verified'
 
@@ -12,65 +12,87 @@ export type SliceDef = {
   id: SliceId
   title: string
   outcome: string
+  pr: string
   files: string[]
   checks: SliceCheck[]
+  evalScore: number
 }
+
+export const EVAL_THRESHOLD = 85
 
 export const SLICES: SliceDef[] = [
   {
-    id: 'queue',
-    title: 'Queue shell + empty state',
-    outcome: 'The first screen is the live queue. An empty shift shows the quiet board.',
-    files: ['src/queue/Queue.tsx', 'src/queue/empty.ts', 'src/data/incidents.ts'],
+    id: 'harness',
+    title: 'Starter repo + eval harness',
+    outcome: 'Repo boots. The kickoff eval set can run, even before the agent is good.',
+    pr: 'PR 12 · AI review: harness only',
+    files: ['README.md', 'evals/kickoff.json', 'src/eval/run.ts'],
     checks: [
-      { id: 'first', label: 'Home route renders the queue, not analytics', pass: true },
-      { id: 'empty', label: 'Empty fixture shows “No open incidents. Radio check at :00.”', pass: true },
+      { id: 'boot', label: 'Starter repo builds with a relative base path', pass: true },
+      { id: 'set', label: 'Kickoff eval set loads 40 fictional tickets', pass: true },
       { id: 'label', label: 'Banner still says example data', pass: true },
     ],
+    evalScore: 41,
   },
   {
-    id: 'detail',
-    title: 'Incident detail + acknowledge',
-    outcome: 'Selecting a card opens detail. Only the on-call lead can acknowledge.',
-    files: ['src/queue/Detail.tsx', 'src/queue/ack.ts'],
+    id: 'core',
+    title: 'Core agent flow',
+    outcome: 'Queue-first triage proposes a reply on high-confidence L1 tickets.',
+    pr: 'PR 13 · AI review: core flow',
+    files: ['src/queue/Queue.tsx', 'src/agent/propose.ts'],
     checks: [
-      { id: 'open', label: 'Clicking NL-441 opens Dock 4 detail', pass: true },
-      { id: 'lead', label: 'Acknowledge is lead-only; tech view is comment-only', pass: true },
-      { id: 'dead', label: 'No leftover billing or chat buttons', pass: true },
+      { id: 'queue', label: 'Home route renders the ticket queue, not analytics', pass: true },
+      { id: 'propose', label: 'TW-204 gets a proposed rebook, not a billing action', pass: true },
+      { id: 'users', label: 'Copy addresses dispatch teams, not end consumers', pass: true },
     ],
+    evalScore: 74,
   },
   {
-    id: 'p1',
-    title: 'P1 interrupt',
-    outcome: 'A new P1 pins to the top and blocks the quiet board.',
-    files: ['src/queue/P1Strip.tsx', 'src/queue/priority.ts'],
+    id: 'escalate',
+    title: 'Escalation and edge states',
+    outcome: 'Low confidence escalates. Tool/data unavailable holds the ticket.',
+    pr: 'PR 14 · AI review: handoff states',
+    files: ['src/queue/Handoff.tsx', 'src/queue/ToolDown.tsx'],
     checks: [
-      { id: 'pin', label: 'P1 Dock 4 stays above P2 and P3', pass: true },
-      { id: 'block', label: 'Quiet board cannot show while a P1 is open', pass: true },
-      { id: 'spec', label: 'Matches SPEC.md first-screen and P1 lines', pass: true },
+      { id: 'handoff', label: 'TW-191 shows Escalate, not Approve', pass: true },
+      { id: 'tool', label: 'TW-187 holds when TMS lookup is unavailable', pass: true },
+      { id: 'empty', label: 'Empty queue shows the designed quiet board', pass: true },
     ],
+    evalScore: 83,
   },
   {
-    id: 'radio',
-    title: 'Radio-down fallback',
-    outcome: 'Channel 3 down freezes assignments and shows the paper path.',
-    files: ['src/queue/RadioDown.tsx', 'src/queue/freeze.ts'],
+    id: 'eval',
+    title: 'Full eval run against threshold',
+    outcome: 'Full kickoff set runs. Score must clear the signed 85% threshold.',
+    pr: 'PR 15 · AI review: eval gate',
+    files: ['evals/report.json', 'src/eval/gate.ts'],
     checks: [
-      { id: 'freeze', label: 'Assign is disabled while Crew D is silent', pass: true },
-      { id: 'copy', label: 'Radio-down copy matches the mockup edge state', pass: true },
-      { id: 'hide', label: 'Incident is not hidden until radio returns', pass: true },
+      { id: 'run', label: 'Full set completes with no live model call in this replay', pass: true },
+      { id: 'gate', label: 'Score 91% clears the 85% charter threshold', pass: true },
+      { id: 'handoff', label: 'Handoff and tool-down cases stay in the scored set', pass: true },
     ],
+    evalScore: 91,
   },
 ]
 
 export const SLICE_ORDER: SliceId[] = SLICES.map((slice) => slice.id)
 
+export function sliceById(id: SliceId): SliceDef {
+  const slice = SLICES.find((item) => item.id === id)
+  if (!slice) throw new Error(`unknown slice ${id}`)
+  return slice
+}
+
+export function evalPasses(score: number, threshold = EVAL_THRESHOLD): boolean {
+  return score >= threshold
+}
+
 export function initialSliceStatus(): Record<SliceId, SliceStatus> {
   return {
-    queue: 'ready',
-    detail: 'locked',
-    p1: 'locked',
-    radio: 'locked',
+    harness: 'ready',
+    core: 'locked',
+    escalate: 'locked',
+    eval: 'locked',
   }
 }
 
@@ -119,6 +141,13 @@ export function allVerified(status: Record<SliceId, SliceStatus>): boolean {
   return verifiedCount(status) === SLICE_ORDER.length
 }
 
+export function latestEvalScore(status: Record<SliceId, SliceStatus>): number | null {
+  for (const id of [...SLICE_ORDER].reverse()) {
+    if (status[id] === 'verified') return sliceById(id).evalScore
+  }
+  return null
+}
+
 export type DriftPhase = 'idle' | 'offered' | 'tangled' | 'patched' | 'restarted'
 
 export type DriftState = {
@@ -126,17 +155,21 @@ export type DriftState = {
   score: number
   patches: number
   carried: string[]
+  roadmap: string[]
 }
 
 export const LEARNED_CONSTRAINTS = [
-  'Drop the analytics-first board. Compatibility with a screen that should never have shipped is not a requirement.',
-  'Leave the AI copilot out. It was never in the interview.',
-  'One queue. No dual models, no unused fallback flags.',
-  'Keep queue-first, lead-ack P1, quiet empty, freeze on radio-down.',
+  'Drop the analytics dashboard. Compatibility with a screen that should never have shipped is not a requirement.',
+  'Keep billing automation off the Day 1 demo.',
+  'Keep human-escalate and tool-unavailable states.',
+  'Queue-first, dispatch users, 85% eval threshold.',
 ]
 
+export const ROADMAP_ITEM =
+  'Billing automation — parked on the 12-month Production Roadmap. Owner: Mara Chen, CTO.'
+
 export function initialDrift(): DriftState {
-  return { phase: 'idle', score: 0, patches: 0, carried: [] }
+  return { phase: 'idle', score: 0, patches: 0, carried: [], roadmap: [] }
 }
 
 export function offerDrift(state: DriftState): DriftState {
@@ -169,6 +202,7 @@ export function throwOut(state: DriftState): DriftState {
     score: 8,
     patches: 0,
     carried: LEARNED_CONSTRAINTS,
+    roadmap: [ROADMAP_ITEM],
   }
 }
 
