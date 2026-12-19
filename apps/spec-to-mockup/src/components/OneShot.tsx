@@ -1,0 +1,89 @@
+import { EXAMPLE_LABEL } from '../data/incidents.ts'
+import { TriageMock } from './TriageMock.tsx'
+
+const FAILURES = [
+  {
+    title: 'Wrong first screen',
+    body: 'The prompt said “dashboard”, so the model opened on a vanity analytics wall. The live queue is a leftover tab.',
+  },
+  {
+    title: 'Invented work',
+    body: 'Billing, team chat, a shift score, and an AI copilot appeared. None of that was asked. High-entropy tasks punish a short prompt.',
+  },
+  {
+    title: 'Missing states',
+    body: 'Empty queue is a blank list. Radio-down is a generic 500. Acknowledge is a dead button.',
+  },
+  {
+    title: 'One tangled module',
+    body: 'src/App.tsx is 2,418 lines. Eleven compatibility flags keep the analytics board “just in case”.',
+  },
+]
+
+type Props = {
+  prompt: string
+  generating: boolean
+  generated: boolean
+  onPrompt: (value: string) => void
+  onGenerate: () => void
+}
+
+export function OneShot({ prompt, generating, generated, onPrompt, onGenerate }: Props) {
+  return (
+    <section className="panel oneshot">
+      <div className="panel-head">
+        <p className="kicker">One-shot from prompt</p>
+        <h2>A short prompt, then a finished-looking board</h2>
+        <p>
+          This is the path Thariq says he usually regrets. The model can emit a dashboard. It still
+          guesses the product.
+        </p>
+      </div>
+      <label className="prompt-field">
+        Prompt
+        <textarea
+          value={prompt}
+          onChange={(event) => onPrompt(event.target.value)}
+          rows={3}
+        />
+      </label>
+      <div className="row">
+        <button type="button" className="primary" onClick={onGenerate} disabled={generating || !prompt.trim()}>
+          {generating ? 'Generating the whole app…' : generated ? 'Generate again' : 'Generate in one shot'}
+        </button>
+        <span className="hint">Scripted replay. No model is called.</span>
+      </div>
+      {generating ? (
+        <div className="beat" role="status">
+          <div className="bar">
+            <i />
+          </div>
+          Writing layout, data, copilot, billing, and a 2,400-line App.tsx in one pass.
+        </div>
+      ) : null}
+      {generated && !generating ? (
+        <>
+          <div className="fail-grid">
+            {FAILURES.map((item) => (
+              <article key={item.title}>
+                <h3>{item.title}</h3>
+                <p>{item.body}</p>
+              </article>
+            ))}
+          </div>
+          <div className="arch">
+            <p className="kicker">Architecture after one shot</p>
+            <pre>{`src/App.tsx                 2418 lines
+src/legacy/AnalyticsBoard.tsx  kept "for compatibility"
+src/flags.ts                 USE_OLD_QUEUE, COPILOT_FALLBACK, HIDE_EMPTY
+src/copilot/                 unused after the first correction`}</pre>
+          </div>
+          <p className="mock-example">{EXAMPLE_LABEL}</p>
+          <div className="canvas-frame">
+            <TriageMock draft="v1" scene="active" />
+          </div>
+        </>
+      ) : null}
+    </section>
+  )
+}
