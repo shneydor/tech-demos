@@ -1,0 +1,713 @@
+{
+  "credit": "Vincentwei1021",
+  "license": "MIT",
+  "repo": "https://github.com/Vincentwei1021/mg-styles-15",
+  "showcase": "https://vincentwei1021.github.io/mg-styles-15/",
+  "films": [
+    {
+      "number": "01",
+      "id": "05-cel-boil",
+      "style": "Frame-by-Frame / Line Boil",
+      "title": "HAND MADE",
+      "engine": "Canvas",
+      "mode": "live",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 10,
+      "query": "",
+      "swatch": "#f3ecdf",
+      "ink": "#1a1612",
+      "blurb": "Cel drawings with a boiling line, redrawn by code on every frame.",
+      "prompt": "prompts/05-cel-boil.md",
+      "entry": "demos/05-cel-boil/index.html",
+      "sources": [
+        {
+          "path": "demos/05-cel-boil/index.html",
+          "bytes": 1450
+        },
+        {
+          "path": "demos/05-cel-boil/js/engine.js",
+          "bytes": 13778
+        },
+        {
+          "path": "demos/05-cel-boil/js/scene.js",
+          "bytes": 117442
+        },
+        {
+          "path": "demos/05-cel-boil/audio.py",
+          "bytes": 24290
+        },
+        {
+          "path": "demos/05-cel-boil/tools/gen_dust.py",
+          "bytes": 707
+        },
+        {
+          "path": "demos/05-cel-boil/tools/gen_paper.py",
+          "bytes": 2360
+        },
+        {
+          "path": "demos/05-cel-boil/tools/hitmax.py",
+          "bytes": 4168
+        },
+        {
+          "path": "demos/05-cel-boil/cues.json",
+          "bytes": 2188
+        }
+      ]
+    },
+    {
+      "number": "02",
+      "id": "03-isometric",
+      "style": "Isometric 2.5D",
+      "title": "ISOPOLIS — Let the City Grow",
+      "engine": "Three.js",
+      "mode": "live",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 10,
+      "query": "spp=1",
+      "swatch": "#dad3f7",
+      "ink": "#241e4a",
+      "blurb": "An isometric city that builds itself. Playback uses 1 sample per frame; the source defaults to 16.",
+      "prompt": "prompts/03-isometric.md",
+      "entry": "demos/03-isometric/index.html",
+      "sources": [
+        {
+          "path": "demos/03-isometric/index.html",
+          "bytes": 1026
+        },
+        {
+          "path": "demos/03-isometric/js/anim.js",
+          "bytes": 3953
+        },
+        {
+          "path": "demos/03-isometric/js/main.js",
+          "bytes": 13590
+        },
+        {
+          "path": "demos/03-isometric/js/night5.js",
+          "bytes": 11868
+        },
+        {
+          "path": "demos/03-isometric/js/render.js",
+          "bytes": 9205
+        },
+        {
+          "path": "demos/03-isometric/js/title.js",
+          "bytes": 8537
+        },
+        {
+          "path": "demos/03-isometric/js/title5.js",
+          "bytes": 16533
+        },
+        {
+          "path": "demos/03-isometric/js/ui.js",
+          "bytes": 9547
+        },
+        {
+          "path": "demos/03-isometric/js/world.js",
+          "bytes": 80534
+        },
+        {
+          "path": "demos/03-isometric/audio.py",
+          "bytes": 14263
+        },
+        {
+          "path": "demos/03-isometric/cues.json",
+          "bytes": 1240
+        }
+      ]
+    },
+    {
+      "number": "03",
+      "id": "01-flat-vector",
+      "style": "Flat Vector",
+      "title": "popwise — One Dot",
+      "engine": "SVG",
+      "mode": "live",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 10,
+      "query": "",
+      "swatch": "#2b2bff",
+      "ink": "#fff6e9",
+      "blurb": "One continuous flat shot: a dot becomes a city, a desk, and a logo.",
+      "prompt": "prompts/01-flat-vector.md",
+      "entry": "demos/01-flat-vector/index.html",
+      "sources": [
+        {
+          "path": "demos/01-flat-vector/index.html",
+          "bytes": 76749
+        },
+        {
+          "path": "demos/01-flat-vector/audio.py",
+          "bytes": 7610
+        },
+        {
+          "path": "demos/01-flat-vector/cues.json",
+          "bytes": 906
+        }
+      ]
+    },
+    {
+      "number": "04",
+      "id": "02-line-art",
+      "style": "Line Art",
+      "title": "ATELIER LINEA — One Line",
+      "engine": "Canvas",
+      "mode": "live",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 10,
+      "query": "",
+      "swatch": "#0b1320",
+      "ink": "#f0d7a0",
+      "blurb": "A single line draws the whole film.",
+      "prompt": "prompts/02-line-art.md",
+      "entry": "demos/02-line-art/index.html",
+      "sources": [
+        {
+          "path": "demos/02-line-art/index.html",
+          "bytes": 576
+        },
+        {
+          "path": "demos/02-line-art/film.js",
+          "bytes": 46997
+        },
+        {
+          "path": "demos/02-line-art/audio.py",
+          "bytes": 9978
+        },
+        {
+          "path": "demos/02-line-art/tools/retime.py",
+          "bytes": 4430
+        },
+        {
+          "path": "demos/02-line-art/cues.json",
+          "bytes": 3214
+        },
+        {
+          "path": "demos/02-line-art/out/timing.json",
+          "bytes": 8840
+        },
+        {
+          "path": "demos/02-line-art/tools/dump_timing.mjs",
+          "bytes": 2196
+        }
+      ]
+    },
+    {
+      "number": "05",
+      "id": "04-3d-render",
+      "style": "3D Render",
+      "title": "soft. — Soft Landing",
+      "engine": "Blender",
+      "mode": "prerender",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "duration": 10,
+      "query": "",
+      "swatch": "#efe2ea",
+      "ink": "#4a2e4e",
+      "blurb": "Blender renders the picture. This player uses the published film, with the type and grain already in the file.",
+      "prompt": "prompts/04-3d-render.md",
+      "entry": "demos/04-3d-render/index.html",
+      "video": "videos/04-3d-render.mp4",
+      "sources": [
+        {
+          "path": "demos/04-3d-render/index.html",
+          "bytes": 15484
+        },
+        {
+          "path": "demos/04-3d-render/audio.py",
+          "bytes": 10817
+        },
+        {
+          "path": "demos/04-3d-render/blender/common.py",
+          "bytes": 2378
+        },
+        {
+          "path": "demos/04-3d-render/blender/make_letters.py",
+          "bytes": 6310
+        },
+        {
+          "path": "demos/04-3d-render/blender/render.py",
+          "bytes": 2997
+        },
+        {
+          "path": "demos/04-3d-render/blender/scene.py",
+          "bytes": 34690
+        },
+        {
+          "path": "demos/04-3d-render/blender/sim.py",
+          "bytes": 28728
+        },
+        {
+          "path": "demos/04-3d-render/README.md",
+          "bytes": 899
+        },
+        {
+          "path": "demos/04-3d-render/assets/mesh/glyphs.json",
+          "bytes": 1187
+        },
+        {
+          "path": "demos/04-3d-render/cues.json",
+          "bytes": 1125
+        },
+        {
+          "path": "demos/04-3d-render/out/events.json",
+          "bytes": 419481
+        }
+      ]
+    },
+    {
+      "number": "06",
+      "id": "08-morph",
+      "style": "Shape Morph",
+      "title": "morphe. — One Shape, Every Story",
+      "engine": "Canvas",
+      "mode": "live",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 10,
+      "query": "",
+      "swatch": "#f6f1e7",
+      "ink": "#1b1b1b",
+      "blurb": "One shape turns into every story in the film.",
+      "prompt": "prompts/08-morph.md",
+      "entry": "demos/08-morph/index.html",
+      "sources": [
+        {
+          "path": "demos/08-morph/index.html",
+          "bytes": 81292
+        },
+        {
+          "path": "demos/08-morph/audio.py",
+          "bytes": 8665
+        },
+        {
+          "path": "demos/08-morph/tools/glyphs.py",
+          "bytes": 2387
+        },
+        {
+          "path": "demos/08-morph/cues.json",
+          "bytes": 1541
+        },
+        {
+          "path": "demos/08-morph/glyphs.json",
+          "bytes": 24462
+        }
+      ]
+    },
+    {
+      "number": "07",
+      "id": "19-paperclip",
+      "style": "Sticker Explainer",
+      "title": "How Many Elements Hide in a Phone?",
+      "engine": "SVG",
+      "mode": "live",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 10,
+      "query": "",
+      "swatch": "#fff7f2",
+      "ink": "#1c1917",
+      "blurb": "A sticker-person explainer about the elements inside a phone.",
+      "prompt": "prompts/19-paperclip.md",
+      "entry": "demos/19-paperclip/index.html",
+      "sources": [
+        {
+          "path": "demos/19-paperclip/index.html",
+          "bytes": 69797
+        },
+        {
+          "path": "demos/19-paperclip/audio.py",
+          "bytes": 10067
+        },
+        {
+          "path": "demos/19-paperclip/tools/stickers.py",
+          "bytes": 4468
+        },
+        {
+          "path": "demos/19-paperclip/assets/countries-110m.json",
+          "bytes": 107761
+        },
+        {
+          "path": "demos/19-paperclip/assets/stickers/meta.json",
+          "bytes": 351
+        },
+        {
+          "path": "demos/19-paperclip/cues.json",
+          "bytes": 3076
+        }
+      ]
+    },
+    {
+      "number": "08",
+      "id": "22-hud",
+      "style": "Cyberpunk HUD / FUI",
+      "title": "KESTREL-9 · Target Acquired",
+      "engine": "Three.js",
+      "mode": "live",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 10,
+      "query": "",
+      "swatch": "#070b10",
+      "ink": "#7dffe1",
+      "blurb": "A targeting HUD locks on, drawn in WebGL.",
+      "prompt": "prompts/22-hud.md",
+      "entry": "demos/22-hud/index.html",
+      "sources": [
+        {
+          "path": "demos/22-hud/index.html",
+          "bytes": 9816
+        },
+        {
+          "path": "demos/22-hud/js/holo.js",
+          "bytes": 17026
+        },
+        {
+          "path": "demos/22-hud/js/hud.js",
+          "bytes": 65650
+        },
+        {
+          "path": "demos/22-hud/js/post.js",
+          "bytes": 8773
+        },
+        {
+          "path": "demos/22-hud/js/util.js",
+          "bytes": 3182
+        },
+        {
+          "path": "demos/22-hud/js/v5.js",
+          "bytes": 9217
+        },
+        {
+          "path": "demos/22-hud/audio.py",
+          "bytes": 7573
+        },
+        {
+          "path": "demos/22-hud/assets/land-50m.json",
+          "bytes": 545534
+        },
+        {
+          "path": "demos/22-hud/cues.json",
+          "bytes": 1411
+        }
+      ]
+    },
+    {
+      "number": "09",
+      "id": "06-collage",
+      "style": "Collage / Cut-out",
+      "title": "NOGGIN Quarterly",
+      "engine": "Canvas",
+      "mode": "live",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 10,
+      "query": "",
+      "swatch": "#e7d3b4",
+      "ink": "#1a120c",
+      "blurb": "Cut paper, tape, and halftone, composited on a canvas.",
+      "prompt": "prompts/06-collage.md",
+      "entry": "demos/06-collage/index.html",
+      "sources": [
+        {
+          "path": "demos/06-collage/index.html",
+          "bytes": 66571
+        },
+        {
+          "path": "demos/06-collage/audio.py",
+          "bytes": 10279
+        },
+        {
+          "path": "demos/06-collage/work/prep.py",
+          "bytes": 16663
+        },
+        {
+          "path": "demos/06-collage/work/prep_birds.py",
+          "bytes": 819
+        },
+        {
+          "path": "demos/06-collage/work/prep_hand.py",
+          "bytes": 1788
+        },
+        {
+          "path": "demos/06-collage/assets/gen/layout.json",
+          "bytes": 1621
+        },
+        {
+          "path": "demos/06-collage/cues.json",
+          "bytes": 1310
+        }
+      ]
+    },
+    {
+      "number": "10",
+      "id": "12-aurora-glass",
+      "style": "Aurora & Glassmorphism",
+      "title": "Aurora — Think in Light",
+      "engine": "WebGL",
+      "mode": "live",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 10,
+      "query": "",
+      "swatch": "#140a28",
+      "ink": "#e4d4ff",
+      "blurb": "Glass cards over an aurora, shaded in WebGL.",
+      "prompt": "prompts/12-aurora-glass.md",
+      "entry": "demos/12-aurora-glass/index.html",
+      "sources": [
+        {
+          "path": "demos/12-aurora-glass/index.html",
+          "bytes": 471
+        },
+        {
+          "path": "demos/12-aurora-glass/main.js",
+          "bytes": 64670
+        },
+        {
+          "path": "demos/12-aurora-glass/shaders.js",
+          "bytes": 27353
+        },
+        {
+          "path": "demos/12-aurora-glass/audio.py",
+          "bytes": 10545
+        },
+        {
+          "path": "demos/12-aurora-glass/cues.json",
+          "bytes": 881
+        },
+        {
+          "path": "demos/12-aurora-glass/out/env.json",
+          "bytes": 7901
+        }
+      ]
+    },
+    {
+      "number": "11",
+      "id": "09-bauhaus",
+      "style": "Geometric Bauhaus",
+      "title": "KONSTRUKTION · 20 Beats",
+      "engine": "WebGL",
+      "mode": "live",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 10,
+      "query": "",
+      "swatch": "#f2e434",
+      "ink": "#141414",
+      "blurb": "Twenty beats of geometric type, pressed onto paper in a shader.",
+      "prompt": "prompts/09-bauhaus.md",
+      "entry": "demos/09-bauhaus/index.html",
+      "sources": [
+        {
+          "path": "demos/09-bauhaus/index.html",
+          "bytes": 497
+        },
+        {
+          "path": "demos/09-bauhaus/film.js",
+          "bytes": 44824
+        },
+        {
+          "path": "demos/09-bauhaus/audio.py",
+          "bytes": 9344
+        },
+        {
+          "path": "demos/09-bauhaus/cues.json",
+          "bytes": 3719
+        }
+      ]
+    },
+    {
+      "number": "12",
+      "id": "10-synthwave",
+      "style": "80s Synthwave / VHS",
+      "title": "NEON DRIVE — Midnight 1986",
+      "engine": "Three.js",
+      "mode": "live",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 10,
+      "query": "",
+      "swatch": "#160018",
+      "ink": "#ff4fd8",
+      "blurb": "A neon grid and a chrome sun, out of 1986.",
+      "prompt": "prompts/10-synthwave.md",
+      "entry": "demos/10-synthwave/index.html",
+      "sources": [
+        {
+          "path": "demos/10-synthwave/index.html",
+          "bytes": 82760
+        },
+        {
+          "path": "demos/10-synthwave/audio.py",
+          "bytes": 11743
+        },
+        {
+          "path": "demos/10-synthwave/cues.json",
+          "bytes": 1312
+        }
+      ]
+    },
+    {
+      "number": "13",
+      "id": "20-pixel",
+      "style": "Pixel Art",
+      "title": "PIXEL QUEST",
+      "engine": "Canvas",
+      "mode": "live",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 10,
+      "query": "",
+      "swatch": "#1b1030",
+      "ink": "#b6ff6a",
+      "blurb": "A pixel-art quest drawn on a canvas.",
+      "prompt": "prompts/20-pixel.md",
+      "entry": "demos/20-pixel/index.html",
+      "sources": [
+        {
+          "path": "demos/20-pixel/index.html",
+          "bytes": 892
+        },
+        {
+          "path": "demos/20-pixel/film.js",
+          "bytes": 70978
+        },
+        {
+          "path": "demos/20-pixel/audio.py",
+          "bytes": 11101
+        },
+        {
+          "path": "demos/20-pixel/cues.json",
+          "bytes": 888
+        }
+      ]
+    },
+    {
+      "number": "14",
+      "id": "07-liquid",
+      "style": "Liquid Motion",
+      "title": "drop. — It All Starts with a Drop",
+      "engine": "WebGL",
+      "mode": "live",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 10,
+      "query": "",
+      "swatch": "#071422",
+      "ink": "#9aebff",
+      "blurb": "A drop becomes the picture, as a liquid shader.",
+      "prompt": "prompts/07-liquid.md",
+      "entry": "demos/07-liquid/index.html",
+      "sources": [
+        {
+          "path": "demos/07-liquid/index.html",
+          "bytes": 6416
+        },
+        {
+          "path": "demos/07-liquid/js/engine.js",
+          "bytes": 9770
+        },
+        {
+          "path": "demos/07-liquid/js/links.js",
+          "bytes": 4420
+        },
+        {
+          "path": "demos/07-liquid/js/lookdev.js",
+          "bytes": 2622
+        },
+        {
+          "path": "demos/07-liquid/js/scene.js",
+          "bytes": 56751
+        },
+        {
+          "path": "demos/07-liquid/js/shaders.js",
+          "bytes": 31758
+        },
+        {
+          "path": "demos/07-liquid/js/textsdf.js",
+          "bytes": 5558
+        },
+        {
+          "path": "demos/07-liquid/js/type.js",
+          "bytes": 2638
+        },
+        {
+          "path": "demos/07-liquid/audio.py",
+          "bytes": 11884
+        },
+        {
+          "path": "demos/07-liquid/cues.json",
+          "bytes": 1702
+        },
+        {
+          "path": "demos/07-liquid/out/cues_derived.json",
+          "bytes": 5548
+        }
+      ]
+    },
+    {
+      "number": "15",
+      "id": "18-hanazi",
+      "style": "Variety Captions",
+      "title": "Miaowu Diary EP.07",
+      "engine": "DOM",
+      "mode": "live",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration": 10,
+      "query": "",
+      "swatch": "#ff4d8d",
+      "ink": "#fff7fb",
+      "blurb": "Vertical variety-show captions over a pet vlog. 9:16.",
+      "prompt": "prompts/18-hanazi.md",
+      "entry": "demos/18-hanazi/index.html",
+      "sources": [
+        {
+          "path": "demos/18-hanazi/index.html",
+          "bytes": 51500
+        },
+        {
+          "path": "demos/18-hanazi/assets/prep.py",
+          "bytes": 8811
+        },
+        {
+          "path": "demos/18-hanazi/assets/prep_r2.py",
+          "bytes": 8193
+        },
+        {
+          "path": "demos/18-hanazi/assets/prep_r2b.py",
+          "bytes": 4162
+        },
+        {
+          "path": "demos/18-hanazi/audio.py",
+          "bytes": 12031
+        },
+        {
+          "path": "demos/18-hanazi/cues.json",
+          "bytes": 1116
+        }
+      ]
+    }
+  ]
+}
