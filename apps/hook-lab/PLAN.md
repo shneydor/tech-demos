@@ -39,7 +39,7 @@ There is no model. A small parser reads the draft and detail for a topic, an act
 - Nothing invented: a placeholder with no matching fact stays visible as `[placeholder]`. The template's own example values are placeholders too, never results.
 - A negated draft ("we never tried X") gives a topic but no action, so no hook can claim the opposite.
 - A real detail that no placeholder used is added, in the writer's words, as a closing sentence when the hook ends in a full stop or a question mark.
-- Ranking: with the guard on, high fit comes before medium and low is hidden. Within a fit level, more filled blanks wins, then audience preference. One hook per style until the chosen styles run out.
+- Ranking: with the guard on, high fit comes before medium and low is hidden, along with any template whose own wording trips the guard (#188, #449). With the guard off, at least one low-fit hook is shown for contrast unless a style filter rules it out. Within a fit level, more filled blanks wins, then audience preference. One hook per style until the chosen styles run out.
 - The hook's own wording can still make a claim ("One conversation changed..."). The catalog's fit note is shown with each result so the writer can check that it is true for them.
 
 ### "Why it works"
