@@ -13,12 +13,15 @@ export const $ = <T extends HTMLElement = HTMLElement>(id: string): T => {
 
 const number = (n: number) => Math.round(n).toLocaleString("en-US");
 const CALLOUT_SECONDS = { trick: 1.1, bank: 1.7, bail: 1.6, gold: 1.3 };
+/** Shortest time a callout stays up when another one is waiting. */
+const CALLOUT_MIN = 0.4;
 const SHOWN_LINKS = 5;
 
 export class Hud {
   private text = new Map<string, string>();
   private callout = $("callout");
   private calloutLeft = 0;
+  private calloutAge = 0;
   private queue: Callout[] = [];
   private shownScore = 0;
 
@@ -93,8 +96,9 @@ export class Hud {
 
     this.queue.push(...session.callouts.splice(0));
     this.calloutLeft -= dt;
+    this.calloutAge += dt;
     const next = this.queue[0];
-    if (next && (this.calloutLeft <= 0 || next.tone !== "trick" || this.queue.length > 1)) {
+    if (next && (this.calloutLeft <= 0 || this.calloutAge > CALLOUT_MIN || next.tone === "bail")) {
       this.queue.shift();
       this.show(next);
     } else if (this.calloutLeft <= 0) this.callout.classList.remove("on");
@@ -109,6 +113,7 @@ export class Hud {
     void this.callout.offsetWidth;
     this.callout.classList.add("on");
     this.calloutLeft = CALLOUT_SECONDS[c.tone];
+    this.calloutAge = 0;
   }
 
   private set(id: string, value: string): void {

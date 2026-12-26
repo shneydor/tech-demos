@@ -62,7 +62,7 @@ apps/skate-park/
   src/game/physics.ts  skater simulation, no rendering
   src/game/session.ts  score, best, timer, modes
   src/game/*.test.ts
-  src/render/          world, sky, skater, effects, camera
+  src/render/          asset loading, world, sky, rider rig and poses, effects, camera
   src/audio.ts  src/input.ts  src/hud.ts
 ```
 
