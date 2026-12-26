@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#10242c" />
+    <meta
+      name="description"
+      content="A playable 3D skateboarding game. Ollie, flip, and grind around a sunset plaza and chase a two-minute high score."
+    />
+    <title>Golden Hour Skate Park</title>
+  </head>
+  <body data-screen="loading">
+    <canvas id="stage" aria-label="Skate park"></canvas>
+
+    <main id="title" class="screen">
+      <div class="intro">
+        <h1>Golden<br />Hour</h1>
+        <p class="lede">The park is empty and the light is good. Link tricks into a combo, then land it before the timer runs out.</p>
+        <fieldset class="modes">
+          <legend>Mode</legend>
+          <label><input type="radio" name="mode" value="run" checked /><span><b>Score run</b><small>2 minutes</small></span></label>
+          <label><input type="radio" name="mode" value="free" /><span><b>Free skate</b><small>No clock</small></span></label>
+        </fieldset>
+        <button id="start" class="primary" type="button" disabled>
+          <span id="start-label">Loading park</span><i id="load-bar"></i>
+        </button>
+        <p id="load-error" role="alert" hidden></p>
+        <dl class="keys brief">
+          <div><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Skate</dd></div>
+          <div><dt><kbd class="wide">Space</kbd></dt><dd>Hold, release to ollie</dd></div>
+          <div><dt><kbd>J</kbd><kbd>K</kbd><kbd>L</kbd></dt><dd>Flip tricks</dd></div>
+        </dl>
+      </div>
+      <aside class="card" aria-label="Deck artwork">
+        <img id="deck-art" alt="Skateboard deck art with palm trees and a striped sun" width="268" height="1024" />
+        <div class="card-side">
+          <canvas id="deck-spin" width="360" height="300" aria-hidden="true"></canvas>
+          <h2>Golden Decks</h2>
+          <p>Six are floating around the park. Each adds 500 to your combo, and the full set adds 5,000.</p>
+        </div>
+      </aside>
+    </main>
+
+    <div id="hud" aria-live="off">
+      <div class="corner score">
+        <span class="label">Score</span><strong id="score">0</strong>
+        <span class="best">Best <b id="best">0</b></span>
+      </div>
+      <div class="clock"><strong id="timer">2:00</strong><span id="decks" class="decks" aria-label="Golden Decks found"></span></div>
+      <div class="callout" id="callout" role="status"><strong></strong><span></span></div>
+      <div class="combo" id="combo">
+        <div class="total"><b id="combo-points">0</b><i>x</i><b id="combo-mult">1</b></div>
+        <p id="combo-links"></p>
+        <div class="fuse"><i id="fuse"></i></div>
+      </div>
+      <div class="balance" id="balance"><i></i></div>
+      <div class="speed"><strong id="speed">0</strong><span>km/h</span><div><i id="speed-bar"></i></div></div>
+    </div>
+
+    <nav id="tools" aria-label="Game settings">
+      <button id="help-button" type="button" aria-expanded="false" aria-controls="help">Controls</button>
+      <button id="sound-button" type="button" aria-pressed="true">Sound on</button>
+      <button id="beat-button" type="button" aria-pressed="true">Beat on</button>
+      <button id="pause-button" type="button">Pause</button>
+    </nav>
+
+    <section id="help" class="sheet" aria-label="Controls" hidden>
+      <dl class="keys">
+        <div><dt><kbd>W</kbd><kbd>S</kbd></dt><dd>Push, brake</dd></div>
+        <div><dt><kbd>A</kbd><kbd>D</kbd></dt><dd>Carve, or spin in the air</dd></div>
+        <div><dt><kbd>S</kbd><kbd>A</kbd></dt><dd>Brake and turn to powerslide</dd></div>
+        <div><dt><kbd class="wide">Space</kbd></dt><dd>Hold, release to ollie</dd></div>
+        <div><dt><kbd>J</kbd><kbd>Z</kbd></dt><dd>Kickflip</dd></div>
+        <div><dt><kbd>K</kbd><kbd>X</kbd></dt><dd>Heelflip</dd></div>
+        <div><dt><kbd>L</kbd><kbd>C</kbd></dt><dd>360 shuvit</dd></div>
+        <div><dt><kbd class="wide">Shift</kbd></dt><dd>Manual on the ground, steady on a rail, melon grab in the air</dd></div>
+        <div><dt><kbd>R</kbd></dt><dd>Back to the start</dd></div>
+        <div><dt><kbd>P</kbd></dt><dd>Pause</dd></div>
+        <div><dt><kbd>M</kbd><kbd>B</kbd></dt><dd>Sound, beat</dd></div>
+        <div><dt><kbd>H</kbd></dt><dd>This list</dd></div>
+      </dl>
+      <p>Arrow keys work too. Fall onto a rail and the board locks on by itself.</p>
+    </section>
+
+    <div id="touch" aria-label="Touch controls">
+      <div class="pad">
+        <button type="button" data-hold="push" aria-label="Push">Push</button>
+        <button type="button" data-hold="left" aria-label="Turn left">◀</button>
+        <button type="button" data-hold="right" aria-label="Turn right">▶</button>
+        <button type="button" data-hold="brake" aria-label="Brake">Brake</button>
+      </div>
+      <div class="actions">
+        <button type="button" data-trick="kickflip">Kick</button>
+        <button type="button" data-trick="heelflip">Heel</button>
+        <button type="button" data-trick="shuvit">360</button>
+        <button type="button" data-hold="grind">Grind</button>
+        <button type="button" data-hold="ollie" class="big">Ollie</button>
+      </div>
+    </div>
+
+    <section id="paused" class="screen modal" aria-labelledby="paused-title">
+      <div class="panel">
+        <h2 id="paused-title">Paused</h2>
+        <button id="resume" class="primary" type="button">Keep skating</button>
+        <div class="row">
+          <button id="restart" type="button">Restart</button>
+          <button id="quit" type="button">Main menu</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="over" class="screen modal" aria-labelledby="over-title">
+      <div class="panel">
+        <h2 id="over-title">Time</h2>
+        <p class="final"><strong id="final-score">0</strong><span id="final-note"></span></p>
+        <dl class="stats">
+          <div><dt>Best combo</dt><dd id="stat-combo">0</dd></div>
+          <div><dt>Combos banked</dt><dd id="stat-banks">0</dd></div>
+          <div><dt>Golden Decks</dt><dd id="stat-decks">0</dd></div>
+          <div><dt>Bails</dt><dd id="stat-bails">0</dd></div>
+        </dl>
+        <button id="again" class="primary" type="button">Skate again</button>
+        <div class="row"><button id="menu" type="button">Main menu</button></div>
+      </div>
+    </section>
+
+    <a id="credit" href="https://x.com/higgsfield_ai/status/2136478641848463818" target="_blank" rel="noreferrer"
+      >3D models &amp; textures by Higgsfield MCP</a
+    >
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

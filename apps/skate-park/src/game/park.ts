@@ -78,7 +78,7 @@ export const BOOMBOX = { x: -15.6, y: 0.5, z: -9.5, width: 1.7, yaw: 2.4 };
 
 export const RAILS: Rail[] = [
   { id: "flat-rail", name: "Flat Rail", style: "round", a: { x: -9.5, y: 0.55, z: -7 }, b: { x: -9.5, y: 0.55, z: 7 } },
-  { id: "down-rail", name: "Down Rail", style: "round", a: { x: 9, y: 1.95, z: -4.4 }, b: { x: 9, y: 0.5, z: 1.2 } },
+  { id: "down-rail", name: "Down Rail", style: "round", a: { x: 9, y: 1.92, z: -5 }, b: { x: 9, y: 0.5, z: 4.2 } },
   { id: "hubba-flat", name: "Hubba", style: "ledge", a: { x: 1.95, y: 1.65, z: -3 }, b: { x: 1.95, y: 1.65, z: 3 } },
   { id: "hubba-slope", name: "Hubba", style: "ledge", a: { x: 1.95, y: 1.65, z: 3 }, b: { x: 1.95, y: 0.45, z: 7 } },
   { id: "ledge-west", name: "Ledge", style: "ledge", a: { x: -14.65, y: 0.5, z: -13 }, b: { x: -14.65, y: 0.5, z: -1 } },
@@ -87,11 +87,11 @@ export const RAILS: Rail[] = [
 
 /** Golden Deck positions. Each one sits on the line a jump or grind naturally takes. */
 export const DECKS: Vec3[] = [
-  { x: -4.5, y: 2.75, z: -11.2 },
-  { x: 4.5, y: 2.75, z: 11.2 },
+  { x: -4.5, y: 3.3, z: -11.2 },
+  { x: 4.5, y: 3.3, z: 11.2 },
   { x: -0.4, y: 2.9, z: 0 },
   { x: -9.5, y: 2, z: 1 },
-  { x: 9, y: 2.75, z: -1.4 },
+  { x: 9, y: 2.6, z: -0.6 },
   { x: -4.5, y: 4.3, z: 29.2 },
 ];
 

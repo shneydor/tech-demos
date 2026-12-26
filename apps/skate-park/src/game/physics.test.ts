@@ -99,6 +99,14 @@ describe("air", () => {
     expect(events.some((e) => e.type === "collect" && e.index === 0)).toBe(true);
   });
 
+  test("popping off the lip still reaches it", () => {
+    const s = make({ x: SPAWN.x, z: -17.5, speed: 9 });
+    run(s, 1, { push: true }, () => s.pos.z > -14.3);
+    s.ollie(0.4);
+    const events = run(s, 1);
+    expect(events.some((e) => e.type === "collect" && e.index === 0)).toBe(true);
+  });
+
   test("a quarter pipe sends him back into the park facing inwards", () => {
     const s = make({ x: 0, z: 18, speed: 10 });
     const events = run(s, 4, { push: true }, () => s.mode === "ground" && s.airTime > 0.4);
@@ -196,6 +204,14 @@ describe("grinding", () => {
     expect(s.grind?.speed ?? 0).toBeGreaterThan(entry);
   });
 
+  test("a tap or a medium ollie from the platform both reach the down rail", () => {
+    for (const charge of [0, 0.25, 0.5]) {
+      const s = make({ x: 9, z: -6.5, speed: 9 });
+      s.ollie(charge);
+      expect(run(s, 1.2)).toContainEqual({ type: "grindStart", rail: "down-rail" });
+    }
+  });
+
   test("the hubba grind carries from the flat part onto the slope", () => {
     const s = make({ x: 1.4, z: -2.8, speed: 8 });
     s.ollie(0.3);
@@ -220,4 +236,36 @@ test("collecting all six decks reports the set and brings them back", () => {
   expect(collected.map((e) => e.all)).toEqual([false, false, false, false, false, true]);
   run(s, 4.5);
   expect(s.collected.some(Boolean)).toBe(false);
+});
+
+test("ten minutes of mashed keys never break the simulation", () => {
+  let seed = 7;
+  const random = () => {
+    seed = (seed * 16807) % 2147483647;
+    return seed / 2147483647;
+  };
+  const s = new Skater(random);
+  let input: Controls = { ...IDLE };
+  const flips = ["kickflip", "heelflip", "shuvit"] as const;
+  const seen = new Set<string>();
+  let worst = 0;
+  for (let i = 0; i < 600 / STEP; i++) {
+    if (i % 30 === 0)
+      input = {
+        push: random() < 0.75,
+        brake: random() < 0.1,
+        steer: Math.floor(random() * 3) - 1,
+        ollie: random() < 0.4,
+        grind: random() < 0.3,
+      };
+    if (random() < 0.004) s.trick(flips[Math.floor(random() * 3)]);
+    s.step(input);
+    for (const e of s.events.splice(0)) seen.add(e.type);
+    const { x, y, z } = s.pos;
+    if (![x, y, z, s.heading, s.speed].every(Number.isFinite)) throw new Error(`Broke at step ${i}`);
+    if (Math.abs(x) > HALF_X || Math.abs(z) > HALF_Z || y > 14) throw new Error(`Escaped at step ${i}`);
+    if (s.mode === "ground") worst = Math.max(worst, Math.abs(y - sampleGround(x, z).h));
+  }
+  expect(worst).toBeLessThan(0.01);
+  for (const type of ["launch", "land", "grindStart", "grindEnd", "collect", "bail", "recover", "bonk"]) expect(seen).toContain(type);
 });
