@@ -57,6 +57,7 @@ apps/hook-lab-video/
   scripts/compose.sh
   src/data/hook-lab-video.json   supplied data, verbatim
   src/lib/data.ts                types, validation, loading
+  src/lib/media.ts               file URLs, video lengths, held-frame start
   src/lib/ranking.ts             ranking per metric and region
   src/lib/sparkline.ts           time, frame and x mapping
   src/components/*.tsx

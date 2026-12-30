@@ -1,0 +1,277 @@
+{
+ "post_idea": "Not every step in an AI agent needs to generate something. A lot of them just need to decide. A post about building AI agents where some steps produce content and others only choose what happens next, and why that difference matters when you design an agent.",
+ "hooks": [
+  {
+   "id": "a",
+   "text": "Have you ever noticed how many agent steps only need to decide?",
+   "style": "Questions That Start Debates",
+   "template_number": 326,
+   "template": "Have you ever noticed [observation]?",
+   "visual": "An engineer at a desk watching a glass wall of glowing workflow nodes, some pulsing as decisions.",
+   "video_model": "magi_2 (MAGI-2), 5 s, 1080x1920, 9:16, no native audio",
+   "clip_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3O0hs43lZook7pHizeFPzKsOxMH/hf_20261230_191101_10c019d5-dee5-42a0-8b60-a7889b098258.mp4",
+   "voiceover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3O0hs43lZook7pHizeFPzKsOxMH/hf_20261230_191107_9f0c3ba4-23a5-4b4e-90f8-c51a8cd0ffcc.wav",
+   "voiceover_note": "Synthetic voice, not Nir's voice.",
+   "virality_predictor": {
+    "scores": {
+     "overall_score": 44,
+     "brain_engagement": 37,
+     "hook_score": 31,
+     "viral_potential": 43,
+     "sustain": 89,
+     "peak_second": 2,
+     "peak_frame_index": 2,
+     "peak_score": 0.407021
+    },
+    "global_scores_by_frame": [
+     0.39527,
+     0.376432,
+     0.407021,
+     0.349118,
+     0.350709,
+     0.346328,
+     0.367062
+    ],
+    "captions_by_frame": [
+     "t=0s",
+     "t=1s — Have you",
+     "t=2s — you ever noticed how",
+     "t=3s — how many agent",
+     "t=4s — steps only",
+     "t=5s — only need to decide?",
+     "t=6s — decide?"
+    ],
+    "regions": [
+     {
+      "title": "Visual Cortex",
+      "mean_score": 0.40832,
+      "peak_second": 0,
+      "lower_better": false
+     },
+     {
+      "title": "Auditory / Temporal",
+      "mean_score": 0.447459,
+      "peak_second": 2,
+      "lower_better": false
+     },
+     {
+      "title": "Language Network",
+      "mean_score": 0.40629,
+      "peak_second": 2,
+      "lower_better": false
+     },
+     {
+      "title": "Frontoparietal / Attention",
+      "mean_score": 0.356877,
+      "peak_second": 6,
+      "lower_better": false
+     },
+     {
+      "title": "Default Mode",
+      "mean_score": 0.69669,
+      "peak_second": 3,
+      "lower_better": true
+     }
+    ],
+    "disclaimer": "Predictive proxy metrics, not guaranteed performance or clinical measures."
+   }
+  },
+  {
+   "id": "b",
+   "text": "Everyone's obsessing over agents that generate. I think deciding matters more.",
+   "style": "Contrarian & Unpopular Takes",
+   "template_number": 92,
+   "template": "Everyone's obsessing over [popular thing]. I think [other thing] matters more.",
+   "visual": "A towering pile of generated pages spilling over a desk, ending on a single amber beacon light.",
+   "video_model": "magi_2 (MAGI-2), 5 s, 1080x1920, 9:16, no native audio",
+   "clip_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3O0hs43lZook7pHizeFPzKsOxMH/hf_20261230_191101_91fa5680-6ac9-4d6f-8443-377e6b50e252.mp4",
+   "voiceover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3O0hs43lZook7pHizeFPzKsOxMH/hf_20261230_191134_9ef585ba-2483-41aa-97b6-6f2674ae7d44.wav",
+   "voiceover_note": "Synthetic voice, not Nir's voice.",
+   "virality_predictor": {
+    "scores": {
+     "overall_score": 43,
+     "brain_engagement": 34,
+     "hook_score": 30,
+     "viral_potential": 42,
+     "sustain": 90,
+     "peak_second": 0,
+     "peak_frame_index": 0,
+     "peak_score": 0.37969
+    },
+    "global_scores_by_frame": [
+     0.37969,
+     0.36652,
+     0.351167,
+     0.331457,
+     0.330735,
+     0.309759,
+     0.333141
+    ],
+    "captions_by_frame": [
+     "t=0s — Everyone's",
+     "t=1s — obsessing over",
+     "t=2s — agents that generate.",
+     "t=3s — generate.",
+     "t=4s — I think deciding",
+     "t=5s — deciding matters",
+     "t=6s — matters more."
+    ],
+    "regions": [
+     {
+      "title": "Visual Cortex",
+      "mean_score": 0.460494,
+      "peak_second": 1,
+      "lower_better": false
+     },
+     {
+      "title": "Auditory / Temporal",
+      "mean_score": 0.321167,
+      "peak_second": 0,
+      "lower_better": false
+     },
+     {
+      "title": "Language Network",
+      "mean_score": 0.31285,
+      "peak_second": 0,
+      "lower_better": false
+     },
+     {
+      "title": "Frontoparietal / Attention",
+      "mean_score": 0.339063,
+      "peak_second": 0,
+      "lower_better": false
+     },
+     {
+      "title": "Default Mode",
+      "mean_score": 0.705674,
+      "peak_second": 3,
+      "lower_better": true
+     }
+    ],
+    "disclaimer": "Predictive proxy metrics, not guaranteed performance or clinical measures."
+   }
+  },
+  {
+   "id": "c",
+   "text": "Generating an answer and deciding the next step aren't the same thing.",
+   "style": "Comparisons & Before/After",
+   "template_number": 300,
+   "template": "[Doing X] and [doing Y] aren't always the same thing.",
+   "visual": "Split screen: a printer feeding out generated pages on the left, a hand pointing at one glowing branch of a fork on the right.",
+   "video_model": "magi_2 (MAGI-2), 5 s, 1080x1920, 9:16, no native audio",
+   "clip_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3O0hs43lZook7pHizeFPzKsOxMH/hf_20261230_191101_7865dccf-35a2-42a6-ada8-bde5c8e4f294.mp4",
+   "voiceover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3O0hs43lZook7pHizeFPzKsOxMH/hf_20261230_191202_f90445e0-af6f-49a2-911f-dc88f897b4e0.wav",
+   "voiceover_note": "Synthetic voice, not Nir's voice.",
+   "virality_predictor": {
+    "scores": {
+     "overall_score": 50,
+     "brain_engagement": 41,
+     "hook_score": 34,
+     "viral_potential": 51,
+     "sustain": 100,
+     "peak_second": 5,
+     "peak_frame_index": 5,
+     "peak_score": 0.484461
+    },
+    "global_scores_by_frame": [
+     0.403222,
+     0.430779,
+     0.375567,
+     0.375164,
+     0.403575,
+     0.484461
+    ],
+    "captions_by_frame": [
+     "t=0s — Generating",
+     "t=1s — Generating an answer",
+     "t=2s — and deciding the next",
+     "t=3s — next step aren't",
+     "t=4s — aren't the same thing.",
+     "t=5s"
+    ],
+    "regions": [
+     {
+      "title": "Visual Cortex",
+      "mean_score": 0.462948,
+      "peak_second": 0,
+      "lower_better": false
+     },
+     {
+      "title": "Auditory / Temporal",
+      "mean_score": 0.453874,
+      "peak_second": 5,
+      "lower_better": false
+     },
+     {
+      "title": "Language Network",
+      "mean_score": 0.421132,
+      "peak_second": 1,
+      "lower_better": false
+     },
+     {
+      "title": "Frontoparietal / Attention",
+      "mean_score": 0.430117,
+      "peak_second": 5,
+      "lower_better": false
+     },
+     {
+      "title": "Default Mode",
+      "mean_score": 0.651909,
+      "peak_second": 2,
+      "lower_better": true
+     }
+    ],
+    "disclaimer": "Predictive proxy metrics, not guaranteed performance or clinical measures."
+   }
+  }
+ ],
+ "video_analysis": {
+  "tool": "Higgsfield video_analysis (three clips concatenated a,b,c)",
+  "question": "This video plays three short vertical clips back to back, each opening with a different LinkedIn hook shown as on-screen text and read by a voiceover. Clip 1 (about 0 to 6.5 s) opens with \"Have you ever noticed how many agent steps only need to decide?\". Clip 2 (about 6.5 to 13.1 s) opens with \"Everyone's obsessing over agents that generate. I think deciding matters more.\". Clip 3 (about 13.1 to 18.3 s) opens with \"Generating an answer and deciding the next step aren't the same thing.\". Which hook holds attention best in its opening seconds, and why? Compare the three on hook strength, clarity, and likely retention.",
+  "answer_verbatim": "Here is an evaluation and comparison of the three hooks across **hook strength**, **clarity**, and **retention**:\n\n---\n\n### 1. Clip-by-Clip Breakdown\n\n#### **Clip 1 (0:00–0:06.5):** *\"Have you ever noticed how many agent steps only need to decide?\"*\n* **Visual:** A developer/analyst looking at an intricate, glowing UI network node graph.\n* **Hook Strength:** **Moderate.** Asking an observational question can work, but this phrasing feels somewhat conversational and abstract rather than punchy.\n* **Clarity:** **Moderate-Low.** \"Agent steps only need to decide\" requires a second for the brain to parse the exact context without immediate contrast.\n* **Likely Retention:** Good for niche AI developers already deep into agentic orchestration, but likely to cause casual scrollers to scroll past.\n\n---\n\n#### **Clip 2 (0:06.5–0:13.1):** *\"Everyone's obsessing over agents that generate. I think deciding matters more.\"*\n* **Visual:** A mountain of generated documents collapsing over a desk with a glowing warning beacon in the foreground.\n* **Hook Strength:** **Very High.** It uses a proven **contrarian/polarizing framework** (\"Everyone thinks X, but Y matters more\"). The cascading avalanche of paper creates an immediate metaphor for the problem: AI generation overload.\n* **Clarity:** **High.** The tension between \"generation\" and \"decision\" is established in the first two seconds.\n* **Likely Retention:** Strongest. It challenges current conventional wisdom and introduces dramatic visual motion, driving immediate curiosity.\n\n---\n\n#### **Clip 3 (0:13.1–0:18.3):** *\"Generating an answer and deciding the next step aren't the same thing.\"*\n* **Visual:** Split-screen showing continuous printing on the left versus interactive glowing decision branches on the right.\n* **Hook Strength:** **High.** The side-by-side conceptual contrast immediately shows the viewer what the sentence means without delay.\n* **Clarity:** **Highest.** By contrasting two concrete concepts directly, the core thesis is instantly obvious.\n* **Likely Retention:** Solid educational engagement, though slightly less provocative than Clip 2.\n\n---\n\n### Verdict: Which Hook Holds Attention Best?\n\n**Clip 2 wins for stopping power and holding attention, closely followed by Clip 3.**\n\n* **Why Clip 2 works best:**\n  1. **Contrarian Angle:** Calling out industry \"obsession\" immediately hooks viewers who feel AI generation has become noisy or commoditized.\n  2. **Visual Urgency:** The falling avalanche of paperwork combined with the flashing beacon visually conveys overwhelming output, creating an instant emotional hook before the technical explanation begins.\n\n* **Runner-up (Clip 3):** If your primary goal is clean educational clarity over provocation, Clip 3's split-screen metaphor is exceptionally clean and communicates the core idea fastest."
+ },
+ "winner": {
+  "summary": "The two Higgsfield tools disagree.",
+  "virality_predictor": {
+   "winner": "c",
+   "basis": "Highest hook_score (34 vs a 31, b 30), overall_score (50 vs a 44, b 43) and viral_potential (51 vs a 43, b 42).",
+   "reasoning": "The Virality Predictor returned numeric scores only, no written reasoning."
+  },
+  "video_analysis": {
+   "winner": "b",
+   "runner_up": "c",
+   "reasoning_verbatim": "Clip 2 wins for stopping power and holding attention, closely followed by Clip 3."
+  },
+  "note": "All scores are Higgsfield's predictive proxies, not real performance. For the demo page, show both verdicts side by side rather than naming a single winner."
+ },
+ "credits": {
+  "before": 997.75,
+  "after": 958.9,
+  "used": 38.85,
+  "budget": 200,
+  "breakdown": [
+   {
+    "item": "MAGI-2 video x3",
+    "credits": 37.5
+   },
+   {
+    "item": "Seed Audio 1.5 voiceover x3",
+    "credits": 1.28
+   },
+   {
+    "item": "Video Analysis x1",
+    "credits": 0.07
+   },
+   {
+    "item": "Virality Predictor x3",
+    "credits": 0,
+    "note": "No transaction recorded for these jobs."
+   }
+  ]
+ },
+ "issues": [
+  "Virality Predictor allows max 2 concurrent jobs; hook C was submitted after a and b finished.",
+  "Voiceovers for a (6.2 s) and b (6.3 s) ran longer than the 5.2 s clips, so those clips hold their last frame to let the line finish.",
+  "The generated node cards in clip A contain small illegible pseudo-text."
+ ]
+}
