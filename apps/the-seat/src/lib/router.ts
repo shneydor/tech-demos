@@ -154,7 +154,7 @@ function place(text: string, rest: string, original: string, ctx: RouteContext) 
       thread: best.slug,
       title: best.title,
       isNew: false,
-      why: `Heard ${best.hits.map((h) => `“${wordFor(h, original)}”`).join(" and ")}, so this belongs with ${best.title}.`,
+      why: `Heard ${listOf(best.hits.slice(0, 3).map((h) => `“${wordFor(h, original)}”`))}, so this belongs with ${best.title}.`,
     };
   }
   const current = ctx.threads.find((t) => t.slug === ctx.inHandThread);
@@ -169,6 +169,8 @@ function place(text: string, rest: string, original: string, ctx: RouteContext) 
   const title = titleFrom(original, rest);
   return { thread: slugify(title), title, isNew: true, why: `Nothing on record matches, so this starts a new line of thought: ${title}.` };
 }
+
+const listOf = (parts: string[]) => (parts.length > 1 ? `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}` : parts[0]);
 
 function wordFor(token: string, original: string): string {
   return words(original).find((w) => subjectTokens(w)[0] === token) ?? token;

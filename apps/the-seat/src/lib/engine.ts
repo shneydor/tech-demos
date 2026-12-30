@@ -31,7 +31,10 @@ export function step(prev: SeatState, action: Action, now: number): SeatState {
       return say(s, action.text, now);
     case "answer": {
       const item = open(s, action.id);
-      return item ? answer(s, item, action.answer, now) : prev;
+      if (!item) return prev;
+      const { answer: given } = action;
+      s.heard = { text: given === "yes" ? "Yes" : given === "no" ? "Not now" : (item.choices?.[given]?.label ?? ""), at: now };
+      return answer(s, item, given, now);
     }
     case "redirect": {
       const item = open(s, action.id);
@@ -248,7 +251,7 @@ function answer(s: SeatState, item: Item, given: "yes" | "no" | number, now: num
     thread: item.thread,
     knowledge: { kind: "decision", text: choice.decision, confidence: "high" },
   });
-  log(s, { at: now, kind: "agent", text: choice.outcome, source: AGENT_NAMES[item.agent], level: 2, thread: item.thread });
+  log(s, { at: now, kind: "agent", text: choice.outcome, source: AGENT_NAMES[item.agent], level: 3, thread: item.thread });
   s.jobs = s.jobs.map((j) => (j.id === item.jobId ? { ...j, status: "done" } : j));
   s.inHand = { kind: "thread", slug: item.thread };
   s.reply = { text: choice.reply, at: now };

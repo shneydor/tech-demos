@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import { DORMANT_AFTER, fileEvents } from "./librarian";
-import { backlinks, parseKnowledge, parseThread, renderKnowledge, renderThread } from "./notes";
+import { backlinks, parseKnowledge, parseThread, readThreads, renderKnowledge, renderThread } from "./notes";
 import { seedState } from "./seed";
 import type { SeatEvent } from "./types";
 
@@ -46,6 +46,12 @@ describe("filing", () => {
     expect(read(out.files, "heat-pumps")).toMatchObject({ title: "Heat pumps", intent: "Find out about heat pumps.", status: "active" });
     expect(out.files["index.md"]).toContain("[[heat-pumps]]");
     expect(out.report).toContain("Started Heat pumps");
+  });
+
+  test("two threads touched in one minute keep their true order", () => {
+    const first = file([said({ at: NOW + 1000, thread: "garden-studio" })]);
+    const then = file([said({ at: NOW + 5000, thread: "cello-practice" })], NOW, first.files);
+    expect(readThreads(then.files).slice(0, 2).map((t) => t.slug)).toEqual(["cello-practice", "garden-studio"]);
   });
 
   test("the log only grows, and small talk goes no further", () => {

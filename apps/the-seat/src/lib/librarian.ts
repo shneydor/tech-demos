@@ -47,6 +47,7 @@ export function fileEvents(input: FilingInput): FilingResult {
     if (path.startsWith("threads/")) threads.set(path.slice(8, -3), parseThread(path.slice(8, -3), files[path]));
   }
   const dirty = new Set<string>();
+  const touchedAt = new Map<string, number>();
 
   for (const event of fresh) {
     appendToLog(files, event);
@@ -63,6 +64,7 @@ export function fileEvents(input: FilingInput): FilingResult {
       if (thread.status === "dormant") report.push(`Woke ${thread.title}`);
       thread.status = "active";
       thread.lastTouched = timeStamp(event.at);
+      touchedAt.set(thread.slug, event.at);
     }
     dirty.add(thread.slug);
     if (event.knowledge) {
@@ -98,7 +100,7 @@ export function fileEvents(input: FilingInput): FilingResult {
     delete thread.brief.changed;
     files[threadPath(thread.slug)] = renderThread(thread);
   }
-  files["index.md"] = writeIndex([...threads.values()], indexOrder(files["index.md"] ?? ""));
+  files["index.md"] = writeIndex([...threads.values()], indexOrder(files["index.md"] ?? ""), touchedAt);
 
   const touched = Object.keys(files).filter((p) => p !== "index.md" && files[p] !== input.files[p] && !p.startsWith("events/"));
   return { files, events, touched, report };
@@ -252,14 +254,20 @@ export function writeBrief(thread: ThreadNote, events: SeatEvent[], since: numbe
   };
 }
 
-function writeIndex(threads: ThreadNote[], order: string[]): string {
+function writeIndex(threads: ThreadNote[], order: string[], touchedAt: Map<string, number>): string {
   const place = (t: ThreadNote) => {
     const i = order.indexOf(t.slug);
     return i < 0 ? -1 : i;
   };
   const sorted = threads
     .filter((t) => t.status !== "merged")
-    .sort((a, b) => parseStamp(b.lastTouched) - parseStamp(a.lastTouched) || place(a) - place(b));
+    .sort(
+      (a, b) =>
+        parseStamp(b.lastTouched) - parseStamp(a.lastTouched) ||
+        // Notes hold minutes. Within one minute, this run's events say which came last.
+        (touchedAt.get(b.slug) ?? 0) - (touchedAt.get(a.slug) ?? 0) ||
+        place(a) - place(b),
+    );
   const row = (t: ThreadNote) => `- [[${t.slug}]] ${endWithStop(t.description)}`;
   const active = sorted.filter((t) => t.status === "active").map(row);
   const dormant = sorted.filter((t) => t.status === "dormant").map(row);
