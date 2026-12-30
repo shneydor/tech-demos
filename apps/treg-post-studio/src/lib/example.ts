@@ -1,0 +1,1 @@
+export const EXAMPLE_DRAFT = `For a long time our support team basically answered the same 12 questions by hand every single week. We moved the answers into one public help page in March. Repeat tickets dropped by 40% in the first month. The page has three parts: setup, billing and troubleshooting. Write the answer down once, then link to it.`

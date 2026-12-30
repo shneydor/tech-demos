@@ -39,7 +39,7 @@ Nothing beyond those quotes is claimed about Treg. The request and response JSON
 - One draft is shared by all four networks. Switching network keeps the text and re-fits the variations, so the same idea can be compared across networks.
 - Variations are live once generated: editing the draft updates them.
 - A simulated run is a snapshot. If the draft or network changes afterwards, the results stay and a note says they belong to the earlier text.
-- Limits used: LinkedIn 3,000; X 280 (links count as 23, emoji as 2); Reddit title 300 and body 40,000; TikTok caption 2,200. On Reddit the first line, or first sentence, becomes the title.
+- Limits used: LinkedIn 3,000; X 280, the free-account limit (links count as 23, emoji as 2); Reddit title 300 and body 40,000; TikTok video caption 2,200. On Reddit the first line, or first sentence, becomes the title.
 - Winner rule: highest 7-day engagement rate, then clicks, then comments, then order. Engagement rate is (reactions + comments + clicks) / impressions.
 - Hebrew drafts work: text direction is automatic and the added question is in Hebrew. The entity check relies on capital letters, so it only finds numbers, handles, and Latin names there.
 
