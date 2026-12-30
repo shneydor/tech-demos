@@ -46,6 +46,11 @@ export function NearView() {
     if (page === "hand" && window.scrollY > 0) window.scrollTo({ top: 0 });
   }, [handKey, page]);
 
+  useEffect(() => {
+    // Hash links to these pages match no element, so the browser keeps the old scroll position.
+    if (page !== "hand") window.scrollTo({ top: 0 });
+  }, [page, note]);
+
   const inHandId = state.inHand?.kind === "item" ? state.inHand.id : null;
   const others = rankAttention(state.items, now).filter((r) => r.item.id !== inHandId);
 
