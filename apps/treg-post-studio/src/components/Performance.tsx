@@ -1,10 +1,12 @@
 import { Trophy } from 'lucide-react'
 import { useState } from 'react'
 import { getNetwork, type NetworkId } from '../lib/networks.ts'
+import type { LiveResult } from '../lib/live.ts'
 import { engagementRate, type SampleResult, type Totals } from '../lib/sample.ts'
 import type { Winner } from '../lib/winner.ts'
 import { SampleLabel, VariationTag } from './Labels.tsx'
 import { LineChart } from './LineChart.tsx'
+import { LiveCompare } from './LiveCompare.tsx'
 
 type MetricId = 'impressions' | 'engagement' | 'clicks' | 'comments'
 
@@ -28,12 +30,16 @@ interface Props {
   results: SampleResult[]
   winner: Winner | null
   stale: boolean
+  live: LiveResult | null
 }
 
-export function Performance({ network, results, winner, stale }: Props) {
+export function Performance({ network, results, winner, stale, live }: Props) {
   const [metricId, setMetric] = useState<MetricId>('engagement')
   const [day, setDay] = useState<number | null>(null)
   const metric = METRICS.find((item) => item.id === metricId)!
+  const about = network
+    ? `Seven invented days on ${getNetwork(network).name.replace(' caption', '')}. The numbers come from a seed, not from how good the writing is.`
+    : 'Run the simulated publish to compare seven days of sample results.'
   const winnerId = winner?.result.variation.id ?? null
 
   return (
@@ -41,13 +47,18 @@ export function Performance({ network, results, winner, stale }: Props) {
       <header className="section-head">
         <div>
           <h2 id="performance-title">Performance compare</h2>
-          <p>
-            {network
-              ? `Seven invented days on ${getNetwork(network).name.replace(' caption', '')}. The numbers come from a seed, not from how good the writing is.`
-              : 'Run the simulated publish to compare seven days of sample results.'}
-          </p>
+          <p>{live ? 'Real posts from TREG, kept apart from the simulated variations.' : about}</p>
         </div>
       </header>
+      {live && (
+        <>
+          <LiveCompare result={live} />
+          <div className="sample-heading">
+            <h3>Simulated variations</h3>
+            <p className="hint">{about}</p>
+          </div>
+        </>
+      )}
       {network && results.length > 0 && (
         <>
           {stale && (

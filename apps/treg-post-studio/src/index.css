@@ -1067,6 +1067,129 @@ td[data-best='true'] {
   padding-block-start: 1rem;
 }
 
+/* Live data is outlined in green with a solid label, sample data is amber. */
+
+.live-label {
+  flex: none;
+  padding: 0.2rem 0.55rem;
+  border-radius: 5px;
+  background: #0b6e4f;
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 650;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.live {
+  margin-block-end: 2rem;
+  box-shadow: inset 0 0 0 2px #0b6e4f;
+}
+.live-leader {
+  margin-block-end: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+.live tbody th a {
+  display: block;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+.live tr[data-leader='true'] {
+  background: #e6f3ee;
+}
+.live .live-failure {
+  color: var(--muted);
+  text-align: start;
+  white-space: normal;
+}
+.live > .hint {
+  margin-block-start: 1rem;
+}
+.sample-heading {
+  margin-block-end: 0.75rem;
+}
+.sample-heading h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.connect {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.5rem 3rem;
+  align-items: start;
+}
+.connect-note {
+  display: grid;
+  gap: 0.6rem;
+}
+.connect-note h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+.connect-note a {
+  font-weight: 600;
+}
+.connect summary {
+  inline-size: fit-content;
+  padding-block: 0.6rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+.connect-body {
+  display: grid;
+  gap: 1.1rem;
+  padding-block-start: 0.4rem;
+}
+.key-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+}
+.key-row label {
+  grid-column: 1 / -1;
+}
+.connect label,
+.key-row span {
+  font-size: 0.9375rem;
+  font-weight: 650;
+}
+.connect input,
+.connect textarea {
+  inline-size: 100%;
+  min-block-size: 2.75rem;
+  margin: 0;
+  padding: 0.55rem 0.75rem;
+  border: 1.5px solid #7d8d88;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 1rem;
+}
+.connect input:focus-visible,
+.connect textarea:focus-visible {
+  outline: 3px solid var(--hook);
+  outline-offset: 1px;
+}
+.connect textarea {
+  min-block-size: 7rem;
+}
+.lookup {
+  display: grid;
+  justify-items: start;
+  gap: 0.5rem;
+}
+.connect-error {
+  padding: 0.7rem 0.9rem;
+  border-radius: 9px;
+  background: #fdeceb;
+  color: #7a1b13;
+  font-size: 0.9375rem;
+  overflow-wrap: anywhere;
+}
+
 footer {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1100,6 +1223,7 @@ footer a {
   .top,
   .draft,
   .publish,
+  .connect,
   footer {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -1187,6 +1311,20 @@ footer a {
   td {
     padding-inline: 0.35rem;
     font-size: 0.875rem;
+  }
+  .live tr {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .live thead th:first-child {
+    display: none;
+  }
+  .live tbody th,
+  .live .live-failure {
+    grid-column: 1 / -1;
+  }
+  .live tbody th {
+    padding-block-end: 0;
   }
   thead th {
     font-size: 0.75rem;

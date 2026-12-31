@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { AeoPanel } from './components/AeoPanel.tsx'
+import { ConnectPanel } from './components/ConnectPanel.tsx'
 import { Composer } from './components/Composer.tsx'
 import { Performance } from './components/Performance.tsx'
 import { PublishPanel, STEPS } from './components/PublishPanel.tsx'
 import { Variations } from './components/Variations.tsx'
 import { EXAMPLE_DRAFT } from './lib/example.ts'
+import type { LiveResult } from './lib/live.ts'
 import type { NetworkId } from './lib/networks.ts'
 import { sampleResult } from './lib/sample.ts'
 import { loadDraft, saveDraft } from './lib/storage.ts'
@@ -35,6 +37,7 @@ export default function App() {
   const [selected, setSelected] = useState(() => new Set(ALL))
   const [feedView, setFeedView] = useState(false)
   const [run, setRun] = useState<Run | null>(null)
+  const [live, setLive] = useState<LiveResult | null>(null)
   const shouldScroll = useRef(false)
 
   const { text, network } = draft
@@ -88,8 +91,8 @@ export default function App() {
       <header className="top">
         <h1>TREG Post Studio</h1>
         <p>
-          Write one post, get four rewrites, and rehearse publishing them through an agent. It is all
-          simulated, and nothing leaves this page.
+          Write one post, get four rewrites, and rehearse publishing them through an agent. Publishing is
+          simulated, and nothing is ever posted.
         </p>
       </header>
       <main>
@@ -135,6 +138,13 @@ export default function App() {
           results={results}
           winner={winner}
           stale={stale}
+          live={live}
+        />
+        <ConnectPanel
+          onResult={(result) => {
+            setLive(result)
+            if (result) scrollToSection('performance')
+          }}
         />
       </main>
       <footer>
@@ -145,7 +155,8 @@ export default function App() {
         </p>
         <p>
           This is an unofficial demo with simulated data. It is not affiliated with Treg or any of the
-          networks shown, never calls an API, and never posts anything.
+          networks shown, and it never posts anything. It contacts TREG only if you enter your own key
+          and ask for live numbers.
         </p>
       </footer>
     </>

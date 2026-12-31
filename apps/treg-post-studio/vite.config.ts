@@ -2,17 +2,17 @@ import react from '@vitejs/plugin-react'
 import { defineConfig, type Plugin } from 'vite'
 
 // Build only: the dev server needs a websocket and inline scripts.
-function blockRequests(): Plugin {
+function limitRequests(): Plugin {
   const policy = [
     "default-src 'self'",
-    "connect-src 'none'",
+    'connect-src https://treg.to',
     "form-action 'none'",
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data:",
     "font-src 'self' data:",
   ].join('; ')
   return {
-    name: 'block-requests',
+    name: 'limit-requests',
     apply: 'build',
     transformIndexHtml: () => [
       {
@@ -28,5 +28,5 @@ function blockRequests(): Plugin {
 export default defineConfig({
   base: './',
   build: { modulePreload: { polyfill: false } },
-  plugins: [react(), blockRequests()],
+  plugins: [react(), limitRequests()],
 })
