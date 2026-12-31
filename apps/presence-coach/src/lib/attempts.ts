@@ -15,6 +15,21 @@ export const STORAGE_KEY = "presence-coach:attempts:v1";
 
 type Store = Pick<Storage, "getItem" | "setItem" | "removeItem">;
 
+/** Reading window.localStorage throws when a browser blocks site data. */
+export function browserStore(): Store {
+  try {
+    return window.localStorage;
+  } catch {
+    return {
+      getItem: () => null,
+      setItem: () => {
+        throw new Error("Storage is blocked");
+      },
+      removeItem: () => {},
+    };
+  }
+}
+
 export function addAttempt(attempts: Attempt[], next: Omit<Attempt, "id">): Attempt[] {
   const id = attempts.reduce((max, a) => Math.max(max, a.id), 0) + 1;
   return [...attempts, { ...next, id }].slice(-MAX_ATTEMPTS);
