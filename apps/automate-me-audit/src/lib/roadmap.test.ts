@@ -6,14 +6,21 @@ const ready = { judgment: 1, ruleBased: 5 } as const
 const names = (items: { task: { name: string } }[]) => items.map((i) => i.task.name)
 
 describe('roadmap', () => {
-  test('starts with the top automate-now task even when an assist task is worth more', () => {
+  test('keeps value order across this week, this month and later', () => {
     const plan = buildRoadmap([
-      makeTask({ name: 'big assist', hoursPerWeek: 10 }),
       makeTask({ name: 'small auto', hoursPerWeek: 2, ...ready }),
+      makeTask({ name: 'big assist', hoursPerWeek: 10 }),
       makeTask({ name: 'better auto', hoursPerWeek: 3, ...ready }),
+      makeTask({ name: 'mid assist', hoursPerWeek: 4 }),
+      makeTask({ name: 'low assist', hoursPerWeek: 2.5 }),
     ])
-    expect(names(plan.week)).toEqual(['better auto'])
-    expect(names(plan.month)).toEqual(['big assist', 'small auto'])
+    const ordered = [...plan.week, ...plan.month, ...plan.later]
+    expect(names(plan.week)).toEqual(['big assist'])
+    expect(names(plan.month)).toEqual(['better auto', 'mid assist', 'small auto'])
+    expect(names(plan.later)).toEqual(['low assist'])
+    for (let i = 1; i < ordered.length; i++) {
+      expect(ordered[i]!.value).toBeLessThanOrEqual(ordered[i - 1]!.value)
+    }
   })
 
   test('falls back to the top assist task', () => {

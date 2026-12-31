@@ -56,9 +56,8 @@ export function buildRoadmap(tasks: Task[]): Roadmap {
   const onPlan = items
     .filter((item) => item.quadrant === 'automate' || item.quadrant === 'assist')
     .sort(byValue)
-  const first =
-    onPlan.find((item) => item.quadrant === 'automate') ?? onPlan[0]
-  const rest = onPlan.filter((item) => item !== first)
+  // Highest value first, whether the task is automate-now or assist.
+  const [first, ...rest] = onPlan
 
   const hoursByQuadrant: Record<Quadrant, number> = {
     automate: 0,

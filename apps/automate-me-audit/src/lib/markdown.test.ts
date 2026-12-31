@@ -34,11 +34,13 @@ describe('markdown export', () => {
 
   test('lists the plan in roadmap order', () => {
     const at = (text: string) => md.indexOf(text)
-    expect(at('1. **Demo environment resets**')).toBeGreaterThan(at('### This week'))
-    expect(at('1. **POC scaffolding**')).toBeGreaterThan(at('### This month'))
-    expect(at('2. **Customer follow-up emails**')).toBeGreaterThan(at('1. **POC scaffolding**'))
+    expect(at('1. **POC scaffolding**')).toBeGreaterThan(at('### This week'))
+    expect(at('1. **Customer follow-up emails**')).toBeGreaterThan(at('### This month'))
+    expect(at('2. **Demo environment resets**')).toBeGreaterThan(at('1. **Customer follow-up emails**'))
+    expect(at('3. **Discovery call prep**')).toBeGreaterThan(at('2. **Demo environment resets**'))
     expect(at('1. **Architecture diagrams**')).toBeGreaterThan(at('### Later'))
     expect(at('2. **RFP answers**')).toBeGreaterThan(at('1. **Architecture diagrams**'))
+    expect(at('3. **Internal status updates**')).toBeGreaterThan(at('2. **RFP answers**'))
   })
 
   test('includes a prompt per task', () => {

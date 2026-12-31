@@ -16,7 +16,7 @@ All ten images were readable. Quotes are from the slides.
 | 2 | Step 1: "write down everything you do this week, in 15-minute blocks". Shows a `my-week.txt` log. "one week is enough. most people have never seen theirs." | Tasks: hours step in 0.25 h |
 | 3 | Step 2: "paste the week into an ai with this prompt". The prompt sorts tasks into three piles: "an agent could do this alone", "an agent could draft it, and I check", "only I can do this", with hours and a reason for each. "Be honest. Do not flatter me." | Scores: a fixed rubric does the sorting instead of a model, and shows the reason |
 | 4 | Step 3: "you get your week back in three piles". Example 40-hour week: 11 h agent alone, 14 h agent drafts and you check, 15 h only you. | Map: the three piles, plus an "ignore" quadrant |
-| 5 | Step 4: "start with the task in pile one that you repeat the most". "the most repeated task is the one an agent learns fastest." | Frequency raises both scores; Plan starts with one "automate now" task |
+| 5 | Step 4: "start with the task in pile one that you repeat the most". "the most repeated task is the one an agent learns fastest." | Frequency raises both scores; the plan starts with one task |
 | 6 | Step 5: "let the agent interview you and write its own job". One question at a time, 10 at most, then `job.md`: mission, steps, reads, not allowed, needs my ok. | Agents: the blueprint fields and the opening of the agent prompt |
 | 7 | Step 6: "give it three examples so it knows what good looks like". `good.md`: your best one, another good in a different way, a bad one and why. | Agents: `good.md` file |
 | 8 | Step 7: "add a judge so you only see its best work". Scores 1 to 5 against `good.md`; 3 or less goes back with fixes, 4 or 5 reaches you. | Agents: `judge.md` file |
@@ -64,7 +64,7 @@ Readiness, 0-100 points:
 | Value 1 or more | Assist with AI | Automate now |
 | Value under 1 | Keep human | Ignore (for now) |
 
-Roadmap: this week is the single highest-value "automate now" task (or the top "assist" task if there are none), because the carousel starts with one and runs it beside real work for a week. This month is the next three by value. Later is the rest by value. Keep human and ignore stay off the plan.
+Roadmap: tasks you automate or assist are ordered by value, highest first. This week is the first, this month is the next three, and later is the rest. Keep human and ignore stay off the plan. The carousel starts with one pile-one task; value already includes how often the task repeats.
 
 ## Stack
 
@@ -89,7 +89,7 @@ apps/automate-me-audit/
   src/main.tsx  src/App.tsx  src/styles.css
   src/views/{Tasks,Scores,QuadrantMap,Agents,Plan}.tsx
   src/components/ui.tsx
-  src/lib/{types,data,rubric,blueprint,roadmap,markdown,storage}.ts
+  src/lib/{types,data,rubric,blueprint,roadmap,markdown,storage,mapLayout}.ts
   src/lib/*.test.ts
 ```
 
