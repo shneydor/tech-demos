@@ -18,7 +18,12 @@ export function ConnectPanel({ onResult }: Props) {
   const [fellBack, setFellBack] = useState(false)
   const request = useRef<AbortController | null>(null)
 
+  const message = useRef<HTMLDivElement>(null)
+
   useEffect(() => () => request.current?.abort(), [])
+  useEffect(() => {
+    if (error) message.current?.scrollIntoView({ block: 'nearest' })
+  }, [error])
 
   const fail = (message: string, didFallBack = false) => {
     setError(message)
@@ -151,7 +156,7 @@ export function ConnectPanel({ onResult }: Props) {
               </form>
             )}
 
-            <div role="status">
+            <div role="status" ref={message}>
               {error && (
                 <p className="connect-error">
                   {error}
