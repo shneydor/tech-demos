@@ -1,0 +1,74 @@
+{
+  "getxapi.x.post.detail": {
+    "status": "success",
+    "msg": "success",
+    "data": {
+      "type": "tweet",
+      "id": "20",
+      "url": "https://x.com/jack/status/20",
+      "text": "just setting up my twttr",
+      "retweetCount": 126115,
+      "replyCount": 19255,
+      "likeCount": 325637,
+      "quoteCount": 8094,
+      "viewCount": 0,
+      "createdAt": "Tue Mar 21 20:50:14 +0000 2006",
+      "bookmarkCount": 25507
+    }
+  },
+  "harvestapi.linkedin.post.get": {
+    "element": {
+      "id": "1234567890",
+      "linkedinUrl": "https://example.com/synthetic-record",
+      "content": "Synthetic example",
+      "engagement": {
+        "id": "1234567890",
+        "likes": 2795,
+        "comments": 986,
+        "shares": 189
+      }
+    },
+    "status": 200,
+    "retries": 0,
+    "payments": [
+      "linkedinPost"
+    ],
+    "cost": 0.004
+  },
+  "brightdata.reddit-posts": [
+    {
+      "post_id": "t3_z1c9z",
+      "url": "https://www.reddit.com/r/IAmA/comments/z1c9z/i_am_barack_obama_president_of_the_united_states/",
+      "title": "I am Barack Obama, President of the United States -- AMA",
+      "num_comments": 22716,
+      "num_upvotes": 216186,
+      "community_name": "IAmA",
+      "date_posted": "2012-08-29T20:01:36.428Z"
+    }
+  ],
+  "unlimitedscrapers.tiktok.video.detail": {
+    "ok": true,
+    "success": true,
+    "data": {
+      "id": "7709194461913419038",
+      "url": "https://www.tiktok.com/@khaby.lame/video/7709194461913419038",
+      "desc": "Coach, I’ll be right back… trust me 👀    #learnfromkhaby #comedy #imnotcomingback ",
+      "create_time": "2026-11-17T17:32:13Z",
+      "stats": {
+        "comments": 8016,
+        "likes": 446019,
+        "saves": 22703,
+        "shares": 6616,
+        "views": 5630226
+      }
+    },
+    "cursor": null,
+    "has_more": false,
+    "cost_usd": 0.000135,
+    "endpoint": "video",
+    "meta": {
+      "attempts": 1,
+      "duration_ms": 2184
+    }
+  }
+}
