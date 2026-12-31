@@ -57,7 +57,7 @@ apps/remoteflow-mapper/
   public/favicon.svg
   src/
     main.tsx  App.tsx  styles.css  vite-env.d.ts
-    useMapper.ts            wires inputs -> gestures -> actions -> log
+    engine.ts               wires inputs -> gestures -> actions -> log, outside React
     lib/types.ts            shared types and labels
     lib/gestures.ts         single / double / long detection
     lib/macro.ts            batch runner with waits and cancel
@@ -66,8 +66,8 @@ apps/remoteflow-mapper/
     lib/assistant.ts        mock assistant state machine
     lib/dictation.ts        Web Speech with sample-text fallback
     lib/storage.ts          localStorage
-    lib/*.test.ts
-    components/Device.tsx  Desktop.tsx  Editor.tsx  EventLog.tsx  TransferDialog.tsx
+    lib/*.test.ts  lib/fakeClock.ts
+    components/icons.tsx  Device.tsx  Desktop.tsx  Editor.tsx  EventLog.tsx  TransferDialog.tsx
 ```
 
 ## Tasks
